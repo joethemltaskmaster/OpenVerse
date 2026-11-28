@@ -6,10 +6,13 @@ threads. Caller drives time via tick(); position is recomputed from a
 monotonic baseline on every tick, so no drift accumulates.
 """
 from __future__ import annotations
+from dataclasses import replace
 
 import time
 from dataclasses import dataclass
 from typing import Callable, List, Optional
+
+from playback.snapshot import PlaybackSnapshot, build_snapshot
 
 
 @dataclass
@@ -41,12 +44,42 @@ class PlaybackController:
         self._started_at = 0.0
         self._paused_at = 0.0
 
-    def append(self, events: List) -> None:
+    def append(self, events):
         if not events:
             return
+
         self._validate(events)
-        self._events.extend(events)
-        self._events.sort(key=lambda e: e.display_at)
+
+        new_events = sorted(
+            events,
+            key=lambda event: event.display_at
+        )
+
+        if self._events:
+            last_event = self._events[-1]
+
+            if last_event.duration_estimate is None:
+                raise ValueError(
+                    "Cannot append after an event "
+                    "with unknown duration."
+                )
+
+            offset = (
+                    last_event.display_at
+                    + last_event.duration_estimate
+            )
+        else:
+            offset = 0.0
+
+        rebased_events = [
+            replace(
+                event,
+                display_at=event.display_at + offset
+            )
+            for event in new_events
+        ]
+
+        self._events.extend(rebased_events)
         self._state.loaded = True
 
     def clear(self) -> None:
@@ -116,6 +149,12 @@ class PlaybackController:
 
     def state(self) -> PlaybackState:
         return PlaybackState(**self._state.__dict__)
+
+    def snapshot(self) -> PlaybackSnapshot:
+        """Read-only view for the Operator Window. Derived from this
+        controller's own timeline (see playback/snapshot.py); does not
+        advance, start, pause or otherwise alter playback."""
+        return build_snapshot(self._events, self._state, self._position())
 
     @staticmethod
     def _validate(events: List) -> None:

@@ -77,12 +77,26 @@ def test_previous_goes_back(fake_clock, events):
     assert c.state().index == 1
 
 
-def test_append_extends(fake_clock, events):
+def test_append_rebases_a_fresh_zero_based_batch(fake_clock, events):
     c = PlaybackController(events)
+    shown = []
+    c.add_on_show(lambda event: shown.append(event.text))
     c.start(); c.tick()
-    c.append([E(13.0, 4.0, "d")])
-    fake_clock.advance(13.5); c.tick()
+
+    # Existing timeline ends at 13s. New events arrive relative to zero.
+    batch = [E(0.0, 4.0, "d"), E(4.0, 2.0, "e")]
+    c.append(batch)
+
+    # The controller must not mutate the fresh events supplied by the caller.
+    assert [event.display_at for event in batch] == [0.0, 4.0]
+
+    fake_clock.advance(13.0); c.tick()
     assert c.state().index == 3
+    assert shown[-1] == "d"
+
+    fake_clock.advance(4.0); c.tick()
+    assert c.state().index == 4
+    assert shown[-1] == "e"
 
 
 def test_finished_fires_once(fake_clock, events):
