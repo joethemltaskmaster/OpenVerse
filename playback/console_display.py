@@ -1,13 +1,16 @@
-"""Console display for testing playback without any GUI."""
+"""playback/console_display.py — console renderer used by tests and demos."""
 from __future__ import annotations
 
 
 class ConsoleDisplay:
+    """Minimal console implementation of the ``Display`` protocol."""
+
+    def display_event(self, event) -> None:
+        print(f"\n[{event.book} {event.chapter}:{event.verse}] {event.text}\n")
+
+    # Backward-compatible alias for any caller still using the old name.
     def show(self, event) -> None:
-        print(
-            f"\n[{event.display_at:6.2f}s] {event.book} "
-            f"{event.chapter}:{event.verse}\n{event.text}\n"
-        )
+        self.display_event(event)
 
     def clear(self) -> None:
-        print("\n--- CLEAR ---\n")
+        print("\n[display cleared]\n")

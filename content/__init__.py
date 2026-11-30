@@ -1,18 +1,20 @@
 from .models import (
-    ContentItem,
-    ManualSlide,
-    ManualPresentation,
+    ContentItem, SourceBlock, SlideContent, PresentationProfile,
+    ManualSlide, ManualPresentation, DraftPresentation,
 )
-
-from .builder import build_presentation
-
-from .session import ManualPresentationSession
-
+from .builder import (
+    build_draft, build_presentation, build_presentation_from_draft,
+)
+from .session import ManualPresentationSession, DraftEditor
+from .importer import import_content_file
+from .store import ContentLibrary
+from .profiles import builtin_profiles, suggest_profile
 
 __all__ = [
-    "ContentItem",
-    "ManualSlide",
-    "ManualPresentation",
-    "ManualPresentationSession",
-    "build_presentation",
+    "ContentItem", "SourceBlock", "SlideContent", "PresentationProfile",
+    "ManualSlide", "ManualPresentation", "DraftPresentation",
+    "build_draft", "build_presentation", "build_presentation_from_draft",
+    "ManualPresentationSession", "DraftEditor",
+    "import_content_file", "ContentLibrary",
+    "builtin_profiles", "suggest_profile",
 ]

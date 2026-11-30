@@ -38,22 +38,32 @@ def controller(clock, two_verses):
 
 
 class FakeDisplay:
-    """Records every call the audience window would receive."""
+    """Records everything the coordinator pushes at it."""
+
     def __init__(self):
-        self.calls = []
+        self.calls = []       # ordered list of (kind, detail) tuples
+        self.last = None      # last recorded entry, or None
 
-    def show(self, event):
-        self.calls.append(("show", f"{event.book} {event.chapter}:{event.verse}"))
+    def _record(self, kind, detail):
+        self.calls.append((kind, detail))
+        self.last = (kind, detail)
 
-    def show_slide(self, slide):
-        self.calls.append(("slide", f"{slide.title} {slide.slide_number}/{slide.total_slides}"))
+    # -- Display protocol -------------------------------------------------
+    def display_event(self, event):
+        self._record("show", f"{event.book} {event.chapter}:{event.verse}")
+
+    def show(self, event):     # backward-compatible alias
+        self.display_event(event)
 
     def clear(self):
-        self.calls.append(("clear",))
+        self._record("clear", None)
 
-    @property
-    def last(self):
-        return self.calls[-1] if self.calls else None
+    # -- SlideDisplay protocol -------------------------------------------
+    def show_slide(self, slide):
+        self._record(
+            "slide",
+            f"{slide.title} {slide.slide_number}/{slide.total_slides}",
+        )
 
 
 @pytest.fixture

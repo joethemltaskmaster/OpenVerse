@@ -62,6 +62,17 @@ class PresentationCoordinator:
         controller.add_on_show(self._on_bible_show)
         controller.add_on_finished(self._on_bible_finished)
 
+    def request_token(self) -> int:
+        """Reserve a monotonic request token for a future ``present_manual``.
+
+        A token is live only while it equals ``self._request_counter``; any
+        newer call (via ``request_token()`` or a direct ``present_manual``)
+        stales it silently.
+        """
+        self._check_thread()
+        self._request_counter += 1
+        return self._request_counter
+
     @property
     def mode(self):
         return self._mode
@@ -90,6 +101,11 @@ class PresentationCoordinator:
 
     def present_manual(self, session, token=None):
         self._check_thread()
+        if not hasattr(self._display, "show_slide"):
+            raise PresentationError(
+                "Display must implement show_slide(slide) to present "
+                "manual content."
+            )
         if token is not None and token != self._request_counter:
             return False
         if token is None:
