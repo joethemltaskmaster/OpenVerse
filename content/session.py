@@ -1,9 +1,9 @@
-"""Presentation session: runtime navigation + operator editing of a draft."""
+"""Runtime session + draft editor with revision-tracked approval."""
 from __future__ import annotations
 
 from datetime import datetime, timezone
 
-from .models import DraftPresentation, ManualPresentation, ManualSlide, SlideContent
+from .models import DraftPresentation, ManualPresentation, SlideContent
 
 
 class ManualPresentationSession:
@@ -44,17 +44,21 @@ class ManualPresentationSession:
 
 
 class DraftEditor:
-    """Owner of a ``DraftPresentation`` during operator review.
+    """Mutating operations on a ``DraftPresentation``.
 
-    All edits set ``approved = False`` — the operator must re-approve after
-    any structural change before the presentation may go live.
+    Every content-affecting change bumps ``draft.revision`` and clears
+    approval (``approved_revision`` stays behind ``revision``).
     """
 
     def __init__(self, draft: DraftPresentation):
         self.draft = draft
-        self._reindex()
+        self._touch()
 
-    def _reindex(self):
+    def _touch(self) -> None:
+        self.draft.modified_at = datetime.now(timezone.utc).isoformat()
+        self.draft.revision += 1
+
+    def _reindex(self) -> None:
         self.draft.slides = [
             SlideContent(
                 slide_id=f"s{i}", body=s.body, blocks=s.blocks,
@@ -64,9 +68,7 @@ class DraftEditor:
             )
             for i, s in enumerate(self.draft.slides)
         ]
-        self.draft.modified_at = datetime.now(timezone.utc).isoformat()
-        self.draft.approved = False
-        self.draft.approved_at = None
+        self._touch()
 
     def split(self, index: int) -> bool:
         if index < 0 or index >= len(self.draft.slides):
@@ -74,13 +76,12 @@ class DraftEditor:
         s = self.draft.slides[index]
         if s.kind != "text":
             return False
-        body = s.body
-        blocks = body.split("\n\n")
+        blocks = s.body.split("\n\n")
         if len(blocks) > 1:
             half = len(blocks) // 2
             a, b = "\n\n".join(blocks[:half]), "\n\n".join(blocks[half:])
         else:
-            words = body.split()
+            words = s.body.split()
             if len(words) < 2:
                 return False
             mid = len(words) // 2
@@ -104,21 +105,20 @@ class DraftEditor:
         a, b = self.draft.slides[index], self.draft.slides[index + 1]
         if a.kind != "text" or b.kind != "text":
             return False
-        merged = SlideContent(
+        self.draft.slides[index] = SlideContent(
             slide_id=a.slide_id, body=f"{a.body}\n\n{b.body}".strip(),
             blocks=a.blocks + b.blocks, kind="text",
             source_block_indices=a.source_block_indices + b.source_block_indices,
         )
-        self.draft.slides[index] = merged
         del self.draft.slides[index + 1]
         self._reindex()
         return True
 
     def move(self, index: int, delta: int) -> bool:
         new_index = index + delta
-        if index < 0 or index >= len(self.draft.slides):
+        if not (0 <= index < len(self.draft.slides)):
             return False
-        if new_index < 0 or new_index >= len(self.draft.slides):
+        if not (0 <= new_index < len(self.draft.slides)):
             return False
         slides = self.draft.slides
         slides[index], slides[new_index] = slides[new_index], slides[index]
@@ -148,10 +148,10 @@ class DraftEditor:
 
     def set_profile(self, profile) -> None:
         self.draft.profile = profile
-        self._reindex()
+        self._touch()
 
     def approve(self) -> None:
-        self.draft.approved = True
+        self.draft.approved_revision = self.draft.revision
         self.draft.approved_at = datetime.now(timezone.utc).isoformat()
 
     def to_runtime(self) -> ManualPresentation:

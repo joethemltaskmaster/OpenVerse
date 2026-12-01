@@ -257,7 +257,9 @@ def build_draft(
 
 def build_presentation_from_draft(draft: DraftPresentation) -> ManualPresentation:
     if not draft.approved:
-        raise ValueError("Presentation must be approved before display.")
+        raise ValueError(
+            "Presentation must be approved at the current revision before display."
+        )
     total = len(draft.slides)
     slides = tuple(
         ManualSlide(
@@ -270,6 +272,7 @@ def build_presentation_from_draft(draft: DraftPresentation) -> ManualPresentatio
             image_path=s.image_path,
             page_number=s.page_number,
             source_block_indices=s.source_block_indices,
+            blocks=s.blocks,   # <-- preserved so renderer can distinguish stanza/paragraph
         )
         for i, s in enumerate(draft.slides)
     )

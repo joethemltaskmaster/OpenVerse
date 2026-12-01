@@ -5,28 +5,21 @@ from dataclasses import dataclass, field
 from typing import Literal, Optional
 
 
-BlockKind = Literal[
-    "heading", "paragraph", "stanza", "line_group",
-    "image", "pdf_page", "empty",
-]
+BlockKind = Literal["heading", "paragraph", "stanza", "line_group",
+                    "image", "pdf_page", "empty"]
 ContentKind = Literal["text", "docx", "doc", "pdf", "image"]
 ExtractionMode = Literal["text", "page", "image"]
 
 
 @dataclass(frozen=True)
 class SourceBlock:
-    """A single structural block recovered from a source document.
-
-    ``source_index`` is the ordinal position of this block in the source,
-    so any generated slide can be traced back to its origin.
-    """
     kind: BlockKind
     text: str = ""
-    level: int = 0                       # heading level (1..6), else 0
-    line_count: int = 0                  # number of source lines (stanzas)
+    level: int = 0
+    line_count: int = 0
     source_index: int = 0
-    page_number: Optional[int] = None    # for pdf_page blocks
-    image_path: Optional[str] = None     # for image blocks
+    page_number: Optional[int] = None
+    image_path: Optional[str] = None
     source_meta: dict = field(default_factory=dict)
 
     def to_dict(self) -> dict:
@@ -51,20 +44,19 @@ class SourceBlock:
 
 @dataclass(frozen=True)
 class ContentItem:
-    """An imported source file plus the structured blocks recovered from it."""
     id: str
     title: str
-    content_type: str                    # "txt", "docx", "pdf", "png", ...
-    text: str                            # canonical flattened text (kept for compat)
+    content_type: str
+    text: str
     source_name: str
     checksum: str
     created_at: str
     updated_at: str
     kind: ContentKind = "text"
     extraction_mode: ExtractionMode = "text"
-    blocks: tuple = ()                   # tuple[SourceBlock, ...]
-    media_path: Optional[str] = None     # image path or original PDF path
-    media_pages: tuple = ()              # tuple[str, ...] rendered page PNG paths
+    blocks: tuple = ()
+    media_path: Optional[str] = None
+    media_pages: tuple = ()
 
     def to_dict(self) -> dict:
         return {
@@ -96,16 +88,22 @@ class ContentItem:
 
 @dataclass(frozen=True)
 class ManualSlide:
-    """One slide ready for audience rendering."""
+    """A slide ready for audience rendering.
+
+    ``blocks`` is preserved from the source ``SlideContent`` so the renderer
+    can distinguish stanzas from paragraphs (rather than guessing from
+    punctuation).
+    """
     slide_id: str
     title: str
-    body: str                                   # rendered text (empty for image/pdf_page)
+    body: str
     slide_number: int
     total_slides: int
-    kind: str = "text"                          # "text" | "image" | "pdf_page"
+    kind: str = "text"
     image_path: Optional[str] = None
     page_number: Optional[int] = None
-    source_block_indices: tuple = ()            # traceability
+    source_block_indices: tuple = ()
+    blocks: tuple = ()
 
 
 @dataclass(frozen=True)
@@ -118,11 +116,9 @@ class ManualPresentation:
 
 @dataclass(frozen=True)
 class SlideContent:
-    """Mutable-logical unit; individual instances are frozen but lists are
-    rebuilt by the session/builder to keep mutation explicit."""
     slide_id: str
     body: str
-    blocks: tuple = ()                # tuple[SourceBlock, ...]
+    blocks: tuple = ()
     kind: str = "text"
     image_path: Optional[str] = None
     page_number: Optional[int] = None
@@ -151,12 +147,11 @@ class SlideContent:
 
 @dataclass(frozen=True)
 class PresentationProfile:
-    """Reusable typography/layout preset. Frozen; use ``replace`` to edit."""
     name: str
     font_family: str = "Georgia"
     base_point_size: int = 48
     weight: int = 400
-    alignment: str = "center"           # center | left | right
+    alignment: str = "center"
     line_leading: float = 1.35
     paragraph_spacing: int = 12
     stanza_spacing: int = 24
@@ -167,7 +162,7 @@ class PresentationProfile:
     background_color: str = "#0b0d10"
     foreground_color: str = "#f4f1ea"
     accent_color: str = "#d8c48a"
-    image_fit: str = "contain"          # contain | cover
+    image_fit: str = "contain"
 
     def to_dict(self) -> dict:
         return {k: getattr(self, k) for k in self.__dataclass_fields__}
@@ -179,17 +174,28 @@ class PresentationProfile:
 
 @dataclass
 class DraftPresentation:
-    """Operator-editable draft derived from a ContentItem."""
+    """Operator-editable draft.
+
+    Approval is revision-bound: ``approved`` is True only while
+    ``approved_revision == revision``. Any structural or textual edit
+    increments ``revision`` and invalidates approval.
+    """
     id: str
     content_id: str
     title: str
-    slides: list                              # list[SlideContent]
+    slides: list
     profile: PresentationProfile
-    source_blocks: tuple = ()                 # tuple[SourceBlock, ...]
-    approved: bool = False
+    source_blocks: tuple = ()
+    revision: int = 0
+    approved_revision: Optional[int] = None
     approved_at: Optional[str] = None
     modified_at: Optional[str] = None
     extraction_mode: str = "text"
+
+    @property
+    def approved(self) -> bool:
+        return (self.approved_revision is not None
+                and self.approved_revision == self.revision)
 
     def to_dict(self) -> dict:
         return {
@@ -198,7 +204,8 @@ class DraftPresentation:
             "slides": [s.to_dict() for s in self.slides],
             "profile": self.profile.to_dict(),
             "source_blocks": [b.to_dict() for b in self.source_blocks],
-            "approved": self.approved,
+            "revision": self.revision,
+            "approved_revision": self.approved_revision,
             "approved_at": self.approved_at,
             "modified_at": self.modified_at,
             "extraction_mode": self.extraction_mode,
@@ -212,7 +219,8 @@ class DraftPresentation:
             profile=PresentationProfile.from_dict(d["profile"]),
             source_blocks=tuple(SourceBlock.from_dict(b)
                                 for b in d.get("source_blocks", [])),
-            approved=d.get("approved", False),
+            revision=d.get("revision", 0),
+            approved_revision=d.get("approved_revision"),
             approved_at=d.get("approved_at"),
             modified_at=d.get("modified_at"),
             extraction_mode=d.get("extraction_mode", "text"),
