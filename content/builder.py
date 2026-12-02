@@ -1,22 +1,11 @@
-"""Build manual presentation slides.
-
-Two entry points:
-
-- ``build_presentation(item)`` — legacy character/line-based splitting.
-  Preserved verbatim for existing callers and the pre-approval test suite.
-  Does not require ``item.blocks`` to be populated.
-
-- ``build_draft(item)`` — structure-aware draft generation for the new
-  review workflow. Falls back to ``split_preserving_stanzas(item.text)``
-  when ``item.blocks`` is empty so legacy items still work.
-"""
+"""Build manual presentation slides."""
 from __future__ import annotations
 
 from typing import Callable, Optional
 
 try:
     from PySide6.QtGui import QFont, QFontMetrics
-except ImportError:      # headless tests
+except ImportError:
     QFont = None
     QFontMetrics = None
 
@@ -36,9 +25,6 @@ Measure = Callable[[str, str], int]
 DEFAULT_MAX_LINES = 12
 
 
-# ---------------------------------------------------------------------------
-# Legacy line-count splitting (unchanged behaviour, used by build_presentation)
-# ---------------------------------------------------------------------------
 def _wrap_to_width(text: str, metrics, width: int) -> list[str]:
     result: list[str] = []
     for paragraph in text.splitlines():
@@ -108,7 +94,6 @@ def build_presentation(
     available_width: int = DEFAULT_SAFE_WIDTH,
     available_height: int = DEFAULT_SAFE_HEIGHT,
 ) -> ManualPresentation:
-    """Legacy entry point — split by measured rendered line count."""
     if not item.text or not item.text.strip():
         raise ValueError("Presentation content cannot be empty.")
     slide_bodies = _build_slide_bodies(
@@ -135,9 +120,6 @@ def build_presentation(
     )
 
 
-# ---------------------------------------------------------------------------
-# Structure-aware draft generation (new approval workflow)
-# ---------------------------------------------------------------------------
 def _default_measure(text: str, _kind: str) -> int:
     return max(1, text.count("\n") + 1 + (len(text) // 60))
 
@@ -154,7 +136,7 @@ def _group_blocks(blocks, measure, max_lines):
             return
         body = "\n\n".join(b.text for b in pending if b.text)
         if not body.strip() and not any(
-                b.image_path or b.page_number for b in pending
+            b.image_path or b.page_number for b in pending
         ):
             pending, pending_lines = [], 0
             return
@@ -194,14 +176,13 @@ def _group_blocks(blocks, measure, max_lines):
             pending_lines = 1
             continue
 
-        # NEW: Force a new slide for every stanza (poetry/hymn blocks)
+        # Force a new slide for every stanza
         if block.kind == "stanza":
             flush()
             pending.append(block)
             pending_lines = measure(block.text, block.kind)
             continue
 
-        # For general paragraphs, group them until they hit the line limit
         block_lines = measure(block.text, block.kind)
         if pending and pending_lines + block_lines > max_lines:
             flush()
@@ -219,8 +200,6 @@ def build_draft(
     measure: Optional[Measure] = None,
     max_lines: int = DEFAULT_MAX_LINES,
 ) -> DraftPresentation:
-    """Structure-aware draft. Falls back to text re-parsing when
-    ``item.blocks`` is empty so legacy ContentItems still work."""
     blocks: list[SourceBlock] = list(item.blocks)
     if not blocks:
         text = (item.text or "").strip()
@@ -250,7 +229,9 @@ def build_draft(
         slides=slides,
         profile=profile,
         source_blocks=tuple(blocks),
-        approved=False,
+        # FIX: Removed approved=False. Uses correct default revision and approval.
+        revision=0,
+        approved_revision=None,
         extraction_mode=item.extraction_mode,
     )
 
@@ -272,7 +253,7 @@ def build_presentation_from_draft(draft: DraftPresentation) -> ManualPresentatio
             image_path=s.image_path,
             page_number=s.page_number,
             source_block_indices=s.source_block_indices,
-            blocks=s.blocks,   # <-- preserved so renderer can distinguish stanza/paragraph
+            blocks=s.blocks,
         )
         for i, s in enumerate(draft.slides)
     )

@@ -7,8 +7,6 @@ from .models import DraftPresentation, ManualPresentation, SlideContent
 
 
 class ManualPresentationSession:
-    """Runtime navigation over an approved ``ManualPresentation``."""
-
     def __init__(self, presentation: ManualPresentation):
         self.presentation = presentation
         self._index = 0
@@ -52,7 +50,7 @@ class DraftEditor:
 
     def __init__(self, draft: DraftPresentation):
         self.draft = draft
-        self._touch()
+        # FIX: Removed self._touch() here. Opening an editor must not invalidate approval.
 
     def _touch(self) -> None:
         self.draft.modified_at = datetime.now(timezone.utc).isoformat()

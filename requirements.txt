@@ -1,0 +1,6 @@
+﻿PySide6==6.12.1
+Pillow
+python-docx
+python-dotenv
+pypdf
+PyMuPDF

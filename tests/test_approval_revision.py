@@ -2,7 +2,7 @@
 from datetime import datetime, timezone
 from uuid import uuid4
 
-from content.models import ContentItem, SourceBlock
+from content.models import ContentItem, SourceBlock, PresentationProfile
 from content.builder import build_draft
 from content.session import DraftEditor
 
@@ -48,9 +48,20 @@ def test_profile_change_invalidates_approval():
     ed = DraftEditor(build_draft(_hymn_item()))
     ed.approve()
     assert ed.draft.approved
-    from content.profiles import builtin_profiles
-    ed.set_profile(builtin_profiles()["Reading"])
+    ed.set_profile(PresentationProfile(name="TestChange"))
     assert not ed.draft.approved
+
+
+def test_editor_init_does_not_invalidate():
+    """Opening an editor must not increment revision or clear approval."""
+    draft = build_draft(_hymn_item())
+    ed = DraftEditor(draft)
+    ed.approve()
+
+    # Re-opening the editor
+    ed2 = DraftEditor(ed.draft)
+    assert ed2.draft.approved is True
+    assert ed2.draft.revision == ed.draft.revision
 
 
 def test_approval_round_trips_json():

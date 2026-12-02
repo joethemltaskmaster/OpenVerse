@@ -1,8 +1,10 @@
-"""JSON-backed persistence for content items, drafts and profiles."""
+"""JSON-backed persistence and managed asset storage."""
 from __future__ import annotations
 
+import hashlib
 import json
 import logging
+import shutil
 from pathlib import Path
 from typing import Optional
 
@@ -17,10 +19,13 @@ class ContentLibrary:
             directory = Path(__file__).resolve().parent.parent / "content_library"
         self.directory = Path(directory)
         self.directory.mkdir(parents=True, exist_ok=True)
+
         self._items_dir = self.directory / "items"
         self._drafts_dir = self.directory / "drafts"
         self._profiles_dir = self.directory / "profiles"
-        for d in (self._items_dir, self._drafts_dir, self._profiles_dir):
+        self._assets_dir = self.directory / "assets" / "wallpapers"
+
+        for d in (self._items_dir, self._drafts_dir, self._profiles_dir, self._assets_dir):
             d.mkdir(parents=True, exist_ok=True)
 
     # ---- Content items -------------------------------------------------
@@ -81,6 +86,29 @@ class ContentLibrary:
             except Exception:
                 log.exception("Skipping bad profile %s", path)
         return out
+
+    # ---- Wallpaper assets ----------------------------------------------
+    def import_wallpaper(self, source_path: str) -> str:
+        """Copy a wallpaper into managed storage, deduplicating by hash.
+
+        Returns the absolute path to the managed asset.
+        """
+        src = Path(source_path)
+        if not src.is_file():
+            raise FileNotFoundError(f"Wallpaper not found: {source_path}")
+
+        suffix = src.suffix.lower()
+        if suffix not in (".jpg", ".jpeg", ".png"):
+            raise ValueError(f"Unsupported wallpaper format: {suffix}")
+
+        # Hash the file contents to deduplicate
+        file_hash = hashlib.sha256(src.read_bytes()).hexdigest()
+        managed_path = self._assets_dir / f"{file_hash}{suffix}"
+
+        if not managed_path.exists():
+            shutil.copy2(src, managed_path)
+
+        return str(managed_path.resolve())
 
     @staticmethod
     def _atomic_write(target: Path, data: dict) -> None:

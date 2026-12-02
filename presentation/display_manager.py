@@ -43,8 +43,8 @@ def pick_default_audience_screen(screens: list[ScreenInfo]) -> int:
 def move_window_to_screen(window, index: int) -> bool:
     """Move a QWidget-based window to the given screen index.
 
-    A QWidget has no ``setScreen``; we must ensure it has a native QWindow
-    handle, then move that handle.
+    FIX: This function no longer calls showFullScreen(). It only positions
+    the window. Visibility is managed by the operator via show/hide controls.
     """
     screens = QGuiApplication.screens()
     if not screens or index < 0 or index >= len(screens):
@@ -53,7 +53,6 @@ def move_window_to_screen(window, index: int) -> bool:
 
     target = screens[index]
 
-    # Force creation of the native window so a QWindow handle exists.
     window.setAttribute(Qt.WidgetAttribute.WA_NativeWindow, True)
     window.winId()
 
@@ -64,5 +63,4 @@ def move_window_to_screen(window, index: int) -> bool:
 
     handle.setScreen(target)
     window.setGeometry(target.geometry())
-    window.showFullScreen()
     return True

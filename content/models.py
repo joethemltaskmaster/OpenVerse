@@ -88,12 +88,6 @@ class ContentItem:
 
 @dataclass(frozen=True)
 class ManualSlide:
-    """A slide ready for audience rendering.
-
-    ``blocks`` is preserved from the source ``SlideContent`` so the renderer
-    can distinguish stanzas from paragraphs (rather than guessing from
-    punctuation).
-    """
     slide_id: str
     title: str
     body: str
@@ -160,6 +154,12 @@ class PresentationProfile:
     margin_left: int = 80
     margin_right: int = 80
     background_color: str = "#0b0d10"
+
+    # Wallpaper configuration
+    background_image: Optional[str] = None
+    background_fit: str = "cover"  # cover, contain, stretch
+    background_overlay_opacity: int = 25  # 0-100
+
     foreground_color: str = "#f4f1ea"
     accent_color: str = "#d8c48a"
     image_fit: str = "contain"
@@ -174,12 +174,6 @@ class PresentationProfile:
 
 @dataclass
 class DraftPresentation:
-    """Operator-editable draft.
-
-    Approval is revision-bound: ``approved`` is True only while
-    ``approved_revision == revision``. Any structural or textual edit
-    increments ``revision`` and invalidates approval.
-    """
     id: str
     content_id: str
     title: str
