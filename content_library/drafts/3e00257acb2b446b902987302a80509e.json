@@ -5,7 +5,7 @@
   "slides": [
     {
       "slide_id": "s0",
-      "body": "Sample copy of our already-typed, formatted, aligned & well proof-read of Christ Apostolic Church Hymn Book (English Version)\n\nIt contains first 10 hymns of  hymn book\n\nWebsite:\twww.fulfillmentict.com\n\nE-mail:\tsupport@fulfillmentict.com\n\nCare line:\t+2348073528899\n\nImportant Notice for Navigation\n\n*** For Computer (Desktop, Laptop, Mini PC etc)\n\nTo Navigate, press Control Key from the keyboard and click (ctrl + click)on the desired number, it will automatically take you there.\n\n*** For other devices (ipad, palmtop, phone etc)\n\nYou must have Word Processor on the device (e.g. Kingsoft Office Suite, WPS office Processor etc). Just click on your desired number & it will take you there.\n\n1\t2\t3\t4\t5\t6\t7\t8\t9\t10Hymn 1:\n\nGreat Shepherd of thy people, hear;\n\nthy presence now display;\n\nas thou hast given a place for prayer,\n\nso give us hearts to pray.\n\nShoe us some token of thy love\n\nOur fainting hope to raise,\n\nAnd pour thy blessing from above",
+      "body": "Sample copy of our already-typed, formatted, aligned & well proof-read of Christ Apostolic Church Hymn Book (English Version)\nIt contains first 10 hymns of  hymn book\nWebsite:\twww.fulfillmentict.com\nE-mail:\tsupport@fulfillmentict.com\nCare line:\t+2348073528899\nImportant Notice for Navigation\n*** For Computer (Desktop, Laptop, Mini PC etc)\nTo Navigate, press Control Key from the keyboard and click (ctrl + click)on the desired number, it will automatically take you there.",
       "blocks": [
         {
           "kind": "paragraph",
@@ -86,7 +86,26 @@
           "page_number": null,
           "image_path": null,
           "source_meta": {}
-        },
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        4,
+        14,
+        16,
+        17,
+        18,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "slide_id": "s1",
+      "body": "*** For other devices (ipad, palmtop, phone etc)\nYou must have Word Processor on the device (e.g. Kingsoft Office Suite, WPS office Processor etc). Just click on your desired number & it will take you there.\n\n1\t2\t3\t4\t5\t6\t7\t8\t9\t10Hymn 1:\nGreat Shepherd of thy people, hear;\nthy presence now display;\nas thou hast given a place for prayer,\nso give us hearts to pray.\nShoe us some token of thy love\nOur fainting hope to raise,\nAnd pour thy blessing from above",
+      "blocks": [
         {
           "kind": "paragraph",
           "text": "*** For other devices (ipad, palmtop, phone etc)",
@@ -192,14 +211,6 @@
       "image_path": null,
       "page_number": null,
       "source_block_indices": [
-        4,
-        14,
-        16,
-        17,
-        18,
-        21,
-        22,
-        23,
         24,
         25,
         27,
@@ -213,8 +224,8 @@
       ]
     },
     {
-      "slide_id": "s1",
-      "body": "That we may render praise,\n\nWithin these walls let holy peace\n\nand love and concord dwell;\n\nhere give the troubled conscience ease;\n\nthe wounded spirit heal.\n\nThe hearing ear, the seeing eye,\n\nthe contrite heart bestow;\n\nand shine upon us from on high,\n\nthat we in grace may grow.\n\nMay we in faith receive thy Word,\n\nin faith address our prayers;\n\nand in the presence of the Lord",
+      "slide_id": "s2",
+      "body": "That we may render praise,\n\nWithin these walls let holy peace\n\nand love and concord dwell;\n\nhere give the troubled conscience ease;\n\nthe wounded spirit heal.\n\nThe hearing ear, the seeing eye,\n\nthe contrite heart bestow;\n\nand shine upon us from on high,\n\nthat we in grace may grow.\n\nMay we in faith receive thy Word,\n\nin faith address our prayers;\n\nand in the presence of the Lord\n\nunburden all our cares.\n\nAmen\n\nHymn  2\n\nRemember me, O Lord, with Thy favour.\n\nPs. 106:4\n\nLove divine, all loves excelling,\n\nJoy of heaven to earth come down;\n\nFix in us thy humble dwelling;\n\nAll thy faithful mercies crown!\n\nJesus, Thou art all compassion,\n\nPure unbounded love Thou art;\n\nVisit us with Thy salvation;",
       "blocks": [
         {
           "kind": "paragraph",
@@ -335,30 +346,7 @@
           "page_number": null,
           "image_path": null,
           "source_meta": {}
-        }
-      ],
-      "kind": "text",
-      "image_path": null,
-      "page_number": null,
-      "source_block_indices": [
-        36,
-        38,
-        39,
-        40,
-        41,
-        43,
-        44,
-        45,
-        46,
-        48,
-        49,
-        50
-      ]
-    },
-    {
-      "slide_id": "s2",
-      "body": "unburden all our cares.\n\nAmen\n\nHymn  2\n\nRemember me, O Lord, with Thy favour.\n\nPs. 106:4\n\nLove divine, all loves excelling,\n\nJoy of heaven to earth come down;\n\nFix in us thy humble dwelling;\n\nAll thy faithful mercies crown!\n\nJesus, Thou art all compassion,\n\nPure unbounded love Thou art;\n\nVisit us with Thy salvation;",
-      "blocks": [
+        },
         {
           "kind": "paragraph",
           "text": "unburden all our cares.",
@@ -484,6 +472,18 @@
       "image_path": null,
       "page_number": null,
       "source_block_indices": [
+        36,
+        38,
+        39,
+        40,
+        41,
+        43,
+        44,
+        45,
+        46,
+        48,
+        49,
+        50,
         51,
         52,
         61,
@@ -500,7 +500,7 @@
     },
     {
       "slide_id": "s3",
-      "body": "Enter every trembling heart.\n\nCome, Almighty to deliver,\n\nLet us all Thy life receive;\n\nSuddenly return and never,\n\nNever more Thy temples leave.\n\nThee we would be always blessing,\n\nServe Thee as Thy hosts above,\n\nPray and praise Thee without ceasing,\n\nGlory in Thy perfect love.\n\nFinish, then, Thy new creation;\n\nPure and spotless let us be.\n\nLet us see Thy great salvation",
+      "body": "Enter every trembling heart.\n\nCome, Almighty to deliver,\n\nLet us all Thy life receive;\n\nSuddenly return and never,\n\nNever more Thy temples leave.\n\nThee we would be always blessing,\n\nServe Thee as Thy hosts above,\n\nPray and praise Thee without ceasing,\n\nGlory in Thy perfect love.\n\nFinish, then, Thy new creation;\n\nPure and spotless let us be.\n\nLet us see Thy great salvation\n\nPerfectly restored in Thee;\n\nChanged from glory into glory,\n\nTill in heaven we take our place,\n\nTill we cast our crowns before Thee,\n\nLost in wonder, love, and praise.\n\nAmen\n\nHymn 3\n\nAwake Psaltery and harp, I myself will awake early  Ps 10   8:2\n\nAwake, my soul, and with the sun\n\nThy daily stage of duty run;\n\nShake off dull sloth, and joyful rise,",
       "blocks": [
         {
           "kind": "paragraph",
@@ -621,30 +621,7 @@
           "page_number": null,
           "image_path": null,
           "source_meta": {}
-        }
-      ],
-      "kind": "text",
-      "image_path": null,
-      "page_number": null,
-      "source_block_indices": [
-        72,
-        74,
-        75,
-        76,
-        77,
-        78,
-        79,
-        80,
-        81,
-        83,
-        84,
-        85
-      ]
-    },
-    {
-      "slide_id": "s4",
-      "body": "Perfectly restored in Thee;\n\nChanged from glory into glory,\n\nTill in heaven we take our place,\n\nTill we cast our crowns before Thee,\n\nLost in wonder, love, and praise.\n\nAmen\n\nHymn 3\n\nAwake Psaltery and harp, I myself will awake early  Ps 10   8:2\n\nAwake, my soul, and with the sun\n\nThy daily stage of duty run;\n\nShake off dull sloth, and joyful rise,",
-      "blocks": [
+        },
         {
           "kind": "paragraph",
           "text": "Perfectly restored in Thee;",
@@ -760,6 +737,18 @@
       "image_path": null,
       "page_number": null,
       "source_block_indices": [
+        72,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        83,
+        84,
+        85,
         86,
         87,
         88,
@@ -774,8 +763,8 @@
       ]
     },
     {
-      "slide_id": "s5",
-      "body": "To pay thy morning sacrifice.\n\nThy precious time misspent, redeem,\n\nEach present day thy last esteem,\n\nImprove thy talent with due care;\n\nFor the great day thyself prepare.\n\nLet all thy converse be since,\n\nThy conscience as the noontide clear,\n\nThink how all seeing God thy ways\n\nAnd all thy secret thoughts surveys.\n\nBy influence of the light Divine\n\nLet thy own light to others shine;\n\nReflect all Heav’n’s propitious rays",
+      "slide_id": "s4",
+      "body": "To pay thy morning sacrifice.\nThy precious time misspent, redeem,\nEach present day thy last esteem,\nImprove thy talent with due care;\nFor the great day thyself prepare.\nLet all thy converse be since,\nThy conscience as the noontide clear,\nThink how all seeing God thy ways\nAnd all thy secret thoughts surveys.\nBy influence of the light Divine\nLet thy own light to others shine;\nReflect all Heav’n’s propitious rays\nIn ardent love and cheerful praise\nWake, and lift up thyself, my heart\nAnd with the angels bear thy part,\nWho all night long unwearied sing\nHigh praise to the eternal King.\nI wake, I wake, ye heav’nly choir,\nMay your devotion me inspire,\nThat I, like you, my age may spend,\nLike you may on my God attend.\nAmen\nHymn 4\nForth in Thy name O Lord I go\nForth in Thy name, O Lord I go,\nMy daily labour to pursue,\nThee, only Thee, resolved to know\nIn all I think, or speak, or do.\nThe task Thy wisdom hath assigned\nO let me cheerfully fulfil,\nIn all my works Thy presence find,\nAnd prove Thy acceptable will.\nPreserve me from my calling’s snare,\nAnd hide my sample heart above,\nAbove the thorns of choking care\nHe gilded baits of worldly love.",
       "blocks": [
         {
           "kind": "paragraph",
@@ -896,30 +885,7 @@
           "page_number": null,
           "image_path": null,
           "source_meta": {}
-        }
-      ],
-      "kind": "text",
-      "image_path": null,
-      "page_number": null,
-      "source_block_indices": [
-        101,
-        103,
-        104,
-        105,
-        106,
-        108,
-        109,
-        110,
-        111,
-        113,
-        114,
-        115
-      ]
-    },
-    {
-      "slide_id": "s6",
-      "body": "In ardent love and cheerful praise\n\nWake, and lift up thyself, my heart\n\nAnd with the angels bear thy part,\n\nWho all night long unwearied sing\n\nHigh praise to the eternal King.\n\nI wake, I wake, ye heav’nly choir,\n\nMay your devotion me inspire,\n\nThat I, like you, my age may spend,\n\nLike you may on my God attend.\n\nAmen\n\nHymn 4\n\nForth in Thy name O Lord I go",
-      "blocks": [
+        },
         {
           "kind": "paragraph",
           "text": "In ardent love and cheerful praise",
@@ -1039,30 +1005,7 @@
           "page_number": null,
           "image_path": null,
           "source_meta": {}
-        }
-      ],
-      "kind": "text",
-      "image_path": null,
-      "page_number": null,
-      "source_block_indices": [
-        116,
-        118,
-        119,
-        120,
-        121,
-        123,
-        124,
-        125,
-        126,
-        127,
-        128,
-        129
-      ]
-    },
-    {
-      "slide_id": "s7",
-      "body": "Forth in Thy name, O Lord I go,\n\nMy daily labour to pursue,\n\nThee, only Thee, resolved to know\n\nIn all I think, or speak, or do.\n\nThe task Thy wisdom hath assigned\n\nO let me cheerfully fulfil,\n\nIn all my works Thy presence find,\n\nAnd prove Thy acceptable will.\n\nPreserve me from my calling’s snare,\n\nAnd hide my sample heart above,\n\nAbove the thorns of choking care\n\nHe gilded baits of worldly love.",
-      "blocks": [
+        },
         {
           "kind": "paragraph",
           "text": "Forth in Thy name, O Lord I go,",
@@ -1188,6 +1131,30 @@
       "image_path": null,
       "page_number": null,
       "source_block_indices": [
+        101,
+        103,
+        104,
+        105,
+        106,
+        108,
+        109,
+        110,
+        111,
+        113,
+        114,
+        115,
+        116,
+        118,
+        119,
+        120,
+        121,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
         130,
         131,
         132,
@@ -1203,7 +1170,7 @@
       ]
     },
     {
-      "slide_id": "s8",
+      "slide_id": "s5",
       "body": "Thee may I set at my right hand,\n\nWhose eyes my inmost substance see,\n\nAnd labour on at Thy command,\n\nAnd offer all my works to Thee.\n\nGive me to bear Thy easy yoke,\n\nAnd every moment watch and pray,\n\nAnd still to things eternal look,\n\nAnd hasten to Thy glorious day,\n\nFor Thee delightfully employ\n\nWhate’er Thy bounteous grace hath giv’n,\n\nAnd run my course with even joy,\n\nAnd closely walk with Thee to heaven.",
       "blocks": [
         {
@@ -1346,7 +1313,7 @@
       ]
     },
     {
-      "slide_id": "s9",
+      "slide_id": "s6",
       "body": "Amen\n\nHymn 5:\n\nCome to me.  Lord, when first I wake.\n\nAs the faint lights of morning break;\n\nBid purest thoughts within me rise,\n\nLike crystal dew-drops to the skies.\n\nCome to me in the sultry noon.\n\nOr earth’s low communing will soon\n\nOf thy dear face, eclipse the light,\n\nAnd change my fairest day to night.\n\nCome to me in the evening shade,\n\nAnd if my heart from thee",
       "blocks": [
         {
@@ -1489,7 +1456,7 @@
       ]
     },
     {
-      "slide_id": "s10",
+      "slide_id": "s7",
       "body": "Hath-strayed.\n\nOh bring it back, and from afar\n\nSmile on me like thine ev’ning star.\n\nCome to me in the midnight hour,\n\nWhen sleep withholds its balmy pow’r;\n\nLet my lone spirit find her rest,\n\nLike John, upon my Saviour’s breast.\n\nCome to me through life’s varied way,\n\nAnd when its pulses ceases to play.\n\nThen, Saviour, bid me come to thee,\n\nThat where thou art, thy child may be.\n\nAmen",
       "blocks": [
         {
@@ -1632,7 +1599,7 @@
       ]
     },
     {
-      "slide_id": "s11",
+      "slide_id": "s8",
       "body": "Hymn 6:\n\nChrist, whose glory fills the skies,\n\nChrist, the true, the only light,\n\nSun of Righteousness, arise,\n\nTriumph o'er the shades of night;\n\nDayspring from on high, be near;\n\nDaystar, in my heart appear.\n\nDark and cheerless is the morn\n\nUnaccompanied by thee;\n\nJoyless is the day's return,\n\nTill thy mercy's beams I see;\n\nTill they inward light impart,",
       "blocks": [
         {
@@ -1775,7 +1742,7 @@
       ]
     },
     {
-      "slide_id": "s12",
+      "slide_id": "s9",
       "body": "Cheer my eyes and warm my heart.\n\nVisit then this soul of mine;\n\nPierce the gloom of sin and grief;\n\nFill me, Radiancy divine,\n\nScatter all my unbelief;\n\nMore and more thyself display,\n\nShining to the perfect day.\n\nAmen\n\nHymn 7:\n\nCome to the morning pray’r,\n\nCome, let us kneel and pray;\n\nPray’r is the Christian pilgrim’s staff",
       "blocks": [
         {
@@ -1918,7 +1885,7 @@
       ]
     },
     {
-      "slide_id": "s13",
+      "slide_id": "s10",
       "body": "To walk with God all day.\n\nAt noon beneath the rock\n\nOf ages rest and pray;\n\nSweet is the shadow from the heat,\n\nWhen the sun smites by the day\n\nAt eve shut to the door,\n\nRound the home-altar pray,\n\nAnd finding there the house of God,\n\nAt heav’n gate close the day.\n\nWhen mid-night seals our eyes,\n\nLet each in spirit say,\n\nI sleep, but my heart waketh, Lord,",
       "blocks": [
         {
@@ -2061,7 +2028,7 @@
       ]
     },
     {
-      "slide_id": "s14",
+      "slide_id": "s11",
       "body": "With thee to watch and pray.\n\nAmen\n\nHymn 8\n\nHe shall cover thee with His feathers – Ps 91:4\n\nThe Morning brights with rosy light\n\nHas waked me from my sleep\n\nFather, I won Thy love laone\n\nThy little one doth keep\n\nAll through the day, I humbly pray\n\nBe Thou my guard and guide\n\nMy sins forgive, and let me live,\n\nLord Jesus, near Thy side",
       "blocks": [
         {
@@ -2204,7 +2171,7 @@
       ]
     },
     {
-      "slide_id": "s15",
+      "slide_id": "s12",
       "body": "Oh make Thy rest within my breast,\n\nGreat Spirit of all grace\n\nMake me like Thee, then shall I be\n\nPrepared to see Thy face\n\nAmen\n\nHymn 9\n\nJesus, Sun of righteousness,\n\nBrightness beam of live divine\n\nWith the early morning rays\n\nDo Thou on our darkness shine,\n\nAnd dispel with purest light\n\nAll our night",
       "blocks": [
         {
@@ -2347,7 +2314,7 @@
       ]
     },
     {
-      "slide_id": "s16",
+      "slide_id": "s13",
       "body": "As on drooping herb and flow’r\n\nFalls the soft refreshing dew,\n\nLet Thy Spirit’s grace and pow’r\n\nAll our weary souls renew;\n\nShow’rs of blessing over all\n\nSoftly fall\n\nLike the sun’s reviving ray,\n\nMay Thy love with tender glow\n\nAll our coldness melt away,\n\nWarm  and cheer us forth to go,\n\nGladly sere Thee and obey\n\nAll the day",
       "blocks": [
         {
@@ -2490,7 +2457,7 @@
       ]
     },
     {
-      "slide_id": "s17",
+      "slide_id": "s14",
       "body": "Oh, our only Hope and Guide\n\nNever leave us nor forsake;\n\nKeep us ever at Thy side\n\nTill th’eternal morning break\n\nMoving on to ’s hill,\n\nHomeward still\n\nLead us all our days and years\n\nIn Thy straight and narrow way;\n\nLead us through the vale of tears\n\nTo the land of perfect day;\n\nWhere Thy people, fully blest,\n\nSafely rest.",
       "blocks": [
         {
@@ -2633,7 +2600,7 @@
       ]
     },
     {
-      "slide_id": "s18",
+      "slide_id": "s15",
       "body": "Amen\n\nHymn 10:\n\nHoly Father, hear me;\n\nThou art my defender;\n\nBe thou ever near me,\n\nLoving, true, and tender.\n\nJesus, blessed master.\n\nLord of life and glory\n\nBid the hours fly faster,\n\nTill i kneel before thee.\n\nComforter denignest,\n\nWho abiding in me",
       "blocks": [
         {
@@ -2776,7 +2743,7 @@
       ]
     },
     {
-      "slide_id": "s19",
+      "slide_id": "s16",
       "body": "All my need divinest,\n\nMove me, draw me, win me.\n\nHoly, Holy,Holy,\n\nCome and leave me never,\n\nThine abode most lowly,\n\nOnly Thine for ever.\n\nAmen\n\nOrder for Full Version that contains all Hymns now! Go to www.fulfillmentict.com",
       "blocks": [
         {
@@ -2889,6 +2856,9 @@
     "margin_left": 120,
     "margin_right": 120,
     "background_color": "#0b0d10",
+    "background_image": null,
+    "background_fit": "cover",
+    "background_overlay_opacity": 25,
     "foreground_color": "#f4f1ea",
     "accent_color": "#d8c48a",
     "image_fit": "contain"
@@ -5305,8 +5275,9 @@
       "source_meta": {}
     }
   ],
-  "approved": true,
-  "approved_at": "2026-11-30T19:00:49.794692+00:00",
-  "modified_at": "2026-11-30T19:00:49.794692+00:00",
+  "revision": 7,
+  "approved_revision": 7,
+  "approved_at": "2026-12-02T10:30:18.086154+00:00",
+  "modified_at": "2026-12-02T10:12:11.071342+00:00",
   "extraction_mode": "text"
 }

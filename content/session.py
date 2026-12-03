@@ -1,16 +1,30 @@
-"""Runtime session + draft editor with revision-tracked approval."""
+"""Manual presentation navigation and revision-safe draft editing."""
 from __future__ import annotations
 
+from dataclasses import replace
 from datetime import datetime, timezone
 
 from .models import DraftPresentation, ManualPresentation, SlideContent
+from .analysis import split_preserving_stanzas
 
 
 class ManualPresentationSession:
-    def __init__(self, presentation: ManualPresentation):
+    def __init__(self, presentation: ManualPresentation, start_index: int = 0):
+        if not presentation.slides:
+            raise ValueError("A manual presentation must contain at least one slide.")
+        if not 0 <= start_index < len(presentation.slides):
+            raise IndexError("start_index is outside the presentation.")
         self.presentation = presentation
-        self._index = 0
+        self._index = start_index
         self._ended = False
+
+    @property
+    def profile(self):
+        return self.presentation.profile
+
+    @property
+    def index(self) -> int:
+        return self._index
 
     def current(self):
         if self._ended or not self.presentation.slides:
@@ -29,6 +43,19 @@ class ManualPresentationSession:
         self._index -= 1
         return True
 
+    def replace_current(self, slide, profile=None) -> bool:
+        """Replace the currently live slide after an explicit operator update."""
+        if self._ended or self.current() is None or slide.slide_id != self.current().slide_id:
+            return False
+        slides = list(self.presentation.slides)
+        slides[self._index] = slide
+        self.presentation = replace(
+            self.presentation,
+            slides=tuple(slides),
+            profile=profile if profile is not None else self.presentation.profile,
+        )
+        return True
+
     def end(self) -> None:
         self._ended = True
 
@@ -42,106 +69,87 @@ class ManualPresentationSession:
 
 
 class DraftEditor:
-    """Mutating operations on a ``DraftPresentation``.
+    """Mutates a draft only through explicit methods; construction is inert.
 
-    Every content-affecting change bumps ``draft.revision`` and clears
-    approval (``approved_revision`` stays behind ``revision``).
+    Every content/profile mutation increments revision and invalidates approval.
+    Calling approve() records approval for the current revision without changing it.
     """
-
     def __init__(self, draft: DraftPresentation):
         self.draft = draft
-        # FIX: Removed self._touch() here. Opening an editor must not invalidate approval.
 
     def _touch(self) -> None:
-        self.draft.modified_at = datetime.now(timezone.utc).isoformat()
         self.draft.revision += 1
-
-    def _reindex(self) -> None:
-        self.draft.slides = [
-            SlideContent(
-                slide_id=f"s{i}", body=s.body, blocks=s.blocks,
-                kind=s.kind, image_path=s.image_path,
-                page_number=s.page_number,
-                source_block_indices=s.source_block_indices,
-            )
-            for i, s in enumerate(self.draft.slides)
-        ]
-        self._touch()
+        self.draft.approved_revision = None
+        self.draft.approved_at = None
+        self.draft.modified_at = datetime.now(timezone.utc).isoformat()
 
     def split(self, index: int) -> bool:
-        if index < 0 or index >= len(self.draft.slides):
+        if not 0 <= index < len(self.draft.slides):
             return False
-        s = self.draft.slides[index]
-        if s.kind != "text":
+        slide = self.draft.slides[index]
+        lines = slide.body.splitlines()
+        if len(lines) < 2:
             return False
-        blocks = s.body.split("\n\n")
-        if len(blocks) > 1:
-            half = len(blocks) // 2
-            a, b = "\n\n".join(blocks[:half]), "\n\n".join(blocks[half:])
-        else:
-            words = s.body.split()
-            if len(words) < 2:
-                return False
-            mid = len(words) // 2
-            a, b = " ".join(words[:mid]), " ".join(words[mid:])
-        self.draft.slides[index] = SlideContent(
-            slide_id=s.slide_id, body=a, blocks=s.blocks,
-            kind=s.kind, image_path=s.image_path, page_number=s.page_number,
-            source_block_indices=s.source_block_indices,
+        # Prefer a stanza boundary nearest the midpoint; otherwise split by lines.
+        blank = [i for i, line in enumerate(lines) if not line.strip()]
+        midpoint = len(lines) // 2
+        boundary = min(blank, key=lambda i: abs(i - midpoint)) if blank else midpoint
+        if boundary <= 0 or boundary >= len(lines):
+            boundary = midpoint
+        left, right = "\n".join(lines[:boundary]).strip(), "\n".join(lines[boundary:]).strip()
+        if not left or not right:
+            return False
+        first = replace(
+            slide, slide_id=f"{slide.slide_id}-a", body=left,
+            blocks=tuple(split_preserving_stanzas(left)),
         )
-        self.draft.slides.insert(index + 1, SlideContent(
-            slide_id=f"s{index+1}", body=b, blocks=s.blocks,
-            kind=s.kind, image_path=s.image_path, page_number=s.page_number,
-            source_block_indices=s.source_block_indices,
-        ))
-        self._reindex()
+        second = replace(
+            slide, slide_id=f"{slide.slide_id}-b", body=right,
+            blocks=tuple(split_preserving_stanzas(right)),
+        )
+        self.draft.slides[index:index + 1] = [first, second]
+        self._touch()
         return True
 
     def merge(self, index: int) -> bool:
-        if index < 0 or index + 1 >= len(self.draft.slides):
+        if not 0 <= index < len(self.draft.slides) - 1:
             return False
-        a, b = self.draft.slides[index], self.draft.slides[index + 1]
-        if a.kind != "text" or b.kind != "text":
+        first, second = self.draft.slides[index:index + 2]
+        if first.kind != second.kind or first.kind != "text":
             return False
-        self.draft.slides[index] = SlideContent(
-            slide_id=a.slide_id, body=f"{a.body}\n\n{b.body}".strip(),
-            blocks=a.blocks + b.blocks, kind="text",
-            source_block_indices=a.source_block_indices + b.source_block_indices,
+        merged = replace(
+            first, slide_id=f"{first.slide_id}+{second.slide_id}",
+            body="\n\n".join(part for part in (first.body, second.body) if part),
+            blocks=tuple(first.blocks) + tuple(second.blocks),
+            source_block_indices=tuple(first.source_block_indices) + tuple(second.source_block_indices),
         )
-        del self.draft.slides[index + 1]
-        self._reindex()
+        self.draft.slides[index:index + 2] = [merged]
+        self._touch()
         return True
 
-    def move(self, index: int, delta: int) -> bool:
-        new_index = index + delta
-        if not (0 <= index < len(self.draft.slides)):
+    def move(self, index: int, offset: int) -> bool:
+        target = index + offset
+        if not 0 <= index < len(self.draft.slides) or not 0 <= target < len(self.draft.slides):
             return False
-        if not (0 <= new_index < len(self.draft.slides)):
-            return False
-        slides = self.draft.slides
-        slides[index], slides[new_index] = slides[new_index], slides[index]
-        self._reindex()
+        self.draft.slides[index], self.draft.slides[target] = self.draft.slides[target], self.draft.slides[index]
+        self._touch()
         return True
 
     def edit_body(self, index: int, body: str) -> bool:
-        if index < 0 or index >= len(self.draft.slides):
+        if not 0 <= index < len(self.draft.slides) or not body.strip():
             return False
-        s = self.draft.slides[index]
-        self.draft.slides[index] = SlideContent(
-            slide_id=s.slide_id, body=body, blocks=s.blocks,
-            kind=s.kind, image_path=s.image_path, page_number=s.page_number,
-            source_block_indices=s.source_block_indices,
+        self.draft.slides[index] = replace(
+            self.draft.slides[index], body=body,
+            blocks=tuple(split_preserving_stanzas(body)),
         )
-        self._reindex()
+        self._touch()
         return True
 
     def remove(self, index: int) -> bool:
-        if index < 0 or index >= len(self.draft.slides):
-            return False
-        if len(self.draft.slides) <= 1:
+        if not 0 <= index < len(self.draft.slides):
             return False
         del self.draft.slides[index]
-        self._reindex()
+        self._touch()
         return True
 
     def set_profile(self, profile) -> None:
@@ -151,7 +159,3 @@ class DraftEditor:
     def approve(self) -> None:
         self.draft.approved_revision = self.draft.revision
         self.draft.approved_at = datetime.now(timezone.utc).isoformat()
-
-    def to_runtime(self) -> ManualPresentation:
-        from .builder import build_presentation_from_draft
-        return build_presentation_from_draft(self.draft)

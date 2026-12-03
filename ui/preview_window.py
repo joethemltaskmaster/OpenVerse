@@ -27,6 +27,11 @@ class PreviewWindow(QWidget):
         self._reference.setStyleSheet(
             "background-color: #0b0d10; color: #d8c48a; padding: 6px;")
 
+        self._warning = QLabel("")
+        self._warning.setWordWrap(True)
+        self._warning.setStyleSheet("background: #7a2e16; color: white; padding: 5px;")
+        self._warning.hide()
+
         self._body = QLabel("")
         self._body.setAlignment(Qt.AlignmentFlag.AlignCenter)
         self._body.setStyleSheet("background-color: #0b0d10;")
@@ -36,6 +41,7 @@ class PreviewWindow(QWidget):
         layout.setSpacing(0)
         layout.addWidget(self._header)
         layout.addWidget(self._reference)
+        layout.addWidget(self._warning)
         layout.addWidget(self._body, stretch=1)
 
     def show_preview(self, slide: ManualSlide,
@@ -50,7 +56,15 @@ class PreviewWindow(QWidget):
             f"background-color: {profile.background_color};"
             f"color: {profile.accent_color}; padding: 6px;")
 
-        frame = self._renderer.render_slide(slide, profile, REFERENCE_SIZE)
+        frame, result = self._renderer.render_slide_with_diagnostics(
+            slide, profile, REFERENCE_SIZE
+        )
+        if result is not None and not result.fits:
+            self._warning.setText(result.warning or "Text does not fit the available body area.")
+            self._warning.show()
+        else:
+            self._warning.clear()
+            self._warning.hide()
         self._body.setPixmap(frame.scaled(
             self._body.size(),
             Qt.AspectRatioMode.KeepAspectRatio,
@@ -59,6 +73,8 @@ class PreviewWindow(QWidget):
 
     def clear_preview(self) -> None:
         self._current_slide = None
+        self._warning.clear()
+        self._warning.hide()
         self._reference.clear()
         self._body.clear()
         self._body.setPixmap(QPixmap())

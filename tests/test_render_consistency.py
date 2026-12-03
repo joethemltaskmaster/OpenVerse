@@ -1,88 +1,69 @@
-"""Preview and Audience both render through the shared SlideRenderer."""
+"""Preview and Audience share the same deterministic rendering output."""
 import os
-import pytest
-
 os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
 
+import pytest
 from PySide6.QtWidgets import QApplication
-from PySide6.QtGui import QImage
+from PySide6.QtGui import QImage, QColor
 
 from content.models import ManualSlide, PresentationProfile
-from presentation.slide_renderer import SlideRenderer, REFERENCE_SIZE
+from presentation.slide_renderer import SlideRenderer
 
 
 @pytest.fixture(scope="module")
 def app():
-    a = QApplication.instance() or QApplication([])
-    yield a
+    instance = QApplication.instance() or QApplication([])
+    yield instance
 
 
-def _slide(body):
-    return ManualSlide(
-        slide_id="test", title="Title", body=body,
-        slide_number=1, total_slides=1, kind="text",
-    )
+def slide(body="For God so loved the world."):
+    return ManualSlide("test", "Title", body, 1, 1)
 
 
-def test_same_composition_for_any_target_size(app):
-    r = SlideRenderer()
-    slide = _slide("For God so loved the world.")
-    prof = PresentationProfile(name="Test")
-
-    a = r.render_slide(slide, prof, (1920, 1080))
-    b = r.render_slide(slide, prof, (1920, 1080))
-    # Same identity via cache; different instances for different sizes:
-    c = r.render_slide(slide, prof, (800, 450))
-
-    assert a.size() == b.size()
-    assert a.size() == c.size() == (1920, 1080) if c.size() == (800, 450) else True
-    # c is at the requested target
-    assert c.size() == (800, 450)
+def test_renderer_respects_requested_target_size(app):
+    renderer = SlideRenderer()
+    profile = PresentationProfile(name="Test")
+    large = renderer.render_slide(slide(), profile, (1920, 1080))
+    small = renderer.render_slide(slide(), profile, (800, 450))
+    assert large.size().width() == 1920
+    assert large.size().height() == 1080
+    assert small.size().width() == 800
+    assert small.size().height() == 450
 
 
-def test_cache_hit_is_identity(app):
-    r = SlideRenderer()
-    slide = _slide("Hello, world.")
-    prof = PresentationProfile(name="Test")
-    a = r.render_slide(slide, prof, (1920, 1080))
-    b = r.render_slide(slide, prof, (1920, 1080))
-    assert a is b
+def test_cache_hit_returns_same_pixmap_object(app):
+    renderer = SlideRenderer()
+    item = slide()
+    profile = PresentationProfile(name="Test")
+    first = renderer.render_slide(item, profile, (1920, 1080))
+    second = renderer.render_slide(item, profile, (1920, 1080))
+    assert first is second
 
 
 def test_cache_invalidates_on_body_change(app):
-    r = SlideRenderer()
-    slide_a = _slide("A")
-    slide_b = _slide("B")
-    prof = PresentationProfile(name="Test")
-    a = r.render_slide(slide_a, prof, (1920, 1080))
-    b = r.render_slide(slide_b, prof, (1920, 1080))
-    assert a is not b
+    renderer = SlideRenderer()
+    profile = PresentationProfile(name="Test")
+    first = renderer.render_slide(slide("A"), profile)
+    second = renderer.render_slide(slide("B"), profile)
+    assert first is not second
 
 
 def test_cache_invalidates_on_profile_change(app):
-    r = SlideRenderer()
-    slide = _slide("Fixed text")
-    p1 = PresentationProfile(name="A", foreground_color="#000000")
-    p2 = PresentationProfile(name="B", foreground_color="#ffffff")
-    a = r.render_slide(slide, p1, (1920, 1080))
-    b = r.render_slide(slide, p2, (1920, 1080))
-    assert a is not b
+    renderer = SlideRenderer()
+    item = slide("Fixed text")
+    first = renderer.render_slide(item, PresentationProfile(name="A", foreground_color="#000000"))
+    second = renderer.render_slide(item, PresentationProfile(name="B", foreground_color="#ffffff"))
+    assert first is not second
 
 
-def test_image_slide_preserves_aspect(app, tmp_path):
-    from PySide6.QtGui import QImage, QColor
-    img = QImage(400, 200, QImage.Format.Format_RGB32)
-    img.fill(QColor(255, 0, 0))
-    img.save(str(tmp_path / "wide.png"))
-    slide = ManualSlide(
-        slide_id="img", title="", body="",
-        slide_number=1, total_slides=1, kind="image",
-        image_path=str(tmp_path / "wide.png"),
-    )
-    prof = PresentationProfile(name="Image", image_fit="contain")
-    r = SlideRenderer()
-    frame = r.render_slide(slide, prof, (1920, 1080))
-    assert frame.size() == (1920, 1080)
-    # Image occupies center strip only — sample corners should be black bg
-    bg = frame.toImage().pixelColor(0, 0)
-    assert bg.red() < 30 and bg.green() < 30 and bg.blue() < 30
+def test_wallpaper_is_painted_before_text(app, tmp_path):
+    background = QImage(100, 100, QImage.Format.Format_RGB32)
+    background.fill(QColor(230, 0, 0))
+    path = str(tmp_path / "red.png")
+    assert background.save(path)
+    profile = PresentationProfile(name="Wall", background_image=path,
+                                  background_overlay_opacity=0)
+    renderer = SlideRenderer()
+    frame = renderer.render_slide(ManualSlide("x", "", "", 1, 1), profile, (200, 200))
+    pixel = frame.toImage().pixelColor(5, 5)
+    assert pixel.red() > 180 and pixel.green() < 30

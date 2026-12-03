@@ -3,7 +3,7 @@ import threading
 
 import pytest
 
-from content import ContentItem, ManualPresentationSession, build_presentation
+from ...content import ContentItem, ManualPresentationSession, build_presentation
 from playback.console_display import ConsoleDisplay
 from playback.controller import PlaybackController
 from playback.coordinator import (DisplayMode, PresentationCoordinator,

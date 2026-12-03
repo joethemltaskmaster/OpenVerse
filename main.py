@@ -2,15 +2,13 @@
 from __future__ import annotations
 
 import logging
-import shutil
 import sys
-import uuid
 from dataclasses import replace
 from datetime import datetime, timezone
 from pathlib import Path
 
 from PySide6.QtCore import QObject, QThread, QTimer, Signal, Qt
-from PySide6.QtGui import QGuiApplication, QImageReader
+from PySide6.QtGui import QGuiApplication
 from PySide6.QtWidgets import QApplication, QMessageBox
 
 from presentation.verse_presenter import VersePresenter
@@ -30,8 +28,6 @@ from content import ContentLibrary, ManualPresentationSession, import_content_fi
 
 log = logging.getLogger(__name__)
 
-PROJECT_DIR = Path(__file__).resolve().parent
-WALLPAPER_DIR = PROJECT_DIR / "assets" / "wallpapers"
 AUDIO_SOURCE: str | None = r"C:\Users\Joseph\Desktop\OpenVerse\sermon.mp3"
 
 
@@ -56,25 +52,6 @@ class _ImportWorker(QObject):
             self.failed.emit(str(exc))
         finally:
             self.completed.emit()
-
-
-def _copy_wallpaper_into_library(source_path: str) -> str:
-    """Copy a selected wallpaper into the project so its path remains stable."""
-    source = Path(source_path).expanduser().resolve()
-    if not source.is_file():
-        raise FileNotFoundError(f"Wallpaper file does not exist: {source}")
-    if source.suffix.lower() not in {".jpg", ".jpeg", ".png"}:
-        raise ValueError("Choose a JPG, JPEG or PNG wallpaper.")
-
-    reader = QImageReader(str(source))
-    reader.setAutoTransform(True)
-    if not reader.canRead():
-        raise ValueError(f"Qt cannot read this image: {reader.errorString()}")
-
-    WALLPAPER_DIR.mkdir(parents=True, exist_ok=True)
-    destination = WALLPAPER_DIR / f"{uuid.uuid4().hex}{source.suffix.lower()}"
-    shutil.copy2(source, destination)
-    return str(destination)
 
 
 def _assign_projector_screen(projector: AudienceWindow, screen_index: int) -> bool:
@@ -129,16 +106,18 @@ def main() -> None:
     presenter = VersePresenter(VersionLookup())
     controller = PlaybackController()
     library = ContentLibrary()
+    global_background_profile = library.load_global_profile()
 
     # 1. Create separate live-monitor and projector surfaces.
     live_monitor = AudienceWindow(embedded=True)
     projector = AudienceWindow(embedded=False)
 
     # Only LIVE surfaces receive coordinator updates. Draft Preview is excluded.
-    display_group = DisplayGroup(projector, live_monitor)
+    display_group = DisplayGroup(projector, live_monitor, global_background_profile)
     coordinator = PresentationCoordinator(controller, display_group)
 
     operator = OperatorWindow(live_monitor=live_monitor, projector=projector)
+    operator.set_global_background(global_background_profile)
 
     # 2. Select the default projector display without showing the projector.
     screens = list_screens()
@@ -223,68 +202,76 @@ def main() -> None:
             source_block_indices=draft_slide.source_block_indices,
             blocks=draft_slide.blocks,
         )
-        operator.preview_widget.show_preview(preview_slide, draft.profile)
+        preview_profile = display_group.profile_for_manual(draft.profile)
+        operator.preview_widget.show_preview(preview_slide, preview_profile)
         operator.set_status(
             f"Previewing slide {index + 1} of {len(draft.slides)} — not live."
         )
 
     operator.request_preview_slide.connect(handle_preview_slide)
 
-    # 6. Profile selection: the supplied OperatorWindow signal emits a profile NAME.
+    # 6. Profile selection sends a PresentationProfile object (not a name).
     def apply_profile_to_current_draft(profile) -> None:
         draft = operator._draft
         if draft is None:
             operator.set_status("Load a draft before changing its typography.")
             return
+        # The background is application-global; do not store per-song wallpaper.
+        profile = replace(
+            profile,
+            background_color=global_background_profile.background_color,
+            background_image=global_background_profile.background_image,
+            background_fit=global_background_profile.background_fit,
+            background_overlay_opacity=global_background_profile.background_overlay_opacity,
+        )
         if draft.profile.to_dict() == profile.to_dict():
             return
-
         operator.set_draft(_updated_profile_draft(draft, profile))
-        operator.set_status(
-            "Presentation style updated. Review and approve the new draft."
-        )
+        operator.set_status("Typography updated. Review and approve the revised draft.")
 
-    def handle_profile_change(profile_name: str) -> None:
-        from content.profiles import builtin_profiles
-        profile = builtin_profiles().get(profile_name)
-        if profile is None:
-            operator.set_status(f"Unknown presentation profile: {profile_name}")
+    def handle_profile_change(profile) -> None:
+        if isinstance(profile, str):  # backward compatibility with older UI builds
+            from content.profiles import builtin_profiles
+            profile = builtin_profiles().get(profile)
+        if profile is None or not hasattr(profile, "to_dict"):
+            operator.set_status("Invalid presentation profile selection.")
             return
         apply_profile_to_current_draft(profile)
 
     operator.request_profile_change.connect(handle_profile_change)
 
-    # 7. Wallpaper support. See required UI/model/renderer changes below this file.
-    def handle_wallpaper_selected(source_path: str) -> None:
-        draft = operator._draft
-        if draft is None:
-            QMessageBox.information(
-                operator, "No draft loaded",
-                "Load a presentation before selecting its wallpaper.",
-            )
-            return
+    # 7. A single global background is shared by hymns and Bible verse output.
+    def apply_global_background(profile) -> None:
+        nonlocal global_background_profile
+        global_background_profile = replace(
+            global_background_profile,
+            background_color=profile.background_color,
+            background_image=profile.background_image,
+            background_fit=profile.background_fit,
+            background_overlay_opacity=profile.background_overlay_opacity,
+        )
+        display_group.set_global_background(global_background_profile)
+        library.save_global_profile(global_background_profile)
+        operator.set_global_background(global_background_profile)
+        # Refresh the current Preview using its own typography profile plus
+        # the newly selected global background.
+        if operator._draft is not None:
+            row = operator._draft_list.currentRow()
+            if row >= 0:
+                handle_preview_slide(row)
+        operator.set_status("Global presentation background updated for hymns and Bible verses.")
 
+    operator.request_background_change.connect(apply_global_background)
+
+    def handle_wallpaper_selected(source_path: str) -> None:
         try:
-            managed_path = _copy_wallpaper_into_library(source_path)
-            # PresentationProfile must define background_image.
-            new_profile = replace(draft.profile, background_image=managed_path)
-            apply_profile_to_current_draft(new_profile)
-        except (TypeError, RuntimeError) as exc:
-            log.exception("Wallpaper profile fields are not configured")
-            QMessageBox.warning(
-                operator,
-                "Wallpaper support is not fully configured",
-                "Add background_image, background_fit and "
-                "background_overlay_opacity to PresentationProfile, and "
-                "implement wallpaper painting in SlideRenderer.\n\n"
-                f"Technical detail: {exc}",
-            )
+            managed_path = library.import_wallpaper(source_path)
+            updated = replace(global_background_profile, background_image=managed_path)
+            apply_global_background(updated)
         except Exception as exc:
-            log.exception("Could not apply wallpaper")
+            log.exception("Could not apply global wallpaper")
             QMessageBox.warning(operator, "Wallpaper failed", str(exc))
 
-    # OperatorWindow must declare request_wallpaper_selected = Signal(str)
-    # and emit it from its wallpaper file-picker button.
     operator.request_wallpaper_selected.connect(handle_wallpaper_selected)
 
     # 8. Approve, save and present.
@@ -329,6 +316,42 @@ def main() -> None:
             QMessageBox.warning(operator, "Presentation failed", str(exc))
 
     operator.request_present_content.connect(handle_present_draft)
+
+    def runtime_slide_at(draft, index):
+        from content.builder import build_presentation_from_draft
+        runtime = build_presentation_from_draft(draft)
+        if not 0 <= index < len(runtime.slides):
+            raise IndexError("Selected slide is outside the current draft.")
+        return runtime, runtime.slides[index]
+
+    def handle_present_selected_slide(index: int) -> None:
+        try:
+            draft = operator._draft
+            if draft is None or not draft.approved:
+                raise ValueError("Approve the current draft revision before presenting.")
+            runtime, _slide = runtime_slide_at(draft, index)
+            session = ManualPresentationSession(runtime, start_index=index)
+            coordinator.present_manual(session)
+            operator.set_status(f"Presented slide {index + 1} directly to Live.")
+        except Exception as exc:
+            log.exception("Direct selected-slide presentation failed")
+            QMessageBox.warning(operator, "Cannot present selected slide", str(exc))
+
+    operator.request_present_selected_slide.connect(handle_present_selected_slide)
+
+    def handle_update_live(index: int) -> None:
+        try:
+            draft = operator._draft
+            if draft is None or not draft.approved:
+                raise ValueError("Approve the edited draft revision before updating Live.")
+            runtime, slide = runtime_slide_at(draft, index)
+            if not coordinator.update_manual_slide(slide, runtime.profile):
+                raise ValueError("The selected slide is not the slide currently live. Present it first, or select the live slide.")
+            operator.set_status("Live slide refreshed with the approved revision.")
+        except Exception as exc:
+            QMessageBox.warning(operator, "Cannot update Live", str(exc))
+
+    operator.request_update_live.connect(handle_update_live)
 
     # Saving preserves work but does not approve or project it.
     def save_draft() -> None:

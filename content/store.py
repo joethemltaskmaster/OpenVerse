@@ -1,118 +1,113 @@
-"""JSON-backed persistence and managed asset storage."""
+"""JSON-backed content, draft and global presentation-settings store."""
 from __future__ import annotations
 
-import hashlib
 import json
-import logging
-import shutil
 from pathlib import Path
-from typing import Optional
 
 from .models import ContentItem, DraftPresentation, PresentationProfile
-
-log = logging.getLogger(__name__)
 
 
 class ContentLibrary:
     def __init__(self, directory: str | Path | None = None):
-        if directory is None:
-            directory = Path(__file__).resolve().parent.parent / "content_library"
-        self.directory = Path(directory)
+        root = Path(__file__).resolve().parent.parent
+        self.directory = Path(directory) if directory is not None else root / "content_library"
+        self.drafts_directory = self.directory / "drafts"
+        self.wallpapers_directory = self.directory / "assets" / "wallpapers"
         self.directory.mkdir(parents=True, exist_ok=True)
+        self.drafts_directory.mkdir(parents=True, exist_ok=True)
+        self.wallpapers_directory.mkdir(parents=True, exist_ok=True)
 
-        self._items_dir = self.directory / "items"
-        self._drafts_dir = self.directory / "drafts"
-        self._profiles_dir = self.directory / "profiles"
-        self._assets_dir = self.directory / "assets" / "wallpapers"
+    @staticmethod
+    def _atomic_json(path: Path, data: dict) -> None:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        temp = path.with_suffix(path.suffix + ".tmp")
+        temp.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+        temp.replace(path)
 
-        for d in (self._items_dir, self._drafts_dir, self._profiles_dir, self._assets_dir):
-            d.mkdir(parents=True, exist_ok=True)
-
-    # ---- Content items -------------------------------------------------
     def save(self, item: ContentItem) -> None:
-        target = self._items_dir / f"{item.id}.json"
-        self._atomic_write(target, item.to_dict())
+        self._atomic_json(self.directory / f"{item.id}.json", item.to_dict())
 
     def load_all(self) -> list[ContentItem]:
-        items: list[ContentItem] = []
-        for path in sorted(self._items_dir.glob("*.json")):
+        items = []
+        for path in sorted(self.directory.glob("*.json")):
+            if path.name == "global_presentation_profile.json":
+                continue
+            try:
+                items.append(ContentItem.from_dict(json.loads(path.read_text(encoding="utf-8"))))
+            except (OSError, ValueError, TypeError, KeyError):
+                continue
+        return sorted(items, key=lambda item: item.created_at)
+
+    def save_draft(self, draft: DraftPresentation) -> None:
+        self._atomic_json(self.drafts_directory / f"{draft.id}.json", draft.to_dict())
+
+    def load_draft(self, draft_or_content_id: str) -> DraftPresentation | None:
+        """Load by draft ID or content ID for backward-compatible callers."""
+        candidates = [
+            self.drafts_directory / f"{draft_or_content_id}.json",
+            self.drafts_directory / f"draft-{draft_or_content_id}.json",
+        ]
+        for path in candidates:
+            if path.is_file():
+                try:
+                    return DraftPresentation.from_dict(json.loads(path.read_text(encoding="utf-8")))
+                except (OSError, ValueError, TypeError, KeyError):
+                    return None
+
+        # Fallback for drafts whose IDs do not follow the draft-<content_id> convention.
+        for path in sorted(self.drafts_directory.glob("*.json")):
             try:
                 data = json.loads(path.read_text(encoding="utf-8"))
-                items.append(ContentItem.from_dict(data))
-            except Exception:
-                log.exception("Skipping unreadable content record %s", path)
-        return sorted(items, key=lambda x: x.created_at)
+                if data.get("content_id") == draft_or_content_id:
+                    return DraftPresentation.from_dict(data)
+            except (OSError, ValueError, TypeError, KeyError):
+                continue
+        return None
 
-    def delete(self, item_id: str) -> bool:
-        if not item_id or Path(item_id).name != item_id:
-            raise ValueError("Invalid content item ID.")
-        item_target = self._items_dir / f"{item_id}.json"
-        draft_target = self._drafts_dir / f"{item_id}.json"
+    def delete(self, content_id: str) -> bool:
+        """Delete a content item and all drafts associated with its content ID."""
         removed = False
-        for t in (item_target, draft_target):
-            if t.exists():
-                t.unlink()
+        item_path = self.directory / f"{content_id}.json"
+        if item_path.is_file():
+            item_path.unlink()
+            removed = True
+
+        for path in self.drafts_directory.glob("*.json"):
+            should_delete = path.stem == content_id or path.stem == f"draft-{content_id}"
+            if not should_delete:
+                try:
+                    data = json.loads(path.read_text(encoding="utf-8"))
+                    should_delete = data.get("content_id") == content_id
+                except (OSError, ValueError, TypeError):
+                    should_delete = False
+            if should_delete:
+                path.unlink(missing_ok=True)
                 removed = True
         return removed
 
-    # ---- Draft presentations -------------------------------------------
-    def save_draft(self, draft: DraftPresentation) -> None:
-        target = self._drafts_dir / f"{draft.content_id}.json"
-        self._atomic_write(target, draft.to_dict())
+    def save_global_profile(self, profile: PresentationProfile) -> None:
+        self._atomic_json(self.directory / "global_presentation_profile.json", profile.to_dict())
 
-    def load_draft(self, content_id: str) -> Optional[DraftPresentation]:
-        target = self._drafts_dir / f"{content_id}.json"
-        if not target.exists():
-            return None
+    def load_global_profile(self) -> PresentationProfile:
+        path = self.directory / "global_presentation_profile.json"
+        if not path.is_file():
+            return PresentationProfile(name="Global")
         try:
-            return DraftPresentation.from_dict(
-                json.loads(target.read_text(encoding="utf-8")))
-        except Exception:
-            log.exception("Could not read draft %s", content_id)
-            return None
+            return PresentationProfile.from_dict(json.loads(path.read_text(encoding="utf-8")))
+        except (OSError, ValueError, TypeError):
+            return PresentationProfile(name="Global")
 
-    # ---- Profiles ------------------------------------------------------
-    def save_profile(self, profile: PresentationProfile) -> None:
-        slug = profile.name.replace(" ", "_").lower()
-        target = self._profiles_dir / f"{slug}.json"
-        self._atomic_write(target, profile.to_dict())
-
-    def load_profiles(self) -> list[PresentationProfile]:
-        out: list[PresentationProfile] = []
-        for path in sorted(self._profiles_dir.glob("*.json")):
-            try:
-                out.append(PresentationProfile.from_dict(
-                    json.loads(path.read_text(encoding="utf-8"))))
-            except Exception:
-                log.exception("Skipping bad profile %s", path)
-        return out
-
-    # ---- Wallpaper assets ----------------------------------------------
     def import_wallpaper(self, source_path: str) -> str:
-        """Copy a wallpaper into managed storage, deduplicating by hash.
-
-        Returns the absolute path to the managed asset.
-        """
-        src = Path(source_path)
-        if not src.is_file():
-            raise FileNotFoundError(f"Wallpaper not found: {source_path}")
-
-        suffix = src.suffix.lower()
-        if suffix not in (".jpg", ".jpeg", ".png"):
-            raise ValueError(f"Unsupported wallpaper format: {suffix}")
-
-        # Hash the file contents to deduplicate
-        file_hash = hashlib.sha256(src.read_bytes()).hexdigest()
-        managed_path = self._assets_dir / f"{file_hash}{suffix}"
-
-        if not managed_path.exists():
-            shutil.copy2(src, managed_path)
-
-        return str(managed_path.resolve())
-
-    @staticmethod
-    def _atomic_write(target: Path, data: dict) -> None:
-        tmp = target.with_suffix(target.suffix + ".tmp")
-        tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2),
-                       encoding="utf-8")
-        tmp.replace(target)
+        import hashlib
+        import shutil
+        source = Path(source_path).expanduser().resolve()
+        if not source.is_file():
+            raise FileNotFoundError(source)
+        suffix = source.suffix.lower()
+        if suffix not in {".jpg", ".jpeg", ".png"}:
+            raise ValueError("Wallpaper must be a JPG, JPEG or PNG image.")
+        digest = hashlib.sha256(source.read_bytes()).hexdigest()
+        destination = self.wallpapers_directory / f"{digest}{suffix}"
+        if not destination.exists():
+            shutil.copy2(source, destination)
+        return str(destination)

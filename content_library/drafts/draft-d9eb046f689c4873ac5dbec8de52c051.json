@@ -1,0 +1,80 @@
+{
+  "id": "draft-d9eb046f689c4873ac5dbec8de52c051",
+  "content_id": "d9eb046f689c4873ac5dbec8de52c051",
+  "title": "cac_logo",
+  "slides": [
+    {
+      "slide_id": "s1",
+      "body": "",
+      "blocks": [
+        {
+          "kind": "image",
+          "text": "",
+          "level": 0,
+          "line_count": 0,
+          "source_index": 0,
+          "page_number": null,
+          "image_path": "C:\\Users\\Joseph\\Desktop\\OpenVerse\\cac_logo.jpg",
+          "source_meta": {
+            "format": ".jpg"
+          }
+        }
+      ],
+      "kind": "image",
+      "image_path": "C:\\Users\\Joseph\\Desktop\\OpenVerse\\cac_logo.jpg",
+      "page_number": null,
+      "source_block_indices": [
+        0
+      ]
+    }
+  ],
+  "profile": {
+    "name": "Image",
+    "font_family": "Georgia",
+    "base_point_size": 48,
+    "weight": 400,
+    "alignment": "center",
+    "vertical_alignment": "middle",
+    "line_leading": 1.0,
+    "paragraph_spacing": 12,
+    "stanza_spacing": 24,
+    "margin_top": 64,
+    "margin_bottom": 64,
+    "margin_left": 100,
+    "margin_right": 100,
+    "background_color": "#000000",
+    "background_image": null,
+    "background_fit": "cover",
+    "background_overlay_opacity": 20,
+    "foreground_color": "#f4f1ea",
+    "accent_color": "#d8c48a",
+    "image_fit": "contain",
+    "word_wrap": true,
+    "auto_font_reduction": true,
+    "min_font_point_size": 22,
+    "break_long_words": false,
+    "body_x_fraction": 0.0,
+    "body_y_fraction": 0.0,
+    "body_width_fraction": 1.0,
+    "body_height_fraction": 1.0
+  },
+  "source_blocks": [
+    {
+      "kind": "image",
+      "text": "",
+      "level": 0,
+      "line_count": 0,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": "C:\\Users\\Joseph\\Desktop\\OpenVerse\\cac_logo.jpg",
+      "source_meta": {
+        "format": ".jpg"
+      }
+    }
+  ],
+  "revision": 0,
+  "approved_revision": 0,
+  "approved_at": "2026-12-03T11:46:05.505092+00:00",
+  "modified_at": null,
+  "extraction_mode": "image"
+}

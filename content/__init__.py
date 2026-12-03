@@ -1,20 +1,36 @@
+"""Public API for OpenVerse content models and services."""
+
 from .models import (
-    ContentItem, SourceBlock, SlideContent, PresentationProfile,
-    ManualSlide, ManualPresentation, DraftPresentation,
+    ContentItem,
+    DraftPresentation,
+    ManualPresentation,
+    ManualSlide,
+    PresentationProfile,
+    SlideContent,
+    SourceBlock,
 )
 from .builder import (
-    build_draft, build_presentation, build_presentation_from_draft,
+    build_draft,
+    build_presentation,
+    build_presentation_from_draft,
 )
-from .session import ManualPresentationSession, DraftEditor
 from .importer import import_content_file
+from .session import DraftEditor, ManualPresentationSession
 from .store import ContentLibrary
-from .profiles import builtin_profiles, suggest_profile
 
 __all__ = [
-    "ContentItem", "SourceBlock", "SlideContent", "PresentationProfile",
-    "ManualSlide", "ManualPresentation", "DraftPresentation",
-    "build_draft", "build_presentation", "build_presentation_from_draft",
-    "ManualPresentationSession", "DraftEditor",
-    "import_content_file", "ContentLibrary",
-    "builtin_profiles", "suggest_profile",
+    "ContentItem",
+    "DraftPresentation",
+    "ManualPresentation",
+    "ManualSlide",
+    "PresentationProfile",
+    "SlideContent",
+    "SourceBlock",
+    "DraftEditor",
+    "ManualPresentationSession",
+    "ContentLibrary",
+    "import_content_file",
+    "build_draft",
+    "build_presentation",
+    "build_presentation_from_draft",
 ]

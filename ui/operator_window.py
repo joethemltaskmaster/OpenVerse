@@ -10,6 +10,7 @@ from PySide6.QtCore import Qt, Signal
 from PySide6.QtWidgets import (
     QCheckBox,
     QComboBox,
+    QColorDialog,
     QFileDialog,
     QGroupBox,
     QHBoxLayout,
@@ -21,6 +22,7 @@ from PySide6.QtWidgets import (
     QPushButton,
     QScrollArea,
     QSlider,
+    QSpinBox,
     QSplitter,
     QVBoxLayout,
     QWidget,
@@ -29,6 +31,15 @@ from PySide6.QtWidgets import (
 from content.models import DraftPresentation, PresentationProfile
 from content.profiles import builtin_profiles
 from ui.preview_window import PreviewWindow
+
+
+BODY_PRESETS = {
+    # x, y, width, height as fractions of the reference slide canvas.
+    "Full area": (0.00, 0.00, 1.00, 1.00),
+    "Upper area": (0.05, 0.05, 0.90, 0.45),
+    "Centre area": (0.08, 0.18, 0.84, 0.64),
+    "Lower third": (0.08, 0.56, 0.84, 0.36),
+}
 
 
 class OperatorWindow(QWidget):
@@ -53,6 +64,8 @@ class OperatorWindow(QWidget):
 
     request_content_upload = Signal(str, str)
     request_present_content = Signal(object)
+    request_present_selected_slide = Signal(int)
+    request_update_live = Signal(int)
     request_content_end = Signal()
     request_content_delete = Signal(str)
 
@@ -77,6 +90,7 @@ class OperatorWindow(QWidget):
     # Public signal consumed by main.py.
     # Carries the selected wallpaper file path.
     request_wallpaper_selected = Signal(str)
+    request_background_change = Signal(object)
 
     # =========================================================
     # PROJECTOR / DISPLAY SIGNALS
@@ -100,10 +114,9 @@ class OperatorWindow(QWidget):
         self._pending = []
         self._draft: DraftPresentation | None = None
 
-        self._current_profile: PresentationProfile = (
-            PresentationProfile(name="Default")
-        )
-
+        self._current_profile: PresentationProfile = PresentationProfile(name="Default")
+        self._background_profile: PresentationProfile = PresentationProfile(name="Global")
+        self._syncing_profile_controls = False
         self._profiles = builtin_profiles()
 
         self.preview_widget = PreviewWindow()
@@ -382,8 +395,10 @@ class OperatorWindow(QWidget):
         self._draft_list = QListWidget()
         self._draft_list.setMinimumHeight(120)
 
-        self._draft_list.itemClicked.connect(
-            self._preview_clicked_slide
+        # Selection changes (mouse or keyboard) load the chosen slide into
+        # Preview. This never changes the Live audience display.
+        self._draft_list.currentRowChanged.connect(
+            self._preview_selected_row
         )
 
         v.addWidget(QLabel("Draft slides:"))
@@ -416,7 +431,9 @@ class OperatorWindow(QWidget):
         ctrl_row = QHBoxLayout()
 
         self._approve_draft_btn = QPushButton("Approve")
-        self._present_btn = QPushButton("Present")
+        self._present_btn = QPushButton("Present all")
+        self._present_selected_btn = QPushButton("Present selected")
+        self._update_live_btn = QPushButton("Update Live")
         self._end_btn = QPushButton("End")
         self._save_btn = QPushButton("Save")
 
@@ -428,6 +445,9 @@ class OperatorWindow(QWidget):
             self._emit_present
         )
 
+        self._present_selected_btn.clicked.connect(self._emit_present_selected_slide)
+        self._update_live_btn.clicked.connect(self._emit_update_live)
+
         self._end_btn.clicked.connect(
             self.request_content_end.emit
         )
@@ -438,6 +458,8 @@ class OperatorWindow(QWidget):
 
         ctrl_row.addWidget(self._approve_draft_btn)
         ctrl_row.addWidget(self._present_btn)
+        ctrl_row.addWidget(self._present_selected_btn)
+        ctrl_row.addWidget(self._update_live_btn)
         ctrl_row.addWidget(self._end_btn)
         ctrl_row.addWidget(self._save_btn)
 
@@ -462,7 +484,75 @@ class OperatorWindow(QWidget):
 
         v.addWidget(self._profile_combo)
 
-        # Wallpaper controls
+        self._font_size_spin = QSpinBox()
+        self._font_size_spin.setRange(12, 180)
+        self._font_size_spin.setSuffix(" pt")
+        self._font_size_spin.valueChanged.connect(self._on_typography_controls_changed)
+
+        self._min_font_spin = QSpinBox()
+        self._min_font_spin.setRange(8, 100)
+        self._min_font_spin.setSuffix(" pt min")
+        self._min_font_spin.valueChanged.connect(self._on_typography_controls_changed)
+
+        self._word_wrap_check = QCheckBox("Automatic word wrap")
+        self._word_wrap_check.toggled.connect(self._on_typography_controls_changed)
+        self._auto_fit_check = QCheckBox("Automatically reduce font to fit")
+        self._auto_fit_check.toggled.connect(self._on_typography_controls_changed)
+
+        self._horizontal_alignment_combo = QComboBox()
+        self._horizontal_alignment_combo.addItems(["left", "center", "right"])
+        self._horizontal_alignment_combo.currentTextChanged.connect(self._on_typography_controls_changed)
+
+        self._vertical_alignment_combo = QComboBox()
+        self._vertical_alignment_combo.addItems(["top", "middle", "bottom"])
+        self._vertical_alignment_combo.currentTextChanged.connect(self._on_typography_controls_changed)
+
+        self._body_position_combo = QComboBox()
+        self._body_position_combo.addItems(["Full area", "Upper area", "Centre area", "Lower third"])
+        self._body_position_combo.currentTextChanged.connect(self._on_typography_controls_changed)
+
+        self._text_color_btn = QPushButton("Text colour")
+        self._text_color_btn.clicked.connect(self._choose_text_colour)
+
+        font_row = QHBoxLayout()
+        font_row.addWidget(QLabel("Requested size:"))
+        font_row.addWidget(self._font_size_spin)
+        font_row.addWidget(self._min_font_spin)
+        v.addLayout(font_row)
+        v.addWidget(self._word_wrap_check)
+        v.addWidget(self._auto_fit_check)
+        horizontal_row = QHBoxLayout()
+        horizontal_row.addWidget(QLabel("Horizontal:"))
+        horizontal_row.addWidget(self._horizontal_alignment_combo)
+        v.addLayout(horizontal_row)
+        align_row = QHBoxLayout()
+        align_row.addWidget(QLabel("Vertical:"))
+        align_row.addWidget(self._vertical_alignment_combo)
+        v.addLayout(align_row)
+        body_row = QHBoxLayout()
+        body_row.addWidget(QLabel("Body position:"))
+        body_row.addWidget(self._body_position_combo)
+        v.addLayout(body_row)
+
+        # Independent body-area inset margins, measured on the 1920x1080
+        # reference canvas and scaled by the LayoutEngine for each output.
+        margin_row = QHBoxLayout()
+        self._margin_spins = {}
+        for key, label in (("margin_top", "Top"), ("margin_bottom", "Bottom"),
+                           ("margin_left", "Left"), ("margin_right", "Right")):
+            spin = QSpinBox()
+            spin.setRange(0, 600)
+            spin.setSuffix(" px")
+            spin.valueChanged.connect(self._on_typography_controls_changed)
+            self._margin_spins[key] = spin
+            margin_row.addWidget(QLabel(label))
+            margin_row.addWidget(spin)
+        v.addLayout(margin_row)
+
+        v.addWidget(self._text_color_btn)
+
+        # Wallpaper controls are global: same image for hymn and Bible output.
+
         wp_row = QHBoxLayout()
 
         self._wp_btn = QPushButton("Choose Wallpaper")
@@ -581,19 +671,38 @@ class OperatorWindow(QWidget):
 
     def set_draft(self, draft: DraftPresentation) -> None:
 
+        had_previous_draft = self._draft is not None
+        previous_row = self._draft_list.currentRow()
         self._draft = draft
         self._current_profile = draft.profile
-
-        # Synchronise UI with the draft profile.
-        self.set_profile_combo(draft.profile.name)
-
-        self._fit_combo.setCurrentText(
-            draft.profile.background_fit
-        )
-
-        self._overlay_slider.setValue(
-            draft.profile.background_overlay_opacity
-        )
+        self._syncing_profile_controls = True
+        try:
+            self.set_profile_combo(draft.profile.name)
+            self._font_size_spin.setValue(draft.profile.base_point_size)
+            self._min_font_spin.setValue(draft.profile.min_font_point_size)
+            self._word_wrap_check.setChecked(draft.profile.word_wrap)
+            self._horizontal_alignment_combo.setCurrentText(draft.profile.alignment)
+            self._auto_fit_check.setChecked(draft.profile.auto_font_reduction)
+            self._vertical_alignment_combo.setCurrentText(draft.profile.vertical_alignment)
+            current_geometry = (
+                draft.profile.body_x_fraction,
+                draft.profile.body_y_fraction,
+                draft.profile.body_width_fraction,
+                draft.profile.body_height_fraction,
+            )
+            position = min(
+                BODY_PRESETS,
+                key=lambda name: sum(
+                    abs(a - b) for a, b in zip(current_geometry, BODY_PRESETS[name])
+                ),
+            )
+            self._body_position_combo.setCurrentText(position)
+            for key, spin in self._margin_spins.items():
+                spin.setValue(int(getattr(draft.profile, key)))
+            self._fit_combo.setCurrentText(self._background_profile.background_fit)
+            self._overlay_slider.setValue(self._background_profile.background_overlay_opacity)
+        finally:
+            self._syncing_profile_controls = False
 
         self._draft_list.clear()
 
@@ -610,10 +719,9 @@ class OperatorWindow(QWidget):
             )
 
         if draft.slides:
-
-            self._draft_list.setCurrentRow(0)
-
-            self.request_preview_slide.emit(0)
+            selected_row = previous_row if had_previous_draft and previous_row >= 0 else 0
+            selected_row = min(selected_row, len(draft.slides) - 1)
+            self._draft_list.setCurrentRow(selected_row)
 
     def set_profile_combo(self, name: str) -> None:
 
@@ -715,6 +823,46 @@ class OperatorWindow(QWidget):
             f"{len(self._pending)} pending approval"
         )
 
+    def set_global_background(self, profile: PresentationProfile) -> None:
+        self._background_profile = profile
+        self._fit_combo.blockSignals(True)
+        self._overlay_slider.blockSignals(True)
+        self._fit_combo.setCurrentText(profile.background_fit)
+        self._overlay_slider.setValue(profile.background_overlay_opacity)
+        self._fit_combo.blockSignals(False)
+        self._overlay_slider.blockSignals(False)
+
+    def _on_typography_controls_changed(self, *_args) -> None:
+        if self._syncing_profile_controls or self._draft is None:
+            return
+        position = self._body_position_combo.currentText()
+        body_x, body_y, body_width, body_height = BODY_PRESETS[position]
+        updated = dataclasses.replace(
+            self._current_profile,
+            base_point_size=self._font_size_spin.value(),
+            min_font_point_size=self._min_font_spin.value(),
+            word_wrap=self._word_wrap_check.isChecked(),
+            alignment=self._horizontal_alignment_combo.currentText(),
+            auto_font_reduction=self._auto_fit_check.isChecked(),
+            vertical_alignment=self._vertical_alignment_combo.currentText(),
+            body_x_fraction=body_x,
+            body_y_fraction=body_y,
+            body_width_fraction=body_width,
+            body_height_fraction=body_height,
+            **{key: spin.value() for key, spin in self._margin_spins.items()},
+        )
+        self._current_profile = updated
+        self.request_profile_change.emit(updated)
+
+    def _choose_text_colour(self) -> None:
+        from PySide6.QtGui import QColor
+        selected = QColorDialog.getColor(QColor(self._current_profile.foreground_color), self, "Choose presentation text colour")
+        if not selected.isValid():
+            return
+        updated = dataclasses.replace(self._current_profile, foreground_color=selected.name())
+        self._current_profile = updated
+        self.request_profile_change.emit(updated)
+
     # =========================================================
     # PROFILE HANDLERS
     # =========================================================
@@ -758,35 +906,24 @@ class OperatorWindow(QWidget):
     def _remove_wallpaper(self) -> None:
 
         new_profile = dataclasses.replace(
-            self._current_profile,
+            self._background_profile,
             background_image=None,
         )
 
-        self._current_profile = new_profile
-
-        self.request_profile_change.emit(new_profile)
+        self._background_profile = new_profile
+        self.request_background_change.emit(new_profile)
 
     def _on_fit_changed(self, fit: str) -> None:
 
-        new_profile = dataclasses.replace(
-            self._current_profile,
-            background_fit=fit,
-        )
-
-        self._current_profile = new_profile
-
-        self.request_profile_change.emit(new_profile)
+        new_profile = dataclasses.replace(self._background_profile, background_fit=fit)
+        self._background_profile = new_profile
+        self.request_background_change.emit(new_profile)
 
     def _on_overlay_changed(self, val: int) -> None:
 
-        new_profile = dataclasses.replace(
-            self._current_profile,
-            background_overlay_opacity=val,
-        )
-
-        self._current_profile = new_profile
-
-        self.request_profile_change.emit(new_profile)
+        new_profile = dataclasses.replace(self._background_profile, background_overlay_opacity=val)
+        self._background_profile = new_profile
+        self.request_background_change.emit(new_profile)
 
     # =========================================================
     # CONTENT HANDLERS
@@ -852,12 +989,10 @@ class OperatorWindow(QWidget):
     # DRAFT PREVIEW AND EDITING
     # =========================================================
 
-    def _preview_clicked_slide(self, _row) -> None:
-
-        idx = self._draft_list.currentRow()
-
-        if idx >= 0:
-            self.request_preview_slide.emit(idx)
+    def _preview_selected_row(self, index: int) -> None:
+        """Load a selected draft slide into Preview, never into Live."""
+        if index >= 0 and self._draft is not None:
+            self.request_preview_slide.emit(index)
 
     def _structural_action(self, what: str) -> None:
 
@@ -961,6 +1096,27 @@ class OperatorWindow(QWidget):
         self.request_present_content.emit(
             self._draft
         )
+
+    def _emit_present_selected_slide(self) -> None:
+        if self._draft is None:
+            QMessageBox.information(self, "No draft", "Load a presentation first.")
+            return
+        if not self._draft.approved:
+            QMessageBox.information(self, "Not approved", "Approve the current draft revision before presenting.")
+            return
+        index = self._draft_list.currentRow()
+        if index >= 0:
+            self.request_present_selected_slide.emit(index)
+
+    def _emit_update_live(self) -> None:
+        if self._draft is None:
+            return
+        if not self._draft.approved:
+            QMessageBox.information(self, "Not approved", "Approve the edited revision before updating Live.")
+            return
+        index = self._draft_list.currentRow()
+        if index >= 0:
+            self.request_update_live.emit(index)
 
     # =========================================================
     # PROJECTOR HANDLERS
