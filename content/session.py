@@ -4,8 +4,36 @@ from __future__ import annotations
 from dataclasses import replace
 from datetime import datetime, timezone
 
-from .models import DraftPresentation, ManualPresentation, SlideContent
+from .models import DraftPresentation, ManualPresentation, SlideContent, SourceBlock
 from .analysis import split_preserving_stanzas
+
+
+def _edited_blocks_with_source_provenance(text: str, original_blocks) -> tuple[SourceBlock, ...]:
+    """Re-segment edited slide text without discarding song/section provenance."""
+    parsed = split_preserving_stanzas(text)
+    original_blocks = tuple(original_blocks or ())
+    if not original_blocks:
+        return tuple(parsed)
+
+    references = [dict(block.source_meta or {}) for block in original_blocks]
+    primary = dict(references[0]) if references else {}
+    primary["edited_from_source"] = True
+    if len(references) > 1:
+        primary["source_references"] = references
+
+    result = []
+    for index, block in enumerate(parsed):
+        result.append(SourceBlock(
+            kind=block.kind,
+            text=block.text,
+            level=block.level,
+            line_count=block.line_count,
+            source_index=(original_blocks[0].source_index + index),
+            page_number=block.page_number,
+            image_path=block.image_path,
+            source_meta=dict(primary),
+        ))
+    return tuple(result)
 
 
 class ManualPresentationSession:
@@ -101,11 +129,11 @@ class DraftEditor:
             return False
         first = replace(
             slide, slide_id=f"{slide.slide_id}-a", body=left,
-            blocks=tuple(split_preserving_stanzas(left)),
+            blocks=_edited_blocks_with_source_provenance(left, slide.blocks),
         )
         second = replace(
             slide, slide_id=f"{slide.slide_id}-b", body=right,
-            blocks=tuple(split_preserving_stanzas(right)),
+            blocks=_edited_blocks_with_source_provenance(right, slide.blocks),
         )
         self.draft.slides[index:index + 1] = [first, second]
         self._touch()
@@ -140,7 +168,7 @@ class DraftEditor:
             return False
         self.draft.slides[index] = replace(
             self.draft.slides[index], body=body,
-            blocks=tuple(split_preserving_stanzas(body)),
+            blocks=_edited_blocks_with_source_provenance(body, self.draft.slides[index].blocks),
         )
         self._touch()
         return True

@@ -1,0 +1,139 @@
+{
+  "id": "cbbc28434bd5593dac89e499e6daa74c",
+  "title": "Thine be the glory",
+  "content_type": "vpc",
+  "text": "Thine be the glory,\nRisen, conquering Son;\nEndless is the victory\nThou o’er death hast won.\nAngels in bright raiment\nRolled the stone away,\nKept the folded grave-clothes\nWhere Thy body lay.\n\nThine be the glory,\nRisen, conquering Son;\nEndless is the victory\nThou o’er death hast won!\n\nLo, Jesus meets us,\nRisen from the tomb!\nLovingly He greets us,\nScatters fear and gloom.\nLet the church with gladness\nHymns of triumph sing,\nFor her Lord now liveth,\nDeath hath lost its sting.\n\nThine be the glory,\nRisen, conquering Son;\nEndless is the victory\nThou o’er death hast won!\n\nNo more we doubt Thee,\nGlorious Prince of life;\nLife is naught without Thee:\nAid us in our strife;\nMake us more than conquerors,\nThrough Thy deathless love;\nLead us in Thy triumph\nTo Thy home above.\n\nThine be the glory,\nRisen, conquering Son;\nEndless is the victory\nThou o’er death hast won!",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "393bcf6bb7dad748fd26d395519b54c5491332840485a8db9b021be1d5d38505",
+  "created_at": "2026-12-04T02:29:15.428477+00:00",
+  "updated_at": "2026-12-04T02:29:15.428477+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Thine be the glory,\nRisen, conquering Son;\nEndless is the victory\nThou o’er death hast won.\nAngels in bright raiment\nRolled the stone away,\nKept the folded grave-clothes\nWhere Thy body lay.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Thine be the glory,\nRisen, conquering Son;\nEndless is the victory\nThou o’er death hast won!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Lo, Jesus meets us,\nRisen from the tomb!\nLovingly He greets us,\nScatters fear and gloom.\nLet the church with gladness\nHymns of triumph sing,\nFor her Lord now liveth,\nDeath hath lost its sting.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Thine be the glory,\nRisen, conquering Son;\nEndless is the victory\nThou o’er death hast won!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "No more we doubt Thee,\nGlorious Prince of life;\nLife is naught without Thee:\nAid us in our strife;\nMake us more than conquerors,\nThrough Thy deathless love;\nLead us in Thy triumph\nTo Thy home above.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Thine be the glory,\nRisen, conquering Son;\nEndless is the victory\nThou o’er death hast won!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 551,
+        "guid": "d6fb1d14-dad2-4e52-b88a-88da12e49cb9",
+        "attribution": null,
+        "copyright": "Tr. Richard B. Hoyle (1875–1939) Copyright © The World Student Christian Federation"
+      },
+      "song_index": 550
+    }
+  }
+}

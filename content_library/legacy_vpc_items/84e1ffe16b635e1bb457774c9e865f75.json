@@ -1,0 +1,105 @@
+{
+  "id": "84e1ffe16b635e1bb457774c9e865f75",
+  "title": "Light of the world",
+  "content_type": "vpc",
+  "text": "Light of the world,\nYou stepped down into darkness,\nOpened my eyes, let me see\nBeauty that made this heart adore You,\nHope of a life spent with You.\n\nSo here I am to worship,\nHere I am to bow down,\nHere I am to say that You’re my God.\nAnd You’re altogether lovely,\nAltogether worthy,\nAltogether wonderful to me.\n\nKing of all days,\nOh so highly exalted,\nGlorious in heaven above;\nHumbly You came\nTo the earth You created,\nAll for love’s sake became poor.\n\nAnd I’ll never know how much it cost\nTo see my sin upon that cross.\n(Repeat)",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "a2e0798973e369fa397ab16816217e6c495fc573914a3cbcb13a6079baa93ff3",
+  "created_at": "2026-12-04T02:25:03.061213+00:00",
+  "updated_at": "2026-12-04T02:25:03.061213+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Light of the world,\nYou stepped down into darkness,\nOpened my eyes, let me see\nBeauty that made this heart adore You,\nHope of a life spent with You.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "So here I am to worship,\nHere I am to bow down,\nHere I am to say that You’re my God.\nAnd You’re altogether lovely,\nAltogether worthy,\nAltogether wonderful to me.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "King of all days,\nOh so highly exalted,\nGlorious in heaven above;\nHumbly You came\nTo the earth You created,\nAll for love’s sake became poor.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "And I’ll never know how much it cost\nTo see my sin upon that cross.\n(Repeat)",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 108,
+        "guid": "0c1ae5a9-a8d5-47c1-ae8e-d26cb06ab24b",
+        "attribution": "Tim Hughes",
+        "copyright": "© 2000 Thankyou Music"
+      },
+      "song_index": 107
+    }
+  }
+}

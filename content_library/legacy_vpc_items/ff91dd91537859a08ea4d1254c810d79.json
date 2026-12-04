@@ -1,0 +1,122 @@
+{
+  "id": "ff91dd91537859a08ea4d1254c810d79",
+  "title": "Wonder of a newborn Son",
+  "content_type": "vpc",
+  "text": "Wonder of a newborn Son,\nGreatest gift to everyone;\nSaviour of the world is He,\nMary holds Him tenderly.\n\nHear the news the shepherds bring:\nThey have seen the infant King.\nHe is called Immanuel;\nGod has come with us to dwell.\n\nAngels sing:\n‘Glory be to God.’\nChrist has come:\nHope for all is birthed\nWhen heaven kisses earth,\nAngels sing their song tonight.\n\nSeek the star that burns so bright,\nLet it be your guiding light\nTo a stable cold and bare –\nYou will find the Saviour there.\n\nWise men, lay your treasure down,\nWorship on this holy ground;\nBow before the Prince of Peace,\nFor His kingdom will not cease.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "6186d7810119013338f4af9dc20702592c175a87ac182aba79de05b2d2b4e5a1",
+  "created_at": "2026-12-04T02:25:03.061321+00:00",
+  "updated_at": "2026-12-04T02:25:03.061321+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Wonder of a newborn Son,\nGreatest gift to everyone;\nSaviour of the world is He,\nMary holds Him tenderly.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Hear the news the shepherds bring:\nThey have seen the infant King.\nHe is called Immanuel;\nGod has come with us to dwell.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Angels sing:\n‘Glory be to God.’\nChrist has come:\nHope for all is birthed\nWhen heaven kisses earth,\nAngels sing their song tonight.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Seek the star that burns so bright,\nLet it be your guiding light\nTo a stable cold and bare –\nYou will find the Saviour there.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Wise men, lay your treasure down,\nWorship on this holy ground;\nBow before the Prince of Peace,\nFor His kingdom will not cease.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 214,
+        "guid": "dda9119d-c08a-49e6-bccc-7171889846c7",
+        "attribution": "Noel & Tricia Richards",
+        "copyright": "© 2009 Thankyou Music"
+      },
+      "song_index": 215
+    }
+  }
+}

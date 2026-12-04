@@ -1,0 +1,122 @@
+{
+  "id": "5f6007c4d8725848b9e8bc20436d8448",
+  "title": "Earth lies spellbound",
+  "content_type": "vpc",
+  "text": "Earth lies spellbound in darkness,\nSin’s oppressive night;\nYet in Bethlehem\nHope is burning bright.\nMysteries are unfolding,\nBut the only sign\nIs a manger bed\nWhere a baby cries.\n\nWake up, wake up, it’s Christmas morning,\nChrist’s eternal day is dawning.\nAngels sing in exultation,\nFill the streets with celebration.\nNow to God on high be glory,\nTo the earth proclaim the story.\nRing the bells in jubilation,\nTell the news to every nation:\nChrist has come!\n\nCrowding stairways of starlight,\nChoirs of angels sing:\n‘Glory, glory to God\nIn the highest heaven.’\nPeace is stilling the violence,\nHope is rising high,\nGod is watching us now\nThrough a baby’s eyes.\n\nWeakness shatters the powerful,\nMeekness shames the proud,\nVain imaginings\nCome tumbling down.\nAncient mercies remembered,\nHungry satisfied,\nLowly, humble hearts\nAre lifted high.\n\nWake up! It’s Christmas morning.\nWake up! It’s Christmas morning.\nWake up! It’s Christmas morning.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "dc496d2193e4107af8334435c5f330603e3d714349e01dbf7b7e39215d3e09e4",
+  "created_at": "2026-12-04T02:25:03.061138+00:00",
+  "updated_at": "2026-12-04T02:25:03.061138+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Earth lies spellbound in darkness,\nSin’s oppressive night;\nYet in Bethlehem\nHope is burning bright.\nMysteries are unfolding,\nBut the only sign\nIs a manger bed\nWhere a baby cries.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Wake up, wake up, it’s Christmas morning,\nChrist’s eternal day is dawning.\nAngels sing in exultation,\nFill the streets with celebration.\nNow to God on high be glory,\nTo the earth proclaim the story.\nRing the bells in jubilation,\nTell the news to every nation:\nChrist has come!",
+      "level": 0,
+      "line_count": 9,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Crowding stairways of starlight,\nChoirs of angels sing:\n‘Glory, glory to God\nIn the highest heaven.’\nPeace is stilling the violence,\nHope is rising high,\nGod is watching us now\nThrough a baby’s eyes.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Weakness shatters the powerful,\nMeekness shames the proud,\nVain imaginings\nCome tumbling down.\nAncient mercies remembered,\nHungry satisfied,\nLowly, humble hearts\nAre lifted high.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Wake up! It’s Christmas morning.\nWake up! It’s Christmas morning.\nWake up! It’s Christmas morning.",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 33,
+        "guid": "94ea3746-b701-4b80-8f98-e4f8b61b413b",
+        "attribution": "Graham Kendrick",
+        "copyright": "© 1994 Make Way Music"
+      },
+      "song_index": 32
+    }
+  }
+}

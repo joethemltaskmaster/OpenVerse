@@ -1,0 +1,105 @@
+{
+  "id": "17da8c0c0ec65e20aa9dbf4ffbe6bc0a",
+  "title": "Come, let us join our cheerful songs",
+  "content_type": "vpc",
+  "text": "Come, let us join our cheerful songs\nWith angels round the throne;\nTen thousand thousand are their tongues,\nBut all their joys are one.\n‘Worthy the Lamb that died,’ they cry,\n‘To be exalted thus.’\n‘Worthy the Lamb,’ our lips reply,\n‘For He was slain for us.’\n\nJesus is worthy to receive\nHonour and power divine:\nAnd blessings, more than we can give,\nBe, Lord, forever Thine.\n\nLet all that dwell above the sky,\nAnd air, and earth, and seas,\nConspire to lift Thy glories high,\nAnd speak Thine endless praise.\n\nThe whole creation join in one\nTo bless the sacred name\nOf Him that sits upon the throne\nAnd to adore the Lamb.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "71f68f63178aec86409d645cf5c6e9a218867aafde42410c23d04d9ff21b6d0a",
+  "created_at": "2026-12-04T02:29:15.427996+00:00",
+  "updated_at": "2026-12-04T02:29:15.427996+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Come, let us join our cheerful songs\nWith angels round the throne;\nTen thousand thousand are their tongues,\nBut all their joys are one.\n‘Worthy the Lamb that died,’ they cry,\n‘To be exalted thus.’\n‘Worthy the Lamb,’ our lips reply,\n‘For He was slain for us.’",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Jesus is worthy to receive\nHonour and power divine:\nAnd blessings, more than we can give,\nBe, Lord, forever Thine.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Let all that dwell above the sky,\nAnd air, and earth, and seas,\nConspire to lift Thy glories high,\nAnd speak Thine endless praise.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "The whole creation join in one\nTo bless the sacred name\nOf Him that sits upon the throne\nAnd to adore the Lamb.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 70,
+        "guid": "b5dcd31a-59c1-46fc-bcb6-ab1b09178926",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 69
+    }
+  }
+}

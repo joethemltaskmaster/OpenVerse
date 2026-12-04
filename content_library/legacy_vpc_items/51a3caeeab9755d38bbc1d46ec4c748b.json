@@ -1,0 +1,54 @@
+{
+  "id": "51a3caeeab9755d38bbc1d46ec4c748b",
+  "title": "We wish you a merry Christmas",
+  "content_type": "vpc",
+  "text": "We wish you a merry Christmas,\nWe wish you a merry Christmas,\nWe wish you a merry Christmas\nAnd a happy new year!\nGood tidings we bring\nOf Jesus our King;\nWe wish you a merry Christmas\nAnd a happy new year!",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "71312956dbd2b8952d995e9724d1f5eb9ecd5c542b3d9692f89f381483d3275b",
+  "created_at": "2026-12-04T02:25:03.061309+00:00",
+  "updated_at": "2026-12-04T02:25:03.061309+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "We wish you a merry Christmas,\nWe wish you a merry Christmas,\nWe wish you a merry Christmas\nAnd a happy new year!\nGood tidings we bring\nOf Jesus our King;\nWe wish you a merry Christmas\nAnd a happy new year!",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 202,
+        "guid": "02e78108-bd97-4bf3-a028-2ea64f92d661",
+        "attribution": "Traditional",
+        "copyright": null
+      },
+      "song_index": 203
+    }
+  }
+}

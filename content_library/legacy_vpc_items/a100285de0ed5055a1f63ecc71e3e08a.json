@@ -1,0 +1,88 @@
+{
+  "id": "a100285de0ed5055a1f63ecc71e3e08a",
+  "title": "He who would valiant be",
+  "content_type": "vpc",
+  "text": "He who would valiant be\n’Gainst all disaster,\nLet him in constancy\nFollow the Master.\nThere’s no discouragement\nShall make him once relent\nHis first avowed intent\nTo be a pilgrim.\n\nWho so beset him round\nWith dismal stories,\nDo but themselves confound—\nHis strength the more is.\nNo foes shall stay his might,\nThough he with giants fight;\nHe will make good his right\nTo be a pilgrim.\n\nSince, Lord, Thou dost defend\nUs with Thy Spirit,\nWe know we at the end\nShall life inherit.\nThen fancies flee away!\nI’ll fear not what men say,\nI’ll labour night and day\nTo be a pilgrim.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "66290d92ea3d728c5fabbee54fe3c597b3adc1ec01f01e41d4cad06fa1e2d213",
+  "created_at": "2026-12-04T02:29:15.428100+00:00",
+  "updated_at": "2026-12-04T02:29:15.428100+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "He who would valiant be\n’Gainst all disaster,\nLet him in constancy\nFollow the Master.\nThere’s no discouragement\nShall make him once relent\nHis first avowed intent\nTo be a pilgrim.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Who so beset him round\nWith dismal stories,\nDo but themselves confound—\nHis strength the more is.\nNo foes shall stay his might,\nThough he with giants fight;\nHe will make good his right\nTo be a pilgrim.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Since, Lord, Thou dost defend\nUs with Thy Spirit,\nWe know we at the end\nShall life inherit.\nThen fancies flee away!\nI’ll fear not what men say,\nI’ll labour night and day\nTo be a pilgrim.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 174,
+        "guid": "ae18f6d8-936b-4cb0-8d91-17203b46ad04",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 173
+    }
+  }
+}

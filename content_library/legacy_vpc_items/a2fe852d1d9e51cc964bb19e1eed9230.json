@@ -1,0 +1,275 @@
+{
+  "id": "a2fe852d1d9e51cc964bb19e1eed9230",
+  "title": "Let us with a gladsome mind",
+  "content_type": "vpc",
+  "text": "Let us with a gladsome mind\nPraise the Lord, for He is kind:\n\nFor His mercies shall endure,\nEver faithful, ever sure.\n\nLet us blaze His name abroad,\nFor of gods He is the God:\nHe, with all-commanding might,\nFilled the new-made world with light:\n\nFor His mercies shall endure,\nEver faithful, ever sure.\n\nHe the golden-tressèd sun\nCaused all day his course to run:\n\nFor His mercies shall endure,\nEver faithful, ever sure.\n\nAnd the silver moon by night,\n’Mid her spangled sisters bright:\n\nFor His mercies shall endure,\nEver faithful, ever sure.\n\nHe His chosen race did bless\nIn the wasteful wilderness:\n\nFor His mercies shall endure,\nEver faithful, ever sure.\n\nAll things living He doth feed,\nHis full hand supplies their need:\n\nFor His mercies shall endure,\nEver faithful, ever sure.\n\nLet us with a gladsome mind\nPraise the Lord, for He is kind:\n\nFor His mercies shall endure,\nEver faithful, ever sure.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "fe6d336f58e373fb1bf8dbb5c9f31cd416ab28eaef09b34c96e00f4533dee831",
+  "created_at": "2026-12-04T02:29:15.428259+00:00",
+  "updated_at": "2026-12-04T02:29:15.428259+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Let us with a gladsome mind\nPraise the Lord, for He is kind:",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "For His mercies shall endure,\nEver faithful, ever sure.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Let us blaze His name abroad,\nFor of gods He is the God:\nHe, with all-commanding might,\nFilled the new-made world with light:",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "For His mercies shall endure,\nEver faithful, ever sure.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He the golden-tressèd sun\nCaused all day his course to run:",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "For His mercies shall endure,\nEver faithful, ever sure.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "And the silver moon by night,\n’Mid her spangled sisters bright:",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "For His mercies shall endure,\nEver faithful, ever sure.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 7,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 7,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He His chosen race did bless\nIn the wasteful wilderness:",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 8,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 8,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "For His mercies shall endure,\nEver faithful, ever sure.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 9,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 9,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "All things living He doth feed,\nHis full hand supplies their need:",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 10,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 10,
+        "videopsalm_section": {
+          "ID": 6,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "For His mercies shall endure,\nEver faithful, ever sure.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 11,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 11,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Let us with a gladsome mind\nPraise the Lord, for He is kind:",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 12,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 12,
+        "videopsalm_section": {
+          "ID": 7,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "For His mercies shall endure,\nEver faithful, ever sure.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 13,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 13,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 333,
+        "guid": "7a724e9d-4327-474f-b2d1-c5b8e02b507b",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 332
+    }
+  }
+}

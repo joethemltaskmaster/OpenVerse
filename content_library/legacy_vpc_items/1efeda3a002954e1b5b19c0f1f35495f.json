@@ -1,0 +1,122 @@
+{
+  "id": "1efeda3a002954e1b5b19c0f1f35495f",
+  "title": "Who can sound the depths of sorrow",
+  "content_type": "vpc",
+  "text": "Who can sound the depths of sorrow\nIn the Father heart of God,\nFor the children we’ve rejected,\nFor the lives so deeply scarred?\nAnd each light that we’ve extinguished\nHas brought darkness to our land:\nUpon our nation, upon our nation,\nHave mercy, Lord.\n\nWe have scorned the truth You gave us,\nWe have bowed to other lords.\nWe have sacrificed the children\nOn the altars of our gods.\nO let truth again shine on us,\nLet Your holy fear descend:\nUpon our nation, upon our nation,\nHave mercy, Lord.\n\n(Men only)\nWho can stand before Your anger?\nWho can face Your piercing eyes?\nFor You love the weak and helpless,\nAnd You hear the victims’ cries.\n(AII)\nYes, You are a God of justice,\nAnd Your judgement surely comes:\nUpon our nation, upon our nation,\nHave mercy, Lord.\n\n(Women only)\nWho will stand against the violence?\nWho will comfort those who mourn?\nIn an age of cruel rejection,\nWho will build for love a home?\n(All)\nCome and shake us into action,\nCome and melt our hearts of stone:\nUpon Your people, upon Your people,\nHave mercy, Lord.\n\nWho can sound the depths of mercy\nIn the Father heart of God?\nFor there is a Man of sorrows\nWho for sinners shed His blood.\nHe can heal the wounds of nations,\nHe can wash the guilty clean:\nBecause of Jesus, because of Jesus,\nHave mercy, Lord.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "e020e041d118394f2ed10fb1629529c0ff0c2c9d2ee0c417b92b08556b11e680",
+  "created_at": "2026-12-04T02:29:15.428530+00:00",
+  "updated_at": "2026-12-04T02:29:15.428530+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Who can sound the depths of sorrow\nIn the Father heart of God,\nFor the children we’ve rejected,\nFor the lives so deeply scarred?\nAnd each light that we’ve extinguished\nHas brought darkness to our land:\nUpon our nation, upon our nation,\nHave mercy, Lord.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We have scorned the truth You gave us,\nWe have bowed to other lords.\nWe have sacrificed the children\nOn the altars of our gods.\nO let truth again shine on us,\nLet Your holy fear descend:\nUpon our nation, upon our nation,\nHave mercy, Lord.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "(Men only)\nWho can stand before Your anger?\nWho can face Your piercing eyes?\nFor You love the weak and helpless,\nAnd You hear the victims’ cries.\n(AII)\nYes, You are a God of justice,\nAnd Your judgement surely comes:\nUpon our nation, upon our nation,\nHave mercy, Lord.",
+      "level": 0,
+      "line_count": 10,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "(Women only)\nWho will stand against the violence?\nWho will comfort those who mourn?\nIn an age of cruel rejection,\nWho will build for love a home?\n(All)\nCome and shake us into action,\nCome and melt our hearts of stone:\nUpon Your people, upon Your people,\nHave mercy, Lord.",
+      "level": 0,
+      "line_count": 10,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Who can sound the depths of mercy\nIn the Father heart of God?\nFor there is a Man of sorrows\nWho for sinners shed His blood.\nHe can heal the wounds of nations,\nHe can wash the guilty clean:\nBecause of Jesus, because of Jesus,\nHave mercy, Lord.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 604,
+        "guid": "8163dde4-5fa7-46e1-85d2-1bde529f8d80",
+        "attribution": null,
+        "copyright": "Copyright © 1988 Make Way Music"
+      },
+      "song_index": 603
+    }
+  }
+}

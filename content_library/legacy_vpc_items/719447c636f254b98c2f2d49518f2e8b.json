@@ -1,0 +1,105 @@
+{
+  "id": "719447c636f254b98c2f2d49518f2e8b",
+  "title": "O, that You would bless me",
+  "content_type": "vpc",
+  "text": "O, that You would bless me,\nAnd enlarge my borders,\nThat Your hand would be with me,\nO Lord, O Lord.\nO, that You would keep me,\nKeep me from all evil,\nSo that I may not be ashamed,\nO Lord, O Lord.\n\nMay Your kingdom come,\nMay Your will be done\nOn earth as it is in heaven;\nMay Your kingdom come,\nMay Your will be done\nThrough me, O Lord, O Lord.\n\nO, that You would fill me,\nFill me with Your Spirit,\nSo that I may know Your power,\nO Lord, O Lord.\nO, that You would use me\nTo fulfil Your purposes,\nThat through me Your glory would shine,\nO Lord, O Lord.\n\nMay Your kingdom come,\nMay Your will be done\nOn earth as it is in heaven;\nMay Your kingdom come,\nMay Your will be done\nThrough me, O Lord, O Lord.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "c9d8cb52f96730e1420145a41a3d8a12ced0fef69bad67671e4c8dda82cce629",
+  "created_at": "2026-12-04T02:29:15.428374+00:00",
+  "updated_at": "2026-12-04T02:29:15.428374+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "O, that You would bless me,\nAnd enlarge my borders,\nThat Your hand would be with me,\nO Lord, O Lord.\nO, that You would keep me,\nKeep me from all evil,\nSo that I may not be ashamed,\nO Lord, O Lord.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "May Your kingdom come,\nMay Your will be done\nOn earth as it is in heaven;\nMay Your kingdom come,\nMay Your will be done\nThrough me, O Lord, O Lord.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "O, that You would fill me,\nFill me with Your Spirit,\nSo that I may know Your power,\nO Lord, O Lord.\nO, that You would use me\nTo fulfil Your purposes,\nThat through me Your glory would shine,\nO Lord, O Lord.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "May Your kingdom come,\nMay Your will be done\nOn earth as it is in heaven;\nMay Your kingdom come,\nMay Your will be done\nThrough me, O Lord, O Lord.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 448,
+        "guid": "a7a249a5-7857-4b09-aacb-f0e444f710e9",
+        "attribution": null,
+        "copyright": "Copyright © 1988 Thankyou Music"
+      },
+      "song_index": 447
+    }
+  }
+}

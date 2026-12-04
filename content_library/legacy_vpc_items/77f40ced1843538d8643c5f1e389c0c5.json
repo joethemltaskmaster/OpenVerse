@@ -1,0 +1,105 @@
+{
+  "id": "77f40ced1843538d8643c5f1e389c0c5",
+  "title": "When I survey the wondrous cross",
+  "content_type": "vpc",
+  "text": "When I survey the wondrous cross\nOn which the Prince of glory died,\nMy richest gain I count but loss,\nAnd pour contempt on all my pride.\n\nForbid it, Lord, that I should boast,\nSave in the death of Christ my God:\nAll the vain things that charm me most,\nI sacrifice them to His blood.\n\nSee from His head, His hands, His feet,\nSorrow and love flow mingled down:\nDid e’er such love and sorrow meet,\nOr thorns compose so rich a crown?\n\nWere the whole realm of Nature mine,\nThat were an offering far too small;\nLove so amazing, so divine,\nDemands my soul, my life, my all!",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "e81ba5b0606d902ec2200ed7fa5b6b44f084a8c3a1f8070c5e3901fe78927ef8",
+  "created_at": "2026-12-04T02:29:15.428522+00:00",
+  "updated_at": "2026-12-04T02:29:15.428522+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "When I survey the wondrous cross\nOn which the Prince of glory died,\nMy richest gain I count but loss,\nAnd pour contempt on all my pride.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Forbid it, Lord, that I should boast,\nSave in the death of Christ my God:\nAll the vain things that charm me most,\nI sacrifice them to His blood.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "See from His head, His hands, His feet,\nSorrow and love flow mingled down:\nDid e’er such love and sorrow meet,\nOr thorns compose so rich a crown?",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Were the whole realm of Nature mine,\nThat were an offering far too small;\nLove so amazing, so divine,\nDemands my soul, my life, my all!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 596,
+        "guid": "e2d63edb-75f2-4213-af53-734e89b52648",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 595
+    }
+  }
+}

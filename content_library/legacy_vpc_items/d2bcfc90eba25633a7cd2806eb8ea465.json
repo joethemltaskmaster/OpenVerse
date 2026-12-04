@@ -1,0 +1,122 @@
+{
+  "id": "d2bcfc90eba25633a7cd2806eb8ea465",
+  "title": "Heaven came down to earth",
+  "content_type": "vpc",
+  "text": "Heaven came down to earth\nAt the Saviour’s birth.\nLight dawns upon the world,\nGiving us a hope of heaven.\nGod's eternal plan formed in eternity\nHolds together in this mystery:\nHow could such a tiny child\nSee men and women reconciled\nTo God the holy One?\n\nJesus, Light of the World,\nGlory of the Father,\nWonderful counsellor,\nPrince of Peace, the mighty God,\nEverlasting Father revealed in a tiny child.\nBorn for our salvation,\nThe Word revealed in us.\n\nAll the power of God\nShown in baby form;\nLove breaks upon the world,\nGiving us a hope of peace.\nJesus Christ has come\nTo set the captives free,\nBringing hope for eternity.\nThe babe who is a mighty King\nIs now restoring everything\nTo God, the holy One.\n\nHeaven comes down to earth\nAt the Saviour’s birth.\nJoy breaks upon the world,\nLifting all our guilt and shame.\nLove’s eternal song\nFrom angel lips resound,\nAll can know this mystery profound.\nJesus, who has come to earth,\nReveals the power and majesty\nOf God the holy One.\n\nBringing the light of the glory of God\nIn the face of Jesus Christ.\nBringing the light of the glory of God\nIn the face of Jesus Christ.\nBringing the light of the glory of God\nIn the face of Jesus Christ.\nHeaven came down.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "0430cf3bfcb3d880cd09b745fb088b1dbf11ace42ab9a32134e801fb9b542715",
+  "created_at": "2026-12-04T02:25:03.061172+00:00",
+  "updated_at": "2026-12-04T02:25:03.061172+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Heaven came down to earth\nAt the Saviour’s birth.\nLight dawns upon the world,\nGiving us a hope of heaven.\nGod's eternal plan formed in eternity\nHolds together in this mystery:\nHow could such a tiny child\nSee men and women reconciled\nTo God the holy One?",
+      "level": 0,
+      "line_count": 9,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Jesus, Light of the World,\nGlory of the Father,\nWonderful counsellor,\nPrince of Peace, the mighty God,\nEverlasting Father revealed in a tiny child.\nBorn for our salvation,\nThe Word revealed in us.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "All the power of God\nShown in baby form;\nLove breaks upon the world,\nGiving us a hope of peace.\nJesus Christ has come\nTo set the captives free,\nBringing hope for eternity.\nThe babe who is a mighty King\nIs now restoring everything\nTo God, the holy One.",
+      "level": 0,
+      "line_count": 10,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Heaven comes down to earth\nAt the Saviour’s birth.\nJoy breaks upon the world,\nLifting all our guilt and shame.\nLove’s eternal song\nFrom angel lips resound,\nAll can know this mystery profound.\nJesus, who has come to earth,\nReveals the power and majesty\nOf God the holy One.",
+      "level": 0,
+      "line_count": 10,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Bringing the light of the glory of God\nIn the face of Jesus Christ.\nBringing the light of the glory of God\nIn the face of Jesus Christ.\nBringing the light of the glory of God\nIn the face of Jesus Christ.\nHeaven came down.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 67,
+        "guid": "921cd8c9-53a0-423a-bb3f-97f72e018fbf",
+        "attribution": "David Fellingham",
+        "copyright": "© 2009 Thankyou Music"
+      },
+      "song_index": 66
+    }
+  }
+}

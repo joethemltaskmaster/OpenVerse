@@ -1,0 +1,139 @@
+{
+  "id": "93672b0dc7cc5aebb101e0324290a87e",
+  "title": "Prepare the way",
+  "content_type": "vpc",
+  "text": "Prepare the way of the Lord,\nMake His paths straight,\nOpen the gates,\nThat He may enter freely into our life.\n‘Hosanna!’ we cry to the Lord.\n\nAnd we will fill the earth with the sound of His praise.\nJesus is Lord!\nLet Him be adored!\nYes, we will have this Man to reign over us,\nHosanna! We follow the Lord!\n\nAnd He will come to us as He came before,\nClothed in His grace,\nTo stand in our place.\nAnd we behold Him now our Priest andKing,\n‘Hosanna!’ we sing to the Lord.\n\nAnd we will fill the earth with the sound of His praise.\nJesus is Lord!\nLet Him be adored!\nYes, we will have this Man to reign over us,\nHosanna! We follow the Lord!\n\nHis kingdom shall increase,\nTo fill all the earth\nAnd show forth His worth.\nThen every knee shall bow and every tongue confess\nThat Jesus Christ is Lord.\n\nAnd we will fill the earth with the sound of His praise.\nJesus is Lord!\nLet Him be adored!\nYes, we will have this Man to reign over us,\nHosanna! We follow the Lord!",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "263f933ad939083b6d3c471c3ba6c6896ce6da65a17fb75bacbcf0ece547ddb6",
+  "created_at": "2026-12-04T02:29:15.428399+00:00",
+  "updated_at": "2026-12-04T02:29:15.428399+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Prepare the way of the Lord,\nMake His paths straight,\nOpen the gates,\nThat He may enter freely into our life.\n‘Hosanna!’ we cry to the Lord.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "And we will fill the earth with the sound of His praise.\nJesus is Lord!\nLet Him be adored!\nYes, we will have this Man to reign over us,\nHosanna! We follow the Lord!",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "And He will come to us as He came before,\nClothed in His grace,\nTo stand in our place.\nAnd we behold Him now our Priest andKing,\n‘Hosanna!’ we sing to the Lord.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "And we will fill the earth with the sound of His praise.\nJesus is Lord!\nLet Him be adored!\nYes, we will have this Man to reign over us,\nHosanna! We follow the Lord!",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "His kingdom shall increase,\nTo fill all the earth\nAnd show forth His worth.\nThen every knee shall bow and every tongue confess\nThat Jesus Christ is Lord.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "And we will fill the earth with the sound of His praise.\nJesus is Lord!\nLet Him be adored!\nYes, we will have this Man to reign over us,\nHosanna! We follow the Lord!",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 473,
+        "guid": "902ba61e-45e8-44c7-b73a-36e278946f38",
+        "attribution": null,
+        "copyright": "Copyright © Mary Smail"
+      },
+      "song_index": 472
+    }
+  }
+}

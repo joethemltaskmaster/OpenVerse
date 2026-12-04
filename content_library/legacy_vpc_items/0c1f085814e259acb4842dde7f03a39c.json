@@ -1,0 +1,122 @@
+{
+  "id": "0c1f085814e259acb4842dde7f03a39c",
+  "title": "God of grace and God of glory",
+  "content_type": "vpc",
+  "text": "God of grace and God of glory,\nOn Thy people pour Thy power;\nCrown Thine ancient church’s story;\nBring her bud to glorious flower.\nGrant us wisdom,\nGrant us courage,\nFor the facing of this hour.\n\nLo! the hosts of evil round us\nScorn Thy Christ, assail His ways!\nFears and doubts too long have bound us;\nFree our hearts to work and praise.\nGrant us wisdom,\nGrant us courage,\nFor the living of these days.\n\nHeal Thy children’s warring madness;\nBend our pride to Thy control;\nShame our wanton, selfish gladness,\nRich in things and poor in soul.\nGrant us wisdom,\nGrant us courage,\nLest we miss Thy kingdom’s goal.\n\nSet our feet on lofty places;\nGird our lives that they may be\nArmoured with all Christlike graces\nIn the fight to set men free.\nGrant us wisdom,\nGrant us courage,\nThat we fail not man nor Thee.\n\nSave us from weak resignation\nTo the evils we deplore;\nLet the search for Thy salvation\nBe our glory ever more.\nGrant us wisdom,\nGrant us courage,\nServing Thee whom we adore.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "029405aa47980ddd8ea5b2d4b53301f8fa73a8d51280f81cffa9187b59905db2",
+  "created_at": "2026-12-04T02:29:15.428065+00:00",
+  "updated_at": "2026-12-04T02:29:15.428065+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "God of grace and God of glory,\nOn Thy people pour Thy power;\nCrown Thine ancient church’s story;\nBring her bud to glorious flower.\nGrant us wisdom,\nGrant us courage,\nFor the facing of this hour.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Lo! the hosts of evil round us\nScorn Thy Christ, assail His ways!\nFears and doubts too long have bound us;\nFree our hearts to work and praise.\nGrant us wisdom,\nGrant us courage,\nFor the living of these days.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Heal Thy children’s warring madness;\nBend our pride to Thy control;\nShame our wanton, selfish gladness,\nRich in things and poor in soul.\nGrant us wisdom,\nGrant us courage,\nLest we miss Thy kingdom’s goal.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Set our feet on lofty places;\nGird our lives that they may be\nArmoured with all Christlike graces\nIn the fight to set men free.\nGrant us wisdom,\nGrant us courage,\nThat we fail not man nor Thee.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Save us from weak resignation\nTo the evils we deplore;\nLet the search for Thy salvation\nBe our glory ever more.\nGrant us wisdom,\nGrant us courage,\nServing Thee whom we adore.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 139,
+        "guid": "fc27403f-3f85-4ed6-9b3b-7bca57a48956",
+        "attribution": null,
+        "copyright": "Harry E. Fosdick (1878–1969) Copyright control"
+      },
+      "song_index": 138
+    }
+  }
+}

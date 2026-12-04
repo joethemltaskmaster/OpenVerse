@@ -1,0 +1,71 @@
+{
+  "id": "90fe33bd8e685f2683f5f03875df95aa",
+  "title": "Great and wonderful",
+  "content_type": "vpc",
+  "text": "Great and wonderful are Thy wondrous deeds,\nO Lord God the Almighty.\nJust and true are all Thy ways, O Lord,\nKing of the ages art Thou.\nWho shall not fear and glorify\nThy name, O Lord?\nFor Thou alone art holy,\nThou alone.\nAll the nations shall come and worship Thee,\nFor Thy glory shall be revealed.\nHallelujah, hallelujah, hallelujah, Amen.\n\nLai, lai, lai … (etc.)",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "77b00b348524da51b1e94c1aaebab0c3d2e6d9799a22648f95014f9ac06f527c",
+  "created_at": "2026-12-04T02:29:15.428069+00:00",
+  "updated_at": "2026-12-04T02:29:15.428069+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Great and wonderful are Thy wondrous deeds,\nO Lord God the Almighty.\nJust and true are all Thy ways, O Lord,\nKing of the ages art Thou.\nWho shall not fear and glorify\nThy name, O Lord?\nFor Thou alone art holy,\nThou alone.\nAll the nations shall come and worship Thee,\nFor Thy glory shall be revealed.\nHallelujah, hallelujah, hallelujah, Amen.",
+      "level": 0,
+      "line_count": 11,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Lai, lai, lai … (etc.)",
+      "level": 0,
+      "line_count": 1,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 143,
+        "guid": "772adcf7-d35c-4b0a-9fe3-ce5166d82a71",
+        "attribution": null,
+        "copyright": "Copyright © 1975 Lillenas Publishing Co./Adm. Song Solutions CopyCare"
+      },
+      "song_index": 142
+    }
+  }
+}

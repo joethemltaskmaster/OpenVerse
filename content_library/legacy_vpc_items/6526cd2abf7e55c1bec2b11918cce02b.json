@@ -1,0 +1,71 @@
+{
+  "id": "6526cd2abf7e55c1bec2b11918cce02b",
+  "title": "Let it be to me",
+  "content_type": "vpc",
+  "text": "Let it be to me according to Your word;\nLet it be to me according to Your word.\n\nI am Your servant,\nNo rights shall I demand.\nLet it be to me,\nLet it be to me,\nLet it be to me according to Your word.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "7e9ce9e87f9f4ef325061aa32a254aee5e6bfe7ae4d7e50e09c0ec48588f2a44",
+  "created_at": "2026-12-04T02:25:03.061210+00:00",
+  "updated_at": "2026-12-04T02:25:03.061210+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Let it be to me according to Your word;\nLet it be to me according to Your word.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I am Your servant,\nNo rights shall I demand.\nLet it be to me,\nLet it be to me,\nLet it be to me according to Your word.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 105,
+        "guid": "38d73a2e-73f1-4ce1-8a70-7872612e13cc",
+        "attribution": "Graham Kendrick",
+        "copyright": "© 1988 Make Way Music"
+      },
+      "song_index": 104
+    }
+  }
+}

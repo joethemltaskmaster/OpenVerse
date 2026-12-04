@@ -1,0 +1,105 @@
+{
+  "id": "9bd23a1224ac5bb0bdb07724d2f7bbc6",
+  "title": "Lord how majestic You are",
+  "content_type": "vpc",
+  "text": "Lord how majestic You are,\nMy eyes meet Your gaze\nAnd my burden is lifted.\nYour word is a lamp to my feet,\nYour hand swift to bless\nAnd Your banner a shield.\n\nYou are my everything,\nYou who made earth and sky and sea,\nAll that You’ve placed inside of me\nCalls out Your name.\nTo You I bow,\nThe King who commands my every breath,\nThe Man who has conquered sin and death,\nMy Lord and my King,\nMy everything!\n\nLord, how resplendent You are,\nWhen I think of Your heavens,\nThe work of Your fingers—\nWhat is man, that You are mindful of him?\nYet You’ve crowned him with glory\nAnd caused him to reign!\n\nYou are my everything,\nYou who made earth and sky and sea,\nAll that You’ve placed inside of me\nCalls out Your name.\nTo You I bow,\nThe King who commands my every breath,\nThe Man who has conquered sin and death,\nMy Lord and my King,\nMy everything!",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "d69dcbe7aad81058364e11fea6bfaf96ebdda4a8b641a9cf7449a1f10ce8790c",
+  "created_at": "2026-12-04T02:29:15.428281+00:00",
+  "updated_at": "2026-12-04T02:29:15.428281+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Lord how majestic You are,\nMy eyes meet Your gaze\nAnd my burden is lifted.\nYour word is a lamp to my feet,\nYour hand swift to bless\nAnd Your banner a shield.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "You are my everything,\nYou who made earth and sky and sea,\nAll that You’ve placed inside of me\nCalls out Your name.\nTo You I bow,\nThe King who commands my every breath,\nThe Man who has conquered sin and death,\nMy Lord and my King,\nMy everything!",
+      "level": 0,
+      "line_count": 9,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Lord, how resplendent You are,\nWhen I think of Your heavens,\nThe work of Your fingers—\nWhat is man, that You are mindful of him?\nYet You’ve crowned him with glory\nAnd caused him to reign!",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "You are my everything,\nYou who made earth and sky and sea,\nAll that You’ve placed inside of me\nCalls out Your name.\nTo You I bow,\nThe King who commands my every breath,\nThe Man who has conquered sin and death,\nMy Lord and my King,\nMy everything!",
+      "level": 0,
+      "line_count": 9,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 355,
+        "guid": "288bb923-0397-4332-a547-53a57da610b8",
+        "attribution": null,
+        "copyright": "Copyright © 1990 Thankyou Music"
+      },
+      "song_index": 354
+    }
+  }
+}

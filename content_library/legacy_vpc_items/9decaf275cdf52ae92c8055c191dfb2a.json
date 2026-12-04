@@ -1,0 +1,139 @@
+{
+  "id": "9decaf275cdf52ae92c8055c191dfb2a",
+  "title": "A Prince is born",
+  "content_type": "vpc",
+  "text": "A Prince is born in Bethlehem,\nFor His throne a mother’s arms,\nAnd for His royal palace there,\nA canopy of stars.\nNo fanfares sound in courts of kings,\nOh, but on a hillside bare,\nAn angel choir comes carolling\nFor lowly shepherds there.\n\nStars and angels harmonise\nAnd we all will sing ‘hosanna’,\nGiving glory in the highest:\nFrom the north and south\nTo the east and west.\n\nNo stately robes await this child,\nAnd no silken gilded bed;\nA cattle trough to cradle Him,\nStraw beneath His head.\nNo armies march in vast parades,\nFor no earthly king is this;\nBut Mary bows in silent praise\nAnd crowns Him with a kiss.\n\nRisen King, glory,\nCome and bring glory.\n\nA Prince is born in Bethlehem,\nTell the news in every land;\nAnd of His joyful kingdom\nThere will be no end.\n\nJoy to the world, the Lord is come,\nLet earth receive her King.\nJoy to the world, the Lord is come,\nLet earth receive her King.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "848ea73d673bf624845af1aeb0cebc6ccb93e334956bac0f8de96717a1eccd40",
+  "created_at": "2026-12-04T02:25:03.061112+00:00",
+  "updated_at": "2026-12-04T02:25:03.061112+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "A Prince is born in Bethlehem,\nFor His throne a mother’s arms,\nAnd for His royal palace there,\nA canopy of stars.\nNo fanfares sound in courts of kings,\nOh, but on a hillside bare,\nAn angel choir comes carolling\nFor lowly shepherds there.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Stars and angels harmonise\nAnd we all will sing ‘hosanna’,\nGiving glory in the highest:\nFrom the north and south\nTo the east and west.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "No stately robes await this child,\nAnd no silken gilded bed;\nA cattle trough to cradle Him,\nStraw beneath His head.\nNo armies march in vast parades,\nFor no earthly king is this;\nBut Mary bows in silent praise\nAnd crowns Him with a kiss.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Risen King, glory,\nCome and bring glory.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "A Prince is born in Bethlehem,\nTell the news in every land;\nAnd of His joyful kingdom\nThere will be no end.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Joy to the world, the Lord is come,\nLet earth receive her King.\nJoy to the world, the Lord is come,\nLet earth receive her King.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 7,
+        "guid": "646ab439-2219-4525-ac8b-49ffd7ae46e5",
+        "attribution": "Graham Kendrick",
+        "copyright": "© 2007 Make Way Music"
+      },
+      "song_index": 6
+    }
+  }
+}

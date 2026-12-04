@@ -1,0 +1,173 @@
+{
+  "id": "bc0cc5f5ca9f5ce883eeff5fac0ab8d7",
+  "title": "Light has dawned",
+  "content_type": "vpc",
+  "text": "Light has dawned that ever shall blaze;\nDarkness flees away.\nChrist the light has shone in our hearts,\nTurning night to day.\n\nWe proclaim Him King of kings,\nWe lift high His name.\nHeaven and earth shall bow at His feet\nWhen He comes to reign.\n\nSaviour of the world is He,\nHeaven’s King come down.\nJudgement, love and mercy meet\nAt His thorny crown.\n\nWe proclaim Him King of kings,\nWe lift high His name.\nHeaven and earth shall bow at His feet\nWhen He comes to reign.\n\nLife has sprung from hearts of stone,\nBy the Spirit’s breath.\nHell shall let her captives go,\nLife has conquered death.\n\nWe proclaim Him King of kings,\nWe lift high His name.\nHeaven and earth shall bow at His feet\nWhen He comes to reign.\n\nBlood has flowed that cleanses from sin,\nGod His love has proved.\nMen may mock and demons may rage,\nWe shall not be moved!\n\nWe proclaim Him King of kings,\nWe lift high His name.\nHeaven and earth shall bow at His feet\nWhen He comes to reign.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "a7f42b0782638000e9c59fdb28ad6401b83f08398becf5c1d739a55534267667",
+  "created_at": "2026-12-04T02:29:15.428267+00:00",
+  "updated_at": "2026-12-04T02:29:15.428267+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Light has dawned that ever shall blaze;\nDarkness flees away.\nChrist the light has shone in our hearts,\nTurning night to day.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We proclaim Him King of kings,\nWe lift high His name.\nHeaven and earth shall bow at His feet\nWhen He comes to reign.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Saviour of the world is He,\nHeaven’s King come down.\nJudgement, love and mercy meet\nAt His thorny crown.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We proclaim Him King of kings,\nWe lift high His name.\nHeaven and earth shall bow at His feet\nWhen He comes to reign.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Life has sprung from hearts of stone,\nBy the Spirit’s breath.\nHell shall let her captives go,\nLife has conquered death.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We proclaim Him King of kings,\nWe lift high His name.\nHeaven and earth shall bow at His feet\nWhen He comes to reign.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Blood has flowed that cleanses from sin,\nGod His love has proved.\nMen may mock and demons may rage,\nWe shall not be moved!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We proclaim Him King of kings,\nWe lift high His name.\nHeaven and earth shall bow at His feet\nWhen He comes to reign.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 7,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 7,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 341,
+        "guid": "0b214385-6f13-4582-8236-c639333a074d",
+        "attribution": null,
+        "copyright": "Copyright © 1988 Make Way Music"
+      },
+      "song_index": 340
+    }
+  }
+}

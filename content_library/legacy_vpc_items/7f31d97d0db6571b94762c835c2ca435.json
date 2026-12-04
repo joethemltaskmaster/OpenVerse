@@ -1,0 +1,88 @@
+{
+  "id": "7f31d97d0db6571b94762c835c2ca435",
+  "title": "Blessing and honour",
+  "content_type": "vpc",
+  "text": "Blessing and honour, glory and power\nBe unto the Ancient of Days;\nFrom every nation, all of creation\nBow before the Ancient of Days.\n\nEvery tongue in heaven and earth\nShall declare Your glory,\nEvery knee shall bow at Your throne\nIn worship;\nYou will be exalted, O God,\nAnd Your kingdom shall not pass away,\nO Ancient of Days.\n\nYour kingdom shall reign over all the earth:\nSing unto the Ancient of Days.\nFor none shall compare to Your matchless worth:\nSing unto the Ancient of Days.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "570c220647d2dbd8c5362a922cc6e4fe6fe06a82fe1f606c6fa2306e11d6c182",
+  "created_at": "2026-12-04T02:25:03.061123+00:00",
+  "updated_at": "2026-12-04T02:25:03.061123+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Blessing and honour, glory and power\nBe unto the Ancient of Days;\nFrom every nation, all of creation\nBow before the Ancient of Days.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Every tongue in heaven and earth\nShall declare Your glory,\nEvery knee shall bow at Your throne\nIn worship;\nYou will be exalted, O God,\nAnd Your kingdom shall not pass away,\nO Ancient of Days.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Your kingdom shall reign over all the earth:\nSing unto the Ancient of Days.\nFor none shall compare to Your matchless worth:\nSing unto the Ancient of Days.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 18,
+        "guid": "b2a12dec-70b6-42be-8240-636e7a3d340b",
+        "attribution": "Gary Sadler & Jamie Harvill",
+        "copyright": "© 1992 Integrity’s Hosanna! Music/Integrity’s Praise! Music/Integrity Music Europe"
+      },
+      "song_index": 17
+    }
+  }
+}

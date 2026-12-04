@@ -1,0 +1,105 @@
+{
+  "id": "1cc58cb0f289581aa1ef9725547997b7",
+  "title": "Break Thou the bread of life",
+  "content_type": "vpc",
+  "text": "Break Thou the bread of life,\nDear Lord, to me,\nAs Thou didst break the bread\nBeside the sea;\nBeyond the sacred page\nI seek Thee, Lord;\nMy spirit longs for Thee,\nThou Living Word.\n\nThou art the Bread of Life,\nO Lord, to me,\nThy holy Word the truth\nThat saveth me;\nGive me to eat and live\nWith Thee above;\nTeach me to love Thy truth,\nFor Thou art love.\n\nO send Thy Spirit, Lord,\nNow unto me,\nThat He may touch my eyes\nAnd make me see;\nShow me the truth concealed\nWithin Thy Word,\nAnd in Thy Book revealed,\nI see Thee, Lord.\n\nBless Thou the Bread of Life\nTo me, to me,\nAs Thou didst bless the loaves\nBy Galilee;\nThen shall all bondage cease,\nAll fetters fall,\nAnd I shall find my peace,\nMy all in all.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "b08bf774f98f119664a07c0c6a272bda37bd8ad73f32c0610d813f1554a7f266",
+  "created_at": "2026-12-04T02:29:15.427976+00:00",
+  "updated_at": "2026-12-04T02:29:15.427976+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Break Thou the bread of life,\nDear Lord, to me,\nAs Thou didst break the bread\nBeside the sea;\nBeyond the sacred page\nI seek Thee, Lord;\nMy spirit longs for Thee,\nThou Living Word.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Thou art the Bread of Life,\nO Lord, to me,\nThy holy Word the truth\nThat saveth me;\nGive me to eat and live\nWith Thee above;\nTeach me to love Thy truth,\nFor Thou art love.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "O send Thy Spirit, Lord,\nNow unto me,\nThat He may touch my eyes\nAnd make me see;\nShow me the truth concealed\nWithin Thy Word,\nAnd in Thy Book revealed,\nI see Thee, Lord.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Bless Thou the Bread of Life\nTo me, to me,\nAs Thou didst bless the loaves\nBy Galilee;\nThen shall all bondage cease,\nAll fetters fall,\nAnd I shall find my peace,\nMy all in all.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 50,
+        "guid": "8f6874e6-8abe-4664-9ef7-8750769ef34d",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 49
+    }
+  }
+}

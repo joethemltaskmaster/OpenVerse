@@ -1,0 +1,122 @@
+{
+  "id": "a37c9fbf3f145c198ba238829caa8a10",
+  "title": "Sing unto the Lord a new song",
+  "content_type": "vpc",
+  "text": "Sing unto the Lord a new song,\nSing unto the Lord, all the earth.\nSing to the Lord, bless His name,\nHe is greatly to be praised,\nSing unto the Lord a new song.\n\nTell among the nations the Lord reigns,\nThe world shall never be moved.\nLet the heavens be glad\nAnd the earth rejoice,\nSing unto the Lord a new song.\n\nSing unto the Lord a new song,\nSing unto the Lord, all the earth.\nSing to the Lord, bless His name,\nHe is greatly to be praised,\nSing unto the Lord a new song.\n\nThen shall all the trees sing for joy\nBefore the Lord, for He comes.\nHe will judge the world\nWith His righteousness,\nSing unto the Lord a new song.\n\nSing unto the Lord a new song,\nSing unto the Lord, all the earth.\nSing to the Lord, bless His name,\nHe is greatly to be praised,\nSing unto the Lord a new song.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "4a13418852cedc9a0bc3016294d7d11607796167f233f295ae2b59f3bf148d19",
+  "created_at": "2026-12-04T02:29:15.428428+00:00",
+  "updated_at": "2026-12-04T02:29:15.428428+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Sing unto the Lord a new song,\nSing unto the Lord, all the earth.\nSing to the Lord, bless His name,\nHe is greatly to be praised,\nSing unto the Lord a new song.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Tell among the nations the Lord reigns,\nThe world shall never be moved.\nLet the heavens be glad\nAnd the earth rejoice,\nSing unto the Lord a new song.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Sing unto the Lord a new song,\nSing unto the Lord, all the earth.\nSing to the Lord, bless His name,\nHe is greatly to be praised,\nSing unto the Lord a new song.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Then shall all the trees sing for joy\nBefore the Lord, for He comes.\nHe will judge the world\nWith His righteousness,\nSing unto the Lord a new song.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Sing unto the Lord a new song,\nSing unto the Lord, all the earth.\nSing to the Lord, bless His name,\nHe is greatly to be praised,\nSing unto the Lord a new song.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 502,
+        "guid": "7bd7173b-7d0a-43d2-a3a8-da937c544437",
+        "attribution": null,
+        "copyright": "Copyright © 1977 Thankyou Music "
+      },
+      "song_index": 501
+    }
+  }
+}

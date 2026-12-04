@@ -1,0 +1,156 @@
+{
+  "id": "720ebb46ca415327a0cbe3e91a39e76e",
+  "title": "Mary had a baby!",
+  "content_type": "vpc",
+  "text": "Mary had a baby! Yes, Lord.\nMary had a baby! Yes, my Lord.\nMary had a baby! Yes, Lord.\nThe people keep a-coming for to see her child!\n\nWhat did she name Him? Yes, Lord.\nWhat did she name Him? Yes, my Lord.\nWhat did she name Him? Yes, Lord.\nThe people keep a-coming for to see her child!\n\nMary named Him Jesus! Yes, Lord.\nMary named Him Jesus! Yes, my Lord.\nMary named Him Jesus! Yes, Lord.\nThe people keep a-coming for to see her child!\n\nWhere was He born? Yes, Lord.\nWhere was He born? Yes, my Lord.\nWhere was He born? Yes, Lord.\nThe people keep a-coming for to see her child!\n\nBorn in a stable! Yes, Lord.\nBorn in a stable! Yes, my Lord.\nBorn in a stable! Yes, Lord.\nThe people keep a-coming for to see her child!\n\nWhere did she lay Him? Yes, Lord.\nWhere did she lay Him? Yes, my Lord.\nWhere did she lay Him? Yes, Lord.\nThe people keep a-coming for to see her child!\n\nLaid Him in a manger! Yes, Lord.\nLaid Him in a manger! Yes, my Lord.\nLaid Him in a manger! Yes, Lord.\nThe people keep a-coming for to see her child!",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "bffa25de14c44ba9a512948161a72028cc56ce05ecf1c903948bfa12bb98d97c",
+  "created_at": "2026-12-04T02:25:03.061234+00:00",
+  "updated_at": "2026-12-04T02:25:03.061234+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Mary had a baby! Yes, Lord.\nMary had a baby! Yes, my Lord.\nMary had a baby! Yes, Lord.\nThe people keep a-coming for to see her child!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "What did she name Him? Yes, Lord.\nWhat did she name Him? Yes, my Lord.\nWhat did she name Him? Yes, Lord.\nThe people keep a-coming for to see her child!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Mary named Him Jesus! Yes, Lord.\nMary named Him Jesus! Yes, my Lord.\nMary named Him Jesus! Yes, Lord.\nThe people keep a-coming for to see her child!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Where was He born? Yes, Lord.\nWhere was He born? Yes, my Lord.\nWhere was He born? Yes, Lord.\nThe people keep a-coming for to see her child!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Born in a stable! Yes, Lord.\nBorn in a stable! Yes, my Lord.\nBorn in a stable! Yes, Lord.\nThe people keep a-coming for to see her child!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Where did she lay Him? Yes, Lord.\nWhere did she lay Him? Yes, my Lord.\nWhere did she lay Him? Yes, Lord.\nThe people keep a-coming for to see her child!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 6,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Laid Him in a manger! Yes, Lord.\nLaid Him in a manger! Yes, my Lord.\nLaid Him in a manger! Yes, Lord.\nThe people keep a-coming for to see her child!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 7,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 129,
+        "guid": "171c513d-f650-408b-8c70-dc5edfe17c85",
+        "attribution": "Traditional",
+        "copyright": "© in this version Word & Music/Adm. by The Jubilate Group"
+      },
+      "song_index": 128
+    }
+  }
+}

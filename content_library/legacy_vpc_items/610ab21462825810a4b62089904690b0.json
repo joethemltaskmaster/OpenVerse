@@ -1,0 +1,88 @@
+{
+  "id": "610ab21462825810a4b62089904690b0",
+  "title": "I will sing the wondrous story",
+  "content_type": "vpc",
+  "text": "I will sing the wondrous story\nOf the Christ who died for me;\nHow He left His home in glory\nFor the cross on Calvary.\nI was lost but Jesus found me,\nFound the sheep that went astray;\nThrew His loving arms around me,\nDrew me back into His way.\n\nI was bruised but Jesus healed me,\nFaint was I from many a fall;\nSight was gone, and fears possessed me,\nBut He freed me from them all.\nDays of darkness still come o’er me;\nSorrow’s paths I often tread,\nBut the Saviour still is with me,\nBy His hand I’m safely led.\n\nHe will keep me till the river\nRolls its waters at my feet,\nThen He’ll bear me safely over,\nAll my joys in Him complete.\nYes, I’ll sing the wondrous story\nOf the Christ who died for me;\nSing it with the saints in glory,\nGathered by the crystal sea.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "63a1b47c22403d03f1d3e16919ce3f4a7158b94ba09c0256c941924129f57dee",
+  "created_at": "2026-12-04T02:29:15.428204+00:00",
+  "updated_at": "2026-12-04T02:29:15.428204+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "I will sing the wondrous story\nOf the Christ who died for me;\nHow He left His home in glory\nFor the cross on Calvary.\nI was lost but Jesus found me,\nFound the sheep that went astray;\nThrew His loving arms around me,\nDrew me back into His way.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I was bruised but Jesus healed me,\nFaint was I from many a fall;\nSight was gone, and fears possessed me,\nBut He freed me from them all.\nDays of darkness still come o’er me;\nSorrow’s paths I often tread,\nBut the Saviour still is with me,\nBy His hand I’m safely led.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He will keep me till the river\nRolls its waters at my feet,\nThen He’ll bear me safely over,\nAll my joys in Him complete.\nYes, I’ll sing the wondrous story\nOf the Christ who died for me;\nSing it with the saints in glory,\nGathered by the crystal sea.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 278,
+        "guid": "aaf9590c-e7b1-4365-b831-639e398d5449",
+        "attribution": null,
+        "copyright": "Words Copyright © 1952 HarperCollins Religious/Adm. by Song Solutions CopyCare"
+      },
+      "song_index": 277
+    }
+  }
+}

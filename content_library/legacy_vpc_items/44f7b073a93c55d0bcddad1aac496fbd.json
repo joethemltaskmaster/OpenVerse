@@ -1,0 +1,88 @@
+{
+  "id": "44f7b073a93c55d0bcddad1aac496fbd",
+  "title": "Silent night",
+  "content_type": "vpc",
+  "text": "Silent night, holy night!\nSleeps the world; hid from sight,\nMary and Joseph in stable bare\nWatch o’er the Child beloved and fair,\nSleeping in heavenly rest,\nSleeping in heavenly rest.\n\nSilent night, holy night!\nShepherds first saw the light,\nHeard resounding clear and long,\nFar and near, the angel-song:\n‘Christ the Redeemer is here,\nChrist the Redeemer is here.’\n\nSilent night, holy night!\nSon of God, O how bright\nLove is smiling from Thy face!\nStrikes for us now the hour of grace,\nSaviour, since Thou art born,\nSaviour, since Thou art born.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "cf31f16d9381f9d33ae178ee0ad08a19fefb362c68208ccc159cb9b9a91ec02f",
+  "created_at": "2026-12-04T02:29:15.428424+00:00",
+  "updated_at": "2026-12-04T02:29:15.428424+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Silent night, holy night!\nSleeps the world; hid from sight,\nMary and Joseph in stable bare\nWatch o’er the Child beloved and fair,\nSleeping in heavenly rest,\nSleeping in heavenly rest.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Silent night, holy night!\nShepherds first saw the light,\nHeard resounding clear and long,\nFar and near, the angel-song:\n‘Christ the Redeemer is here,\nChrist the Redeemer is here.’",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Silent night, holy night!\nSon of God, O how bright\nLove is smiling from Thy face!\nStrikes for us now the hour of grace,\nSaviour, since Thou art born,\nSaviour, since Thou art born.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 498,
+        "guid": "b4be043b-7d46-4601-b626-a9a08d371bf8",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 497
+    }
+  }
+}

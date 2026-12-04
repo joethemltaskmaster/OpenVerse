@@ -1,0 +1,71 @@
+{
+  "id": "fec07626b5ed53df991768438998ad7e",
+  "title": "Lord, we worship You",
+  "content_type": "vpc",
+  "text": "Lord, we worship You,\nLord, we worship You,\nLord, we worship You,\nLord, we worship You.\n\nIn humble adoration\nWe lift our voices to You,\nAnd sing in acclamation\nOur song of praise to You.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "4aa59b1261d611819ce9fcff50fd29eee118e32a8b1a53349848db67caaf11b9",
+  "created_at": "2026-12-04T02:29:15.428292+00:00",
+  "updated_at": "2026-12-04T02:29:15.428292+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Lord, we worship You,\nLord, we worship You,\nLord, we worship You,\nLord, we worship You.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "In humble adoration\nWe lift our voices to You,\nAnd sing in acclamation\nOur song of praise to You.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 366,
+        "guid": "e90b6647-4620-445a-818c-d80a8b08e87e",
+        "attribution": null,
+        "copyright": "Copyright © 1984 Thankyou Music"
+      },
+      "song_index": 365
+    }
+  }
+}

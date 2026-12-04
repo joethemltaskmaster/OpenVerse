@@ -1,0 +1,88 @@
+{
+  "id": "712d5853ece853acb889194f24446c04",
+  "title": "In heavenly love abiding",
+  "content_type": "vpc",
+  "text": "In heavenly love abiding,\nNo change my heart shall fear;\nAnd safe is such confiding,\nFor nothing changes here:\nThe storm may roar without me,\nMy heart may low be laid;\nBut God is round about me,\nAnd can I be dismayed?\n\nWherever He may guide me,\nNo want shall turn me back;\nMy Shepherd is beside me,\nAnd nothing can I lack:\nHis wisdom ever waketh,\nHis sight is never dim;\nHe knows the way He taketh,\nAnd I will walk with Him.\n\nGreen pastures are before me,\nWhich yet I have not seen;\nBright skies will soon be o’er me,\nWhere darkest clouds have been;\nMy hope I cannot measure,\nMy path to life is free;\nMy Saviour has my treasure,\nAnd He will walk with me.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "75359a0642647cb152ecc51ab369b65dc7554169a3c8b1243deab88833bd6045",
+  "created_at": "2026-12-04T02:29:15.428164+00:00",
+  "updated_at": "2026-12-04T02:29:15.428164+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "In heavenly love abiding,\nNo change my heart shall fear;\nAnd safe is such confiding,\nFor nothing changes here:\nThe storm may roar without me,\nMy heart may low be laid;\nBut God is round about me,\nAnd can I be dismayed?",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Wherever He may guide me,\nNo want shall turn me back;\nMy Shepherd is beside me,\nAnd nothing can I lack:\nHis wisdom ever waketh,\nHis sight is never dim;\nHe knows the way He taketh,\nAnd I will walk with Him.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Green pastures are before me,\nWhich yet I have not seen;\nBright skies will soon be o’er me,\nWhere darkest clouds have been;\nMy hope I cannot measure,\nMy path to life is free;\nMy Saviour has my treasure,\nAnd He will walk with me.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 238,
+        "guid": "cb00b298-7461-44aa-93fb-52368e680a9e",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 237
+    }
+  }
+}

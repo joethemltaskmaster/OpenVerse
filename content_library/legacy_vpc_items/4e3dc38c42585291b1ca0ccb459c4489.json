@@ -1,0 +1,71 @@
+{
+  "id": "4e3dc38c42585291b1ca0ccb459c4489",
+  "title": "Blessèd be",
+  "content_type": "vpc",
+  "text": "Blessèd be the God and Father\nOf our Lord Jesus Christ,\nWho has blessed us with every spiritual blessing\nIn heavenly places in Christ.\n\nAnd He has chosen us\nBefore the world was formed\nTo be holy and blameless before Him.\nIn His love He has predestined us\nTo be adopted as sons\nThrough Jesus Christ to Himself.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "feb1e6e2bd28a3cdfe4dbd2c2a3adeeb8ac310f4672e74a8528afa20eb199535",
+  "created_at": "2026-12-04T02:29:15.427971+00:00",
+  "updated_at": "2026-12-04T02:29:15.427971+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Blessèd be the God and Father\nOf our Lord Jesus Christ,\nWho has blessed us with every spiritual blessing\nIn heavenly places in Christ.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "And He has chosen us\nBefore the world was formed\nTo be holy and blameless before Him.\nIn His love He has predestined us\nTo be adopted as sons\nThrough Jesus Christ to Himself.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 45,
+        "guid": "7699a4f5-bc99-4870-bbbc-b7f8ba9c90ba",
+        "attribution": null,
+        "copyright": "Copyright © 1983 Thankyou Music"
+      },
+      "song_index": 44
+    }
+  }
+}

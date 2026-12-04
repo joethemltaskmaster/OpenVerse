@@ -1,0 +1,139 @@
+{
+  "id": "bcb4802a9f965b81bdd82486b43c8853",
+  "title": "Let Your living water flow",
+  "content_type": "vpc",
+  "text": "Let Your living water flow over my soul.\nLet Your Holy Spirit come and take control\nOf every situation that has troubled my mind.\nAll my cares and burdens on to You I roll.\n\nJesus, Jesus, Jesus.\nFather, Father, Father.\nSpirit, Spirit, Spirit.\n\nCome now, Holy Spirit, and take control.\nHold me in Your loving arms and make me whole.\nWipe away all doubt and fear and take my pride,\nDraw me to Your love and keep me by Your side.\n\nJesus, Jesus, Jesus.\nFather, Father, Father.\nSpirit, Spirit, Spirit.\n\nGive your life to Jesus, let Him fill your soul.\nLet Him take you in His arms and make you whole.\nAs you give your life to Him He’ll set you free.\nYou will live and reign with Him eternally.\n\nJesus, Jesus, Jesus.\nFather, Father, Father.\nSpirit, Spirit, Spirit.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "eb02a353033ef153d765f65c323b9383db3954f6a9f4c562b3f943083fe7994f",
+  "created_at": "2026-12-04T02:29:15.428260+00:00",
+  "updated_at": "2026-12-04T02:29:15.428260+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Let Your living water flow over my soul.\nLet Your Holy Spirit come and take control\nOf every situation that has troubled my mind.\nAll my cares and burdens on to You I roll.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Jesus, Jesus, Jesus.\nFather, Father, Father.\nSpirit, Spirit, Spirit.",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Come now, Holy Spirit, and take control.\nHold me in Your loving arms and make me whole.\nWipe away all doubt and fear and take my pride,\nDraw me to Your love and keep me by Your side.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Jesus, Jesus, Jesus.\nFather, Father, Father.\nSpirit, Spirit, Spirit.",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Give your life to Jesus, let Him fill your soul.\nLet Him take you in His arms and make you whole.\nAs you give your life to Him He’ll set you free.\nYou will live and reign with Him eternally.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Jesus, Jesus, Jesus.\nFather, Father, Father.\nSpirit, Spirit, Spirit.",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 334,
+        "guid": "6f777376-484f-454c-b283-429d4d5e6992",
+        "attribution": null,
+        "copyright": "Copyright © 1986 Ampelos Music/ Adm. by Song Solutions CopyCare"
+      },
+      "song_index": 333
+    }
+  }
+}

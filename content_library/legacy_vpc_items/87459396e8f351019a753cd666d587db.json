@@ -1,0 +1,105 @@
+{
+  "id": "87459396e8f351019a753cd666d587db",
+  "title": "Shepherds found Him",
+  "content_type": "vpc",
+  "text": "Shepherds found Him,\nHeard the good news out on the hills;\nNow they stand in wonder,\nGiving their praise to Him.\n\nSuch an amazing thing,\nLet all the angels sing!\nSuch an amazing thing,\nLet all the angels sing!\n\nWise men found Him,\nLed by the star, came from afar.\nNow they kneel in worship,\nBringing their gifts to Him.\n\nWe have found Him;\nHere in this place our journey ends,\nFor we have found Him –\nJesus the King is here.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "53794ef73f9474d7d47cf35fcaf02fe73f3f88468cae8a81148a94959c05b5c7",
+  "created_at": "2026-12-04T02:25:03.061274+00:00",
+  "updated_at": "2026-12-04T02:25:03.061274+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Shepherds found Him,\nHeard the good news out on the hills;\nNow they stand in wonder,\nGiving their praise to Him.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Such an amazing thing,\nLet all the angels sing!\nSuch an amazing thing,\nLet all the angels sing!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Wise men found Him,\nLed by the star, came from afar.\nNow they kneel in worship,\nBringing their gifts to Him.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We have found Him;\nHere in this place our journey ends,\nFor we have found Him –\nJesus the King is here.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 168,
+        "guid": "a4ac0b52-fda9-4ef2-9783-5da3b6a3f87e",
+        "attribution": "Mark & Helen Johnson",
+        "copyright": "© 1989 & 2009 Out of the Ark Ltd"
+      },
+      "song_index": 168
+    }
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "id": "d16421d9599a5a4cb35b038b1cf42603",
+  "title": "We rejoice",
+  "content_type": "vpc",
+  "text": "We rejoice because You came from heaven to earth,\nLaying down Your majesty in humble birth.\nWe rejoice because You have so loved the world;\nYou are Christ, Emmanuel.\n\nWe rejoice because You lived a perfect life;\nWith our frailty You have identified.\nWe rejoice because You came to make us whole.\nYou’re the Shepherd of our souls.\n\nSiyavuya kuwe.\nSiyavuya kuwe.\nSiyavuya kuwe.\nJesu Akekho fan’ nawe.\n\nWe are humbled that Your life led to the cross;\nThere You gave Yourself, a sacrifice for us.\nWe are humbled at the way You suffered pain,\nLamb of God for sinners slain.\n\nI rejoice because You have forgiven my sin;\nYou received the Father’s wrath – my punishment.\nI rejoice because of Your amazing grace;\nNow I’m free from guilt and shame.\n\nWe rejoice because You broke the curse of death;\nNow we live in hope, sure of eternal rest.\nWe rejoice because You’ve made our home in heaven,\nWhere we’ll worship You forever.\n\nWe rejoice because You sit at God’s right hand,\nAnd before Your throne we’re lifting up Your name.\nWe’ll rejoice when every tribe and tongue proclaims:\n‘Jesus is the Lord who reigns!’\n\n(Final chorus)\nWe rejoice in You.\nWe rejoice in You.\nWe rejoice in You.\nJesus, there is none like You.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "a5c7fbeb5c1ce5a7fe34334d132b27d21241e5f3a62a146013e5dd1cee67baf2",
+  "created_at": "2026-12-04T02:25:03.061306+00:00",
+  "updated_at": "2026-12-04T02:25:03.061306+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "We rejoice because You came from heaven to earth,\nLaying down Your majesty in humble birth.\nWe rejoice because You have so loved the world;\nYou are Christ, Emmanuel.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We rejoice because You lived a perfect life;\nWith our frailty You have identified.\nWe rejoice because You came to make us whole.\nYou’re the Shepherd of our souls.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Siyavuya kuwe.\nSiyavuya kuwe.\nSiyavuya kuwe.\nJesu Akekho fan’ nawe.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We are humbled that Your life led to the cross;\nThere You gave Yourself, a sacrifice for us.\nWe are humbled at the way You suffered pain,\nLamb of God for sinners slain.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I rejoice because You have forgiven my sin;\nYou received the Father’s wrath – my punishment.\nI rejoice because of Your amazing grace;\nNow I’m free from guilt and shame.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We rejoice because You broke the curse of death;\nNow we live in hope, sure of eternal rest.\nWe rejoice because You’ve made our home in heaven,\nWhere we’ll worship You forever.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We rejoice because You sit at God’s right hand,\nAnd before Your throne we’re lifting up Your name.\nWe’ll rejoice when every tribe and tongue proclaims:\n‘Jesus is the Lord who reigns!’",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 6,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "(Final chorus)\nWe rejoice in You.\nWe rejoice in You.\nWe rejoice in You.\nJesus, there is none like You.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 7,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 7,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 199,
+        "guid": "1639def1-64d0-42fa-8428-052edb956dbb",
+        "attribution": "Evan Rogers",
+        "copyright": "© 2005 Thankyou Music"
+      },
+      "song_index": 200
+    }
+  }
+}

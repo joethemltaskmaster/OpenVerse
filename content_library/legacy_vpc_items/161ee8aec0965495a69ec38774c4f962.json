@@ -1,0 +1,122 @@
+{
+  "id": "161ee8aec0965495a69ec38774c4f962",
+  "title": "Stand up, and bless the Lord",
+  "content_type": "vpc",
+  "text": "Stand up, and bless the Lord,\nYe people of His choice;\nStand up, and bless the Lord your God\nWith heart, and soul, and voice.\n\nThough high above all praise,\nAbove all blessing high,\nWho would not fear His holy name,\nAnd laud and magnify?\n\nO for the living flame\nFrom His own altar brought,\nTo touch our lips, our minds inspire,\nAnd wing to heaven our thought!\n\nGod is our strength and song,\nAnd His salvation ours;\nThen be His love in Christ proclaimed\nWith all our ransomed powers.\n\nStand up, and bless the Lord,\nThe Lord your God adore;\nStand up, and bless His glorious name\nHenceforth forever more.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "8e466360ea2dc03b81ea4ae74c99c33acecc1f769e730f825e2ef425cb5ada38",
+  "created_at": "2026-12-04T02:29:15.428438+00:00",
+  "updated_at": "2026-12-04T02:29:15.428438+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Stand up, and bless the Lord,\nYe people of His choice;\nStand up, and bless the Lord your God\nWith heart, and soul, and voice.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Though high above all praise,\nAbove all blessing high,\nWho would not fear His holy name,\nAnd laud and magnify?",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "O for the living flame\nFrom His own altar brought,\nTo touch our lips, our minds inspire,\nAnd wing to heaven our thought!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "God is our strength and song,\nAnd His salvation ours;\nThen be His love in Christ proclaimed\nWith all our ransomed powers.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Stand up, and bless the Lord,\nThe Lord your God adore;\nStand up, and bless His glorious name\nHenceforth forever more.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 512,
+        "guid": "b85a7bac-30d5-4cf8-b4d5-34749bf487ea",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 511
+    }
+  }
+}

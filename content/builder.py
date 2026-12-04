@@ -5,6 +5,7 @@ module—decides whether the resulting slide fits the current output rectangle.
 """
 from __future__ import annotations
 
+from dataclasses import replace
 from typing import Optional
 from .analysis import detect_dominant_structure, split_preserving_stanzas
 from .models import (ContentItem, DraftPresentation, ManualPresentation,
@@ -114,7 +115,10 @@ def build_presentation_from_draft(draft: DraftPresentation) -> ManualPresentatio
         raise ValueError("Cannot present an empty draft.")
     total = len(draft.slides)
     slides = tuple(ManualSlide(
-        slide_id=s.slide_id, title=draft.title, body=s.body,
+        slide_id=s.slide_id,
+        title=(next((b.source_meta.get("song_title") for b in s.blocks
+                     if b.source_meta.get("song_title")), draft.title)),
+        body=s.body,
         slide_number=index + 1, total_slides=total, kind=s.kind,
         image_path=s.image_path, page_number=s.page_number,
         source_block_indices=s.source_block_indices, blocks=s.blocks,
@@ -130,3 +134,93 @@ def build_presentation(item: ContentItem, max_words: int | None = None, **_kwarg
     draft = build_draft(item)
     draft.approved_revision = draft.revision
     return build_presentation_from_draft(draft)
+
+
+def build_songbook_selection_draft(songbook, selections, *, existing_draft=None,
+                                   profile=None) -> DraftPresentation:
+    """Create or extend a presentation draft from selected songs/sections.
+
+    ``selections`` is an ordered iterable of ``(song, sections)`` pairs. Every
+    selected section remains a distinct source block and slide by default.
+    Long-section fitting remains the responsibility of the existing profile
+    and layout/rendering pipeline, not arbitrary character-count splitting.
+    """
+    from datetime import datetime, timezone
+    from uuid import uuid4
+    from .models import SourceBlock
+
+    selected_blocks: list[SourceBlock] = []
+    selected_slides: list[SlideContent] = []
+    base_index = len(existing_draft.source_blocks) if existing_draft else 0
+
+    for song, sections in selections:
+        for section in sorted(sections, key=lambda value: value.position):
+            if not section.content.strip() and not (section.chords or "").strip():
+                continue
+            # Chord data is retained separately in source metadata. It is not
+            # appended blindly to lyrics because aligned chord rendering needs
+            # a dedicated renderer/layout policy.
+            body = section.content.strip()
+            source_index = base_index + len(selected_blocks)
+            source_meta = {
+                "source_format": songbook.source_format,
+                "songbook_id": songbook.id,
+                "songbook_title": songbook.title,
+                "songbook_abbreviation": songbook.abbreviation,
+                "song_id": song.id,
+                "song_title": song.title,
+                "song_guid": song.guid,
+                "song_collection_number": song.collection_number,
+                "section_id": section.id,
+                "section_position": section.position,
+                "section_label": section.label,
+                "section_type": section.section_type,
+                "source_section_id": section.source_id,
+                "source_section_tag": section.source_tag,
+                "section_source_metadata": section.source_metadata,
+                "chords": section.chords,
+            }
+            block = SourceBlock(
+                kind="stanza", text=body,
+                line_count=max(1, body.count("\n") + 1),
+                source_index=source_index,
+                source_meta=source_meta,
+            )
+            selected_blocks.append(block)
+            selected_slides.append(SlideContent(
+                slide_id=f"song-{song.id[:10]}-section-{section.position}-{uuid4().hex[:6]}",
+                body=body, blocks=(block,), kind="text",
+                source_block_indices=(source_index,),
+            ))
+
+    if not selected_slides:
+        raise ValueError("The selected song or sections contain no displayable text.")
+
+    if existing_draft is not None and existing_draft.content_id == "songbook-selection":
+        draft = replace(
+            existing_draft,
+            slides=list(existing_draft.slides) + selected_slides,
+            source_blocks=tuple(existing_draft.source_blocks) + tuple(selected_blocks),
+            revision=existing_draft.revision + 1,
+            approved_revision=None,
+            approved_at=None,
+            modified_at=datetime.now(timezone.utc).isoformat(),
+        )
+        return draft
+
+    if profile is None:
+        profile = suggest_profile("stanza")
+    now = datetime.now(timezone.utc).isoformat()
+    return DraftPresentation(
+        id=f"draft-songbook-{uuid4().hex}",
+        content_id="songbook-selection",
+        title="Selected Songs",
+        slides=selected_slides,
+        profile=profile,
+        source_blocks=tuple(selected_blocks),
+        revision=0,
+        approved_revision=None,
+        approved_at=None,
+        modified_at=now,
+        extraction_mode="text",
+    )

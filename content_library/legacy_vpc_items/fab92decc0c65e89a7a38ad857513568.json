@@ -1,0 +1,122 @@
+{
+  "id": "fab92decc0c65e89a7a38ad857513568",
+  "title": "Light a flame",
+  "content_type": "vpc",
+  "text": "Light a flame within my heart\nThat’s burning bright;\nFan the fire of joy in me\nTo set the world alight.\nLet my flame begin to spread,\nMy life to glow;\nGod of light may I reflect\nYour love to all I know.\n\nFrom heaven’s splendour\nHe comes to earth,\nWhile all the angels celebrate\nThe goodness of His birth.\n\nLight a flame within my heart\nThat’s burning bright;\nFan the fire of joy in me\nTo set the world alight.\nLet my flame begin to spread,\nMy life to glow;\nGod of light may I reflect\nYour love to all I know.\n\nWe too exalt You,\nOur glorious King;\nJesus our Saviour\nPaid the price to take away our sin.\n\nLight a flame within my heart\nThat’s burning bright;\nFan the fire of joy in me\nTo set the world alight.\nLet my flame begin to spread,\nMy life to glow;\nGod of light may I reflect\nYour love to all I know.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "7966ea682a85eb2de6138000c772e6a69549f7b35fe84054dd52238e06a70163",
+  "created_at": "2026-12-04T02:29:15.428265+00:00",
+  "updated_at": "2026-12-04T02:29:15.428265+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Light a flame within my heart\nThat’s burning bright;\nFan the fire of joy in me\nTo set the world alight.\nLet my flame begin to spread,\nMy life to glow;\nGod of light may I reflect\nYour love to all I know.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "From heaven’s splendour\nHe comes to earth,\nWhile all the angels celebrate\nThe goodness of His birth.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Light a flame within my heart\nThat’s burning bright;\nFan the fire of joy in me\nTo set the world alight.\nLet my flame begin to spread,\nMy life to glow;\nGod of light may I reflect\nYour love to all I know.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We too exalt You,\nOur glorious King;\nJesus our Saviour\nPaid the price to take away our sin.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Light a flame within my heart\nThat’s burning bright;\nFan the fire of joy in me\nTo set the world alight.\nLet my flame begin to spread,\nMy life to glow;\nGod of light may I reflect\nYour love to all I know.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 339,
+        "guid": "b4de8145-dfab-4dae-9171-2fd840fc759a",
+        "attribution": null,
+        "copyright": "Copyright © 1987 Thankyou Music"
+      },
+      "song_index": 338
+    }
+  }
+}

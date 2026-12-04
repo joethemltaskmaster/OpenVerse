@@ -1,0 +1,71 @@
+{
+  "id": "eaa55aeeb30d5e63b40e75d5ac7946fe",
+  "title": "I will build My church",
+  "content_type": "vpc",
+  "text": "I will build My church, (Men)\nI will build My church, (Women)\nAnd the gates of hell (Men)\nAnd the gates of hell (Women)\nShall not prevail (Men)\nShall not prevail (Women)\nAgainst it. (All)\n(Repeat)\n\nSo you powers in the heavens above, bow down!\nAnd you powers on the earth below, bow down!\nAnd acknowledge that Jesus,\nJesus, Jesus is Lord, is Lord.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "db8379e481d6dbe00db0acf27daffb267763b0e695241ffca89fdbef8d737a2e",
+  "created_at": "2026-12-04T02:29:15.428190+00:00",
+  "updated_at": "2026-12-04T02:29:15.428190+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "I will build My church, (Men)\nI will build My church, (Women)\nAnd the gates of hell (Men)\nAnd the gates of hell (Women)\nShall not prevail (Men)\nShall not prevail (Women)\nAgainst it. (All)\n(Repeat)",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "So you powers in the heavens above, bow down!\nAnd you powers on the earth below, bow down!\nAnd acknowledge that Jesus,\nJesus, Jesus is Lord, is Lord.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 264,
+        "guid": "485eb899-cac4-4b0d-be30-4892a0fee17d",
+        "attribution": null,
+        "copyright": "Copyright © 1988 Make Way Music"
+      },
+      "song_index": 263
+    }
+  }
+}

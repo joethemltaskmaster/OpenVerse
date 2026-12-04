@@ -1,0 +1,105 @@
+{
+  "id": "5bd81d7a4ddc567a968153be65dd130c",
+  "title": "Come, let us sing of a wonderful love",
+  "content_type": "vpc",
+  "text": "Come, let us sing of a wonderful love,\nTender and true;\nOut of the heart of the Father above,\nStreaming to me and to you:\nWonderful love\nDwells in the heart of the Father above.\n\nJesus, the Saviour, this gospel to tell,\nJoyfully came;\nCame with the helpless and hopeless to dwell,\nSharing their sorrow and shame;\nSeeking the lost,\nSaving, redeeming at measureless cost.\n\nJesus is seeking the wanderers yet;\nWhy do they roam?\nLove only waits to forgive and forget;\nHome, weary wanderer, home!\nWonderful love\nDwells in the heart of the Father above.\n\nCome to my heart, O Thou wonderful love,\nCome and abide,\nLifting my life, till it rises above\nEnvy and falsehood and pride,\nSeeking to be\nLowly and humble, a learner of Thee.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "a0dceac1369ce64ba1833a2762ff7191e4c6618e4eb0ce500ff0c15f23b26e44",
+  "created_at": "2026-12-04T02:29:15.427998+00:00",
+  "updated_at": "2026-12-04T02:29:15.427998+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Come, let us sing of a wonderful love,\nTender and true;\nOut of the heart of the Father above,\nStreaming to me and to you:\nWonderful love\nDwells in the heart of the Father above.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Jesus, the Saviour, this gospel to tell,\nJoyfully came;\nCame with the helpless and hopeless to dwell,\nSharing their sorrow and shame;\nSeeking the lost,\nSaving, redeeming at measureless cost.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Jesus is seeking the wanderers yet;\nWhy do they roam?\nLove only waits to forgive and forget;\nHome, weary wanderer, home!\nWonderful love\nDwells in the heart of the Father above.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Come to my heart, O Thou wonderful love,\nCome and abide,\nLifting my life, till it rises above\nEnvy and falsehood and pride,\nSeeking to be\nLowly and humble, a learner of Thee.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 72,
+        "guid": "285460d3-2a5f-4759-860b-5b5d909caa62",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 71
+    }
+  }
+}

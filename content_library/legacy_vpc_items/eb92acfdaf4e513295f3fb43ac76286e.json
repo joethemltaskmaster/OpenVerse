@@ -1,0 +1,105 @@
+{
+  "id": "eb92acfdaf4e513295f3fb43ac76286e",
+  "title": "O Breath of life, come sweeping through us",
+  "content_type": "vpc",
+  "text": "O Breath of life, come sweeping through us,\nRevive Thy church with life and power.\nO Breath of Life, come, cleanse, renew us,\nAnd fit Thy church to meet this hour.\n\nO Wind of God, come, bend us, break us,\nTill humbly we confess our need;\nThen in Thy tenderness remake us,\nRevive, restore; for this we plead.\n\nO Breath of Love, come, breathe within us,\nRenewing thought and will and heart:\nCome, love of Christ, afresh to win us,\nRevive Thy church in every part.\n\nRevive us, Lord! is zeal abating\nWhile harvest fields are vast and white?\nRevive us, Lord, the world is waiting,\nEquip Thy church to spread the light.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "a9910ea7aaee8900695d7da19d462181fd749c3bd41a413542fa1cde954f6359",
+  "created_at": "2026-12-04T02:29:15.428333+00:00",
+  "updated_at": "2026-12-04T02:29:15.428333+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "O Breath of life, come sweeping through us,\nRevive Thy church with life and power.\nO Breath of Life, come, cleanse, renew us,\nAnd fit Thy church to meet this hour.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "O Wind of God, come, bend us, break us,\nTill humbly we confess our need;\nThen in Thy tenderness remake us,\nRevive, restore; for this we plead.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "O Breath of Love, come, breathe within us,\nRenewing thought and will and heart:\nCome, love of Christ, afresh to win us,\nRevive Thy church in every part.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Revive us, Lord! is zeal abating\nWhile harvest fields are vast and white?\nRevive us, Lord, the world is waiting,\nEquip Thy church to spread the light.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 407,
+        "guid": "8bc24b45-3442-4206-89eb-d9356eaccfcf",
+        "attribution": null,
+        "copyright": "Elizabeth P. Head (1850–1936)  Copyright control"
+      },
+      "song_index": 406
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "7ea9353a20075369846880653397718f",
+  "title": "By Your side",
+  "content_type": "vpc",
+  "text": "By Your side I would stay;\nIn Your arms I would lay.\nJesus, lover of my soul,\nNothing from You I withhold.\n\nLord, I love You, and adore You;\nWhat more can I say?\nYou cause my love to grow stronger\nWith every passing day.\n(Repeat)",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "6eaaba7d114e770808f73c76a73aed8a007e02072b1896a61c69191819c29244",
+  "created_at": "2026-12-04T02:29:15.427981+00:00",
+  "updated_at": "2026-12-04T02:29:15.427981+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "By Your side I would stay;\nIn Your arms I would lay.\nJesus, lover of my soul,\nNothing from You I withhold.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Lord, I love You, and adore You;\nWhat more can I say?\nYou cause my love to grow stronger\nWith every passing day.\n(Repeat)",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 55,
+        "guid": "4288152c-93ea-42ce-a261-13bf45593124",
+        "attribution": null,
+        "copyright": "Copyright © 1989 Thankyou Music"
+      },
+      "song_index": 54
+    }
+  }
+}

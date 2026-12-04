@@ -1,0 +1,122 @@
+{
+  "id": "19cfe7770a535df18c14bb1bddf709b2",
+  "title": "Let God arise",
+  "content_type": "vpc",
+  "text": "Let God arise\nAnd let His enemies\nBe scattered;\nAnd let those who hate Him\nFlee before Him.\nLet God arise,\nAnd let His enemies\nBe scattered;\nAnd let those who hate Him\nFlee away.\n\n(Men)\nBut let the righteous be glad,\nLet them exult before God,\nLet them rejoice with gladness,\nBuilding up a highway for the King.\nWe go in the name of the Lord,\nLet the shout go up\nIn the name of the Lord.\n\nLet God arise\nAnd let His enemies\nBe scattered;\nAnd let those who hate Him\nFlee before Him.\nLet God arise,\nAnd let His enemies\nBe scattered;\nAnd let those who hate Him\nFlee away.\n\n(Women)\nThe righteous be glad,\nLet them exult before God,\nO let them rejoice\nFor the King,\nIn the name of the Lord.\n\nLet God arise\nAnd let His enemies\nBe scattered;\nAnd let those who hate Him\nFlee before Him.\nLet God arise,\nAnd let His enemies\nBe scattered;\nAnd let those who hate Him\nFlee away.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "3db35176e9d3b77a0e2a05ef27ec79635b39a77db76b0d6fa24e1760861e1e9f",
+  "created_at": "2026-12-04T02:29:15.428249+00:00",
+  "updated_at": "2026-12-04T02:29:15.428249+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Let God arise\nAnd let His enemies\nBe scattered;\nAnd let those who hate Him\nFlee before Him.\nLet God arise,\nAnd let His enemies\nBe scattered;\nAnd let those who hate Him\nFlee away.",
+      "level": 0,
+      "line_count": 10,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "(Men)\nBut let the righteous be glad,\nLet them exult before God,\nLet them rejoice with gladness,\nBuilding up a highway for the King.\nWe go in the name of the Lord,\nLet the shout go up\nIn the name of the Lord.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Let God arise\nAnd let His enemies\nBe scattered;\nAnd let those who hate Him\nFlee before Him.\nLet God arise,\nAnd let His enemies\nBe scattered;\nAnd let those who hate Him\nFlee away.",
+      "level": 0,
+      "line_count": 10,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "(Women)\nThe righteous be glad,\nLet them exult before God,\nO let them rejoice\nFor the King,\nIn the name of the Lord.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Let God arise\nAnd let His enemies\nBe scattered;\nAnd let those who hate Him\nFlee before Him.\nLet God arise,\nAnd let His enemies\nBe scattered;\nAnd let those who hate Him\nFlee away.",
+      "level": 0,
+      "line_count": 10,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 323,
+        "guid": "6f9f6316-6874-44c0-9826-3fcdae82059f",
+        "attribution": null,
+        "copyright": "Copyright © 1984 Thankyou Music"
+      },
+      "song_index": 322
+    }
+  }
+}

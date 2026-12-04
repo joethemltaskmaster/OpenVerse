@@ -1,0 +1,139 @@
+{
+  "id": "013216e3b0d45d7bb096cce951e546e4",
+  "title": "Come and see",
+  "content_type": "vpc",
+  "text": "Come and see, come and see,\nCome and see the King of love;\nSee the purple robe and crown of thorns He wears.\nSoldiers mock, rulers sneer,\nAs He lifts the cruel cross;\nLone and friendless now He climbs towards the hill.\n\nWe worship at Your feet,\nWhere wrath and mercy meet,\nAnd a guilty world is washed\nBy love’s pure stream.\nFor us He was made sin—\nOh, help me take it in.\nDeep wounds of love cry out\n‘Father, forgive.’\nI worship, I worship,\nThe Lamb who was slain.\n\nCome and weep, come and mourn\nFor your sin that pierced Him there;\nSo much deeper than the wounds of thorn and nail.\nAll our pride, all our greed,\nAll our fallenness and shame;\nAnd the Lord has laid the punishment on Him.\n\nWe worship at Your feet,\nWhere wrath and mercy meet,\nAnd a guilty world is washed\nBy love’s pure stream.\nFor us He was made sin—\nOh, help me take it in.\nDeep wounds of love cry out\n‘Father, forgive.’\nI worship, I worship,\nThe Lamb who was slain.\n\nMan of heaven, born to earth\nTo restore us to Your heaven,\nHere we bow in awe beneath Your searching eyes.\nFrom Your tears comes our joy,\nFrom Your death our life shall spring;\nBy Your resurrection power we shall rise.\n\nWe worship at Your feet,\nWhere wrath and mercy meet,\nAnd a guilty world is washed\nBy love’s pure stream.\nFor us He was made sin—\nOh, help me take it in.\nDeep wounds of love cry out\n‘Father, forgive.’\nI worship, I worship,\nThe Lamb who was slain.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "c54b5fb6e73f80d2f1b23911e3fc852716b789916750d5622cb56504d69dd9f4",
+  "created_at": "2026-12-04T02:29:15.427993+00:00",
+  "updated_at": "2026-12-04T02:29:15.427993+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Come and see, come and see,\nCome and see the King of love;\nSee the purple robe and crown of thorns He wears.\nSoldiers mock, rulers sneer,\nAs He lifts the cruel cross;\nLone and friendless now He climbs towards the hill.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We worship at Your feet,\nWhere wrath and mercy meet,\nAnd a guilty world is washed\nBy love’s pure stream.\nFor us He was made sin—\nOh, help me take it in.\nDeep wounds of love cry out\n‘Father, forgive.’\nI worship, I worship,\nThe Lamb who was slain.",
+      "level": 0,
+      "line_count": 10,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Come and weep, come and mourn\nFor your sin that pierced Him there;\nSo much deeper than the wounds of thorn and nail.\nAll our pride, all our greed,\nAll our fallenness and shame;\nAnd the Lord has laid the punishment on Him.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We worship at Your feet,\nWhere wrath and mercy meet,\nAnd a guilty world is washed\nBy love’s pure stream.\nFor us He was made sin—\nOh, help me take it in.\nDeep wounds of love cry out\n‘Father, forgive.’\nI worship, I worship,\nThe Lamb who was slain.",
+      "level": 0,
+      "line_count": 10,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Man of heaven, born to earth\nTo restore us to Your heaven,\nHere we bow in awe beneath Your searching eyes.\nFrom Your tears comes our joy,\nFrom Your death our life shall spring;\nBy Your resurrection power we shall rise.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We worship at Your feet,\nWhere wrath and mercy meet,\nAnd a guilty world is washed\nBy love’s pure stream.\nFor us He was made sin—\nOh, help me take it in.\nDeep wounds of love cry out\n‘Father, forgive.’\nI worship, I worship,\nThe Lamb who was slain.",
+      "level": 0,
+      "line_count": 10,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 67,
+        "guid": "2d520441-015a-4c62-91bf-676027b29ac3",
+        "attribution": null,
+        "copyright": "Copyright © 1989 Make Way Music"
+      },
+      "song_index": 66
+    }
+  }
+}

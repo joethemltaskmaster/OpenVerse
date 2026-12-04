@@ -1,0 +1,71 @@
+{
+  "id": "dad43975b0705f0799632b55565b1bb7",
+  "title": "In moments like these",
+  "content_type": "vpc",
+  "text": "In moments like these I sing out a song,\nI sing out a love song to Jesus.\nIn moments like these I lift up my hands,\nI lift up my hands to the Lord.\n\nSinging, I love You, Lord,\nSinging, I love You, Lord,\nSinging, I love You, Lord,\nI love You.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "72d0be55796035e9b5dec167f44889435a1c1056b7827921b896ade0fb5f0f20",
+  "created_at": "2026-12-04T02:29:15.428167+00:00",
+  "updated_at": "2026-12-04T02:29:15.428167+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "In moments like these I sing out a song,\nI sing out a love song to Jesus.\nIn moments like these I lift up my hands,\nI lift up my hands to the Lord.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Singing, I love You, Lord,\nSinging, I love You, Lord,\nSinging, I love You, Lord,\nI love You.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 241,
+        "guid": "33b6981d-3348-4ce7-a279-7f2f6ff54384",
+        "attribution": null,
+        "copyright": "Copyright © 1980 C A Music/Music Services/ Adm. by Song Solutions Copycare"
+      },
+      "song_index": 240
+    }
+  }
+}

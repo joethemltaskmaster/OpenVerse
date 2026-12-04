@@ -1,0 +1,71 @@
+{
+  "id": "fc90c6580d205c36ac2fd28ad9891859",
+  "title": "His name is Wonderful",
+  "content_type": "vpc",
+  "text": "His name is Wonderful,\nHis name is Wonderful,\nHis name is Wonderful,\nJesus my Lord.\nHe is the mighty King,\nMaster of everything,\nHis name is Wonderful,\nJesus my Lord.\n\nHe’s the great Shepherd,\nThe Rock of all ages,\nAlmighty God is He.\nBow down before Him,\nLove and adore Him,\nHis name is Wonderful,\nJesus my Lord.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "9a550fa1bc036b89d98021ad9fcfb225c1f5daedbf54adcff8430db727527b94",
+  "created_at": "2026-12-04T02:29:15.428103+00:00",
+  "updated_at": "2026-12-04T02:29:15.428103+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "His name is Wonderful,\nHis name is Wonderful,\nHis name is Wonderful,\nJesus my Lord.\nHe is the mighty King,\nMaster of everything,\nHis name is Wonderful,\nJesus my Lord.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He’s the great Shepherd,\nThe Rock of all ages,\nAlmighty God is He.\nBow down before Him,\nLove and adore Him,\nHis name is Wonderful,\nJesus my Lord.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 177,
+        "guid": "ed304b3c-5e7e-43c4-9ecd-b3f1ab74e0a2",
+        "attribution": null,
+        "copyright": "Copyright © 1959/ Renewed 1987 Manna Music/Kingswaysongs"
+      },
+      "song_index": 176
+    }
+  }
+}

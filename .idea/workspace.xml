@@ -6,26 +6,15 @@
   <component name="ChangeListManager">
     <list default="true" id="bd95f825-b8d0-4ca7-b53f-1c45ec10a2a0" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/content/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/content/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/analysis.py" beforeDir="false" afterPath="$PROJECT_DIR$/content/analysis.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/content/builder.py" beforeDir="false" afterPath="$PROJECT_DIR$/content/builder.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/content/importer.py" beforeDir="false" afterPath="$PROJECT_DIR$/content/importer.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/content/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/content/models.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/profiles.py" beforeDir="false" afterPath="$PROJECT_DIR$/content/profiles.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/content/session.py" beforeDir="false" afterPath="$PROJECT_DIR$/content/session.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/content/store.py" beforeDir="false" afterPath="$PROJECT_DIR$/content/store.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content_library/drafts/3e00257acb2b446b902987302a80509e.json" beforeDir="false" afterPath="$PROJECT_DIR$/content_library/drafts/3e00257acb2b446b902987302a80509e.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/playback/__ini__.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/playback/coordinator.py" beforeDir="false" afterPath="$PROJECT_DIR$/playback/coordinator.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/presentation/display_group.py" beforeDir="false" afterPath="$PROJECT_DIR$/presentation/display_group.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/presentation/layout_engine.py" beforeDir="false" afterPath="$PROJECT_DIR$/presentation/layout_engine.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/presentation/slide_renderer.py" beforeDir="false" afterPath="$PROJECT_DIR$/presentation/slide_renderer.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/presentation/typography.py" beforeDir="false" afterPath="$PROJECT_DIR$/presentation/typography.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/playback/test_coordinator.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/playback/test_coordinator.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_render_consistency.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_render_consistency.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ui/audience_window.py" beforeDir="false" afterPath="$PROJECT_DIR$/ui/audience_window.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ui/operator_window.py" beforeDir="false" afterPath="$PROJECT_DIR$/ui/operator_window.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ui/preview_window.py" beforeDir="false" afterPath="$PROJECT_DIR$/ui/preview_window.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

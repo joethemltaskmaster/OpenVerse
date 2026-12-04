@@ -1,0 +1,105 @@
+{
+  "id": "cb2a23ab4a115dd6908dce4512182844",
+  "title": "Alleluia",
+  "content_type": "vpc",
+  "text": "Alleluia, alleluia,\nAlleluia, alleluia.\nAlleluia, alleluia,\nAlleluia, alleluia.\n\nHe’s my Saviour…\n\nHe is worthy…\n\nI will praise Him…",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "c71720b618a0a427b9412e54f3e26e3a4e11e3a42c8e68b4134ff4f4259d515a",
+  "created_at": "2026-12-04T02:29:15.427930+00:00",
+  "updated_at": "2026-12-04T02:29:15.427930+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Alleluia, alleluia,\nAlleluia, alleluia.\nAlleluia, alleluia,\nAlleluia, alleluia.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He’s my Saviour…",
+      "level": 0,
+      "line_count": 1,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He is worthy…",
+      "level": 0,
+      "line_count": 1,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I will praise Him…",
+      "level": 0,
+      "line_count": 1,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 4,
+        "guid": "fa0abc04-c280-4c1d-982a-baf6a3575bcc",
+        "attribution": null,
+        "copyright": "Copyright © 1972,1978 Manna Music Inc/Kingswaysongs"
+      },
+      "song_index": 3
+    }
+  }
+}

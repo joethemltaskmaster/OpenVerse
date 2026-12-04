@@ -1,0 +1,173 @@
+{
+  "id": "07cfd88d6e495012a57c1e240e4dfe3c",
+  "title": "We are the hands of God",
+  "content_type": "vpc",
+  "text": "We are the hands of God,\nOur task to do His will,\nTo lay our hands upon this world,\nAnd by His Spirit see it healed.\n\nWe are the Church invincible,\nThe flesh and blood of Christ.\nWe are the Gospel visible,\nOur lives the Saviour’s light to the world.\n\nWe are the word of God,\nAnd by the things we say\nThis world will judge the Prince of life\nAnd be drawn in or turn away.\n\nWe are the Church invincible,\nThe flesh and blood of Christ.\nWe are the Gospel visible,\nOur lives the Saviour’s light to the world.\n\nWe are the feet of God,\nWho walk the narrow way,\nAnd every step we take is watched\nBy those for whom we fast and pray.\n\nWe are the Church invincible,\nThe flesh and blood of Christ.\nWe are the Gospel visible,\nOur lives the Saviour’s light to the world.\n\nThough persecution comes,\nAnd governments oppose,\nBeneath the crushing weight of law\nThe church of Jesus grows and grows.\n\nWe are the Church invincible,\nThe flesh and blood of Christ.\nWe are the Gospel visible,\nOur lives the Saviour’s light to the world.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "acd3c6465ad8649d9ce94b7f0caa6f190567a1ec45b0f3e1c6f98a09f5c70a4d",
+  "created_at": "2026-12-04T02:29:15.428496+00:00",
+  "updated_at": "2026-12-04T02:29:15.428496+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "We are the hands of God,\nOur task to do His will,\nTo lay our hands upon this world,\nAnd by His Spirit see it healed.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We are the Church invincible,\nThe flesh and blood of Christ.\nWe are the Gospel visible,\nOur lives the Saviour’s light to the world.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We are the word of God,\nAnd by the things we say\nThis world will judge the Prince of life\nAnd be drawn in or turn away.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We are the Church invincible,\nThe flesh and blood of Christ.\nWe are the Gospel visible,\nOur lives the Saviour’s light to the world.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We are the feet of God,\nWho walk the narrow way,\nAnd every step we take is watched\nBy those for whom we fast and pray.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We are the Church invincible,\nThe flesh and blood of Christ.\nWe are the Gospel visible,\nOur lives the Saviour’s light to the world.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Though persecution comes,\nAnd governments oppose,\nBeneath the crushing weight of law\nThe church of Jesus grows and grows.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We are the Church invincible,\nThe flesh and blood of Christ.\nWe are the Gospel visible,\nOur lives the Saviour’s light to the world.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 7,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 7,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 570,
+        "guid": "8751db31-2895-4bf3-9269-e5388f445d4a",
+        "attribution": null,
+        "copyright": "Copyright © 1990 Thankyou Music"
+      },
+      "song_index": 569
+    }
+  }
+}

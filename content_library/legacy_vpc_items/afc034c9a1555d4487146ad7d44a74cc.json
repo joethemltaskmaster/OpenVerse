@@ -1,0 +1,122 @@
+{
+  "id": "afc034c9a1555d4487146ad7d44a74cc",
+  "title": "From heaven You came",
+  "content_type": "vpc",
+  "text": "From heaven You came, helpless babe,\nEntered our world, Your glory veiled;\nNot to be served but to serve,\nAnd give Your life that we might live.\n\nThis is our God, the Servant King,\nHe calls us now to follow Him,\nTo bring our lives as a daily offering\nOf worship to the Servant King.\n\nThere in the garden of tears,\nMy heavy load He chose to bear;\nHis heart with sorrow was torn,\n‘Yet not My will but Yours,’ He said.\n\nCome see His hands and His feet,\nThe scars that speak of sacrifice;\nHands that flung stars into space\nTo cruel nails surrendered.\n\nSo let us learn how to serve,\nAnd in our lives enthrone Him;\nEach other’s needs to prefer,\nFor it is Christ we’re serving.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "779408e7ab9f24bab64f8987a0c074dd5ae09eb393ec5cd1c2d0ac0901b2ccd3",
+  "created_at": "2026-12-04T02:25:03.061148+00:00",
+  "updated_at": "2026-12-04T02:25:03.061148+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "From heaven You came, helpless babe,\nEntered our world, Your glory veiled;\nNot to be served but to serve,\nAnd give Your life that we might live.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "This is our God, the Servant King,\nHe calls us now to follow Him,\nTo bring our lives as a daily offering\nOf worship to the Servant King.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "There in the garden of tears,\nMy heavy load He chose to bear;\nHis heart with sorrow was torn,\n‘Yet not My will but Yours,’ He said.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Come see His hands and His feet,\nThe scars that speak of sacrifice;\nHands that flung stars into space\nTo cruel nails surrendered.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "So let us learn how to serve,\nAnd in our lives enthrone Him;\nEach other’s needs to prefer,\nFor it is Christ we’re serving.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 43,
+        "guid": "398eb35e-abe3-4e2d-bbcc-7017178cbc13",
+        "attribution": "Graham Kendrick",
+        "copyright": "© 1983 Thankyou Music"
+      },
+      "song_index": 42
+    }
+  }
+}

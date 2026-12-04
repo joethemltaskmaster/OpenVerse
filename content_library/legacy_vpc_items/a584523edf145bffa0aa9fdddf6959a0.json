@@ -1,0 +1,139 @@
+{
+  "id": "a584523edf145bffa0aa9fdddf6959a0",
+  "title": "Dear Lord and Father of mankind",
+  "content_type": "vpc",
+  "text": "Dear Lord and Father of mankind,\nForgive our foolish ways;\nReclothe us in our rightful mind;\nIn purer lives Thy service find,\nIn deeper reverence, praise,\nIn deeper reverence, praise.\n\nIn simple trust like theirs who heard,\nBeside the Syrian sea,\nThe gracious calling of the Lord,\nLet us, like them, without a word\nRise up and follow Thee,\nRise up and follow Thee.\n\nO sabbath rest by Galilee!\nO calm of hills above,\nWhere Jesus knelt to share with Thee\nThe silence of eternity,\nInterpreted by love,\nInterpreted by love.\n\nWith that deep hush subduing all\nOur words and works that drown\nThe tender whisper of Thy call,\nAs noiseless let Thy blessing fall\nAs fell Thy manna down,\nAs fell Thy manna down.\n\nDrop Thy still dews of quietness,\nTill all our strivings cease;\nTake from our souls the strain and stress,\nAnd let our ordered lives confess\nThe beauty of Thy peace,\nThe beauty of Thy peace.\n\nBreathe through the heats of our desire\nThy coolness and Thy balm;\nLet sense be dumb, let flesh retire;\nSpeak through the earthquake, wind and fire,\nO still small voice of calm,\nO still small voice of calm!",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "3fa276edefa20679c0a632c48e298bc75826bc6f588337472e8bad1dd4dcaf5a",
+  "created_at": "2026-12-04T02:29:15.428005+00:00",
+  "updated_at": "2026-12-04T02:29:15.428005+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Dear Lord and Father of mankind,\nForgive our foolish ways;\nReclothe us in our rightful mind;\nIn purer lives Thy service find,\nIn deeper reverence, praise,\nIn deeper reverence, praise.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "In simple trust like theirs who heard,\nBeside the Syrian sea,\nThe gracious calling of the Lord,\nLet us, like them, without a word\nRise up and follow Thee,\nRise up and follow Thee.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "O sabbath rest by Galilee!\nO calm of hills above,\nWhere Jesus knelt to share with Thee\nThe silence of eternity,\nInterpreted by love,\nInterpreted by love.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "With that deep hush subduing all\nOur words and works that drown\nThe tender whisper of Thy call,\nAs noiseless let Thy blessing fall\nAs fell Thy manna down,\nAs fell Thy manna down.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Drop Thy still dews of quietness,\nTill all our strivings cease;\nTake from our souls the strain and stress,\nAnd let our ordered lives confess\nThe beauty of Thy peace,\nThe beauty of Thy peace.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Breathe through the heats of our desire\nThy coolness and Thy balm;\nLet sense be dumb, let flesh retire;\nSpeak through the earthquake, wind and fire,\nO still small voice of calm,\nO still small voice of calm!",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 6,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 79,
+        "guid": "abdcc10e-ecb5-4b83-9ab5-fb8193c761f9",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 78
+    }
+  }
+}

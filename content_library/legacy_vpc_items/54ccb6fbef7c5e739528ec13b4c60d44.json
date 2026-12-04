@@ -1,0 +1,122 @@
+{
+  "id": "54ccb6fbef7c5e739528ec13b4c60d44",
+  "title": "Waking at midnight",
+  "content_type": "vpc",
+  "text": "Waking at midnight, bathed in a new light,\nGazing at starlight mysteries.\nShaking with wonder, aching to wander\nWhere the rising star may lead.\nSkies rearranging, everything changing,\nHow could it ever be the same?\nThe sign of a new King is high in the heavens;\nNature drenched in deity,\nNature drenched in deity.\n\nStar of a wondrous light,\nOf royal beauty bright,\nCarrying all our hopes and dreams.\n\nRiding the desert, leading us westward,\nEyes ever upward day on day.\nDreams of a new King, everlasting joy,\nAwakening everywhere.\nHearts rearranging, everything changing,\nHow could it ever be the same?\nThe sign of a new King, is high in the heavens;\nNature drenched in deity,\nNature drenched in deity.\n\nStar of a wondrous light,\nOf royal beauty bright,\nCarrying all our hopes and dreams.\nStar of mysterious light,\nOf royal beauty bright,\nCarrying all our hopes and dreams.\n\nNot in a palace of marble and malice,\nCasting its shadow darkly round.\nNor where scholars, blind to the obvious,\nScorn to seek where truth is found.\nBut for the star,\nHow could we have found Him?\nPoor men’s homes all look the same.\nBut there, on the bare earth,\nWe poured forth our treasure,\nAnd all was drenched in deity,\nAnd all was drenched in deity.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "31a7a527d4f16826255c655cd2dcd5c20f40a0297f1abe94feddadabba922a37",
+  "created_at": "2026-12-04T02:25:03.061302+00:00",
+  "updated_at": "2026-12-04T02:25:03.061302+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Waking at midnight, bathed in a new light,\nGazing at starlight mysteries.\nShaking with wonder, aching to wander\nWhere the rising star may lead.\nSkies rearranging, everything changing,\nHow could it ever be the same?\nThe sign of a new King is high in the heavens;\nNature drenched in deity,\nNature drenched in deity.",
+      "level": 0,
+      "line_count": 9,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Star of a wondrous light,\nOf royal beauty bright,\nCarrying all our hopes and dreams.",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Riding the desert, leading us westward,\nEyes ever upward day on day.\nDreams of a new King, everlasting joy,\nAwakening everywhere.\nHearts rearranging, everything changing,\nHow could it ever be the same?\nThe sign of a new King, is high in the heavens;\nNature drenched in deity,\nNature drenched in deity.",
+      "level": 0,
+      "line_count": 9,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Star of a wondrous light,\nOf royal beauty bright,\nCarrying all our hopes and dreams.\nStar of mysterious light,\nOf royal beauty bright,\nCarrying all our hopes and dreams.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Not in a palace of marble and malice,\nCasting its shadow darkly round.\nNor where scholars, blind to the obvious,\nScorn to seek where truth is found.\nBut for the star,\nHow could we have found Him?\nPoor men’s homes all look the same.\nBut there, on the bare earth,\nWe poured forth our treasure,\nAnd all was drenched in deity,\nAnd all was drenched in deity.",
+      "level": 0,
+      "line_count": 11,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 195,
+        "guid": "e3c7aab1-367b-4f39-8ea7-1df870d65ec8",
+        "attribution": "Graham Kendrick",
+        "copyright": "© 2007 Make Way Music"
+      },
+      "song_index": 196
+    }
+  }
+}

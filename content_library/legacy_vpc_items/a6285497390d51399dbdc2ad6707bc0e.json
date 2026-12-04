@@ -1,0 +1,190 @@
+{
+  "id": "a6285497390d51399dbdc2ad6707bc0e",
+  "title": "Thanks be to God",
+  "content_type": "vpc",
+  "text": "Thanks be to God\nWho gives us the victory,\nGives us the victory,\nThrough our Lord Jesus Christ.\nThanks be to God\nWho gives us the victory,\nGives us the victory\nThrough our Lord Jesus Christ.\n\nHe is able to keep us from falling,\nAnd to set us free from sin;\nSo let us each live up to our calling,\nAnd commit our way to Him.\n\nThanks be to God\nWho gives us the victory,\nGives us the victory,\nThrough our Lord Jesus Christ.\nThanks be to God\nWho gives us the victory,\nGives us the victory\nThrough our Lord Jesus Christ.\n\nJesus knows all about our temptations,\nHe has had to bear them too;\nHe will show us how to escape them,\nIf we trust Him He will lead us through.\n\nThanks be to God\nWho gives us the victory,\nGives us the victory,\nThrough our Lord Jesus Christ.\nThanks be to God\nWho gives us the victory,\nGives us the victory\nThrough our Lord Jesus Christ.\n\nHe has led us from the power of darkness\nTo the kingdom of His blessed Son.\nSo let us join in praise together\nAnd rejoice in what the Lord has done.\n\nThanks be to God\nWho gives us the victory,\nGives us the victory,\nThrough our Lord Jesus Christ.\nThanks be to God\nWho gives us the victory,\nGives us the victory\nThrough our Lord Jesus Christ.\n\nPraise the Lord for sending Jesus\nTo the cross of Calvary;\nNow He’s risen, reigns in power,\nAnd death is swallowed up in victory.\n\nThanks be to God\nWho gives us the victory,\nGives us the victory,\nThrough our Lord Jesus Christ.\nThanks be to God\nWho gives us the victory,\nGives us the victory\nThrough our Lord Jesus Christ.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "94d2fc1e8f595e7552596017b9b4c0f48f514e87a3eb67d51b09492b27a9b7cd",
+  "created_at": "2026-12-04T02:29:15.428447+00:00",
+  "updated_at": "2026-12-04T02:29:15.428447+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Thanks be to God\nWho gives us the victory,\nGives us the victory,\nThrough our Lord Jesus Christ.\nThanks be to God\nWho gives us the victory,\nGives us the victory\nThrough our Lord Jesus Christ.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He is able to keep us from falling,\nAnd to set us free from sin;\nSo let us each live up to our calling,\nAnd commit our way to Him.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Thanks be to God\nWho gives us the victory,\nGives us the victory,\nThrough our Lord Jesus Christ.\nThanks be to God\nWho gives us the victory,\nGives us the victory\nThrough our Lord Jesus Christ.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Jesus knows all about our temptations,\nHe has had to bear them too;\nHe will show us how to escape them,\nIf we trust Him He will lead us through.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Thanks be to God\nWho gives us the victory,\nGives us the victory,\nThrough our Lord Jesus Christ.\nThanks be to God\nWho gives us the victory,\nGives us the victory\nThrough our Lord Jesus Christ.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He has led us from the power of darkness\nTo the kingdom of His blessed Son.\nSo let us join in praise together\nAnd rejoice in what the Lord has done.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Thanks be to God\nWho gives us the victory,\nGives us the victory,\nThrough our Lord Jesus Christ.\nThanks be to God\nWho gives us the victory,\nGives us the victory\nThrough our Lord Jesus Christ.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Praise the Lord for sending Jesus\nTo the cross of Calvary;\nNow He’s risen, reigns in power,\nAnd death is swallowed up in victory.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 7,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 7,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Thanks be to God\nWho gives us the victory,\nGives us the victory,\nThrough our Lord Jesus Christ.\nThanks be to God\nWho gives us the victory,\nGives us the victory\nThrough our Lord Jesus Christ.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 8,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 8,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 521,
+        "guid": "c3bf6d28-4074-4bdd-9cac-af6d9cd00e0b",
+        "attribution": null,
+        "copyright": "Copyright © 1978 Sovereign Music UK"
+      },
+      "song_index": 520
+    }
+  }
+}

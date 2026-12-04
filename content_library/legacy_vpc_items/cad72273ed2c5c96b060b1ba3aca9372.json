@@ -1,0 +1,88 @@
+{
+  "id": "cad72273ed2c5c96b060b1ba3aca9372",
+  "title": "On a dark night",
+  "content_type": "vpc",
+  "text": "On a dark night shone a star bright\nOver sleepy Bethlehem.\nSkies were ringing, angels singing,\n‘Peace on earth, goodwill to men.’\nSee the baby in the manger,\nBorn to save us from our sin.\nHallelujah! What a Saviour!\nThis is Jesus Christ the King.\n\nShepherds hasten to the stable\nWhere the holy infant lay,\nAs the wise men from the East bring\nPrecious gifts to Mary’s babe.\nCan this baby in the manger\nReally save us from our sin?\nHallelujah! What a Saviour!\nThis is Jesus Christ the King.\n\nSoon it will be Christmas morning,\nCards and gifts around the tree;\nBut will you treasure, will you worship\nJesus born to set us free?\nAnd this baby in the manger\nDied to save us from our sin.\nHallelujah! What a Saviour!\nJesus Christ the King of kings.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "5fce3461169e6541ba5f91ba024d814f48975b89f177a5517ad23b5b1b7b86c8",
+  "created_at": "2026-12-04T02:25:03.061255+00:00",
+  "updated_at": "2026-12-04T02:25:03.061255+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "On a dark night shone a star bright\nOver sleepy Bethlehem.\nSkies were ringing, angels singing,\n‘Peace on earth, goodwill to men.’\nSee the baby in the manger,\nBorn to save us from our sin.\nHallelujah! What a Saviour!\nThis is Jesus Christ the King.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Shepherds hasten to the stable\nWhere the holy infant lay,\nAs the wise men from the East bring\nPrecious gifts to Mary’s babe.\nCan this baby in the manger\nReally save us from our sin?\nHallelujah! What a Saviour!\nThis is Jesus Christ the King.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Soon it will be Christmas morning,\nCards and gifts around the tree;\nBut will you treasure, will you worship\nJesus born to set us free?\nAnd this baby in the manger\nDied to save us from our sin.\nHallelujah! What a Saviour!\nJesus Christ the King of kings.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 150,
+        "guid": "385a18ad-3771-4410-bcaa-758a46400660",
+        "attribution": "Paul Oakley",
+        "copyright": "© 2007 Thankyou Music"
+      },
+      "song_index": 149
+    }
+  }
+}

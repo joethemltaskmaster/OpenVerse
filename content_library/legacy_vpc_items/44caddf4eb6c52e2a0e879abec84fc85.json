@@ -1,0 +1,54 @@
+{
+  "id": "44caddf4eb6c52e2a0e879abec84fc85",
+  "title": "We are being built into a temple",
+  "content_type": "vpc",
+  "text": "We are being built into a temple,\nFit for God’s own dwelling place;\nInto the house of God which is the church,\nThe pillar and the ground of truth,\nAs precious stones that Jesus owns,\nFashioned by His wondrous grace.\nAnd as we love and trust each other\nSo the building grows and grows.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "e08d1de974d8ae594892ca1c8a1c79d47fb9722c6af3aa4919e60aa13a82e436",
+  "created_at": "2026-12-04T02:29:15.428492+00:00",
+  "updated_at": "2026-12-04T02:29:15.428492+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "We are being built into a temple,\nFit for God’s own dwelling place;\nInto the house of God which is the church,\nThe pillar and the ground of truth,\nAs precious stones that Jesus owns,\nFashioned by His wondrous grace.\nAnd as we love and trust each other\nSo the building grows and grows.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 566,
+        "guid": "bcc25f09-5354-42e3-9d5b-d343dcf9242d",
+        "attribution": null,
+        "copyright": "Copyright © 1977 Thankyou Music"
+      },
+      "song_index": 565
+    }
+  }
+}

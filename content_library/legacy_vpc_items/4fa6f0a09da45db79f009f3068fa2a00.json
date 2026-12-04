@@ -1,0 +1,88 @@
+{
+  "id": "4fa6f0a09da45db79f009f3068fa2a00",
+  "title": "Jesus, King of kings",
+  "content_type": "vpc",
+  "text": "Jesus, King of kings,\nWe worship and adore You.\nJesus, Lord of heaven and earth,\nWe bow down at Your feet.\nFather, we bring to You our worship;\nYour sovereign will be done,\nOn earth Your kingdom come,\nThrough Jesus Christ, Your only Son.\n\nJesus, Sovereign Lord,\nWe worship and adore You.\nJesus, Name above all names,\nWe bow down at Your feet.\nFather, we offer You our worship;\nYour sovereign will be done,\nOn earth Your kingdom come,\nThrough Jesus Christ, Your only Son.\n\nJesus, Light of the world,\nWe worship and adore You.\nJesus, Lord Emmanuel,\nWe bow down at Your feet.\nFather, for Your delight we worship;\nYour sovereign will be done,\nOn earth Your kingdom come,\nThrough Jesus Christ, Your only Son.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "a2da53747a0816481a5f0657bd5ebb48d5819b9a146f121340156d2475ba7641",
+  "created_at": "2026-12-04T02:29:15.428221+00:00",
+  "updated_at": "2026-12-04T02:29:15.428221+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Jesus, King of kings,\nWe worship and adore You.\nJesus, Lord of heaven and earth,\nWe bow down at Your feet.\nFather, we bring to You our worship;\nYour sovereign will be done,\nOn earth Your kingdom come,\nThrough Jesus Christ, Your only Son.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Jesus, Sovereign Lord,\nWe worship and adore You.\nJesus, Name above all names,\nWe bow down at Your feet.\nFather, we offer You our worship;\nYour sovereign will be done,\nOn earth Your kingdom come,\nThrough Jesus Christ, Your only Son.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Jesus, Light of the world,\nWe worship and adore You.\nJesus, Lord Emmanuel,\nWe bow down at Your feet.\nFather, for Your delight we worship;\nYour sovereign will be done,\nOn earth Your kingdom come,\nThrough Jesus Christ, Your only Son.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 295,
+        "guid": "2db8aca6-6af7-4fb3-9381-54fc11bc7988",
+        "attribution": null,
+        "copyright": "Copyright © 1988 Thankyou Music"
+      },
+      "song_index": 294
+    }
+  }
+}

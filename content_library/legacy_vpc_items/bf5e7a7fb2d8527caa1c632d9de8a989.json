@@ -1,0 +1,122 @@
+{
+  "id": "bf5e7a7fb2d8527caa1c632d9de8a989",
+  "title": "Lightly, softly the world lies sleeping",
+  "content_type": "vpc",
+  "text": "Lightly, softly the world lies sleeping,\nHeaven bends to earth below.\nChristmas morning, children waking\nTo hear the sacred story told.\nJoy to the world, the Lord has come.\n\nRing the bells, Emmanuel;\nRing the bells, Emmanuel has come.\n\nSo join the host of angels singing,\n‘Glory to the newborn Christ.’\nGood, good news fills the sky.\n\nOur long-awaited wonderful Saviour\nHas come to deliver us out of the darkness\nAnd into this marvellous love\nThat has given us life,\nNew life.\nSo shine your light,\nShine it bright, yeah!\nJoy to the world, the Lord has come.\nJoy to the world, the Lord has come.\n\nGo and tell:\nEmmanuel has come.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "195c212c4f2ce26e10066e2ff6719045538ee9fdc82f6af2a61a75267594c5da",
+  "created_at": "2026-12-04T02:25:03.061212+00:00",
+  "updated_at": "2026-12-04T02:25:03.061212+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Lightly, softly the world lies sleeping,\nHeaven bends to earth below.\nChristmas morning, children waking\nTo hear the sacred story told.\nJoy to the world, the Lord has come.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Ring the bells, Emmanuel;\nRing the bells, Emmanuel has come.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "So join the host of angels singing,\n‘Glory to the newborn Christ.’\nGood, good news fills the sky.",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Our long-awaited wonderful Saviour\nHas come to deliver us out of the darkness\nAnd into this marvellous love\nThat has given us life,\nNew life.\nSo shine your light,\nShine it bright, yeah!\nJoy to the world, the Lord has come.\nJoy to the world, the Lord has come.",
+      "level": 0,
+      "line_count": 9,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Go and tell:\nEmmanuel has come.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 107,
+        "guid": "8f6c2d85-c8ea-4609-89d9-f790663420e4",
+        "attribution": "Cindy Morgan, Ronnie C. Freeman & Tony Wood",
+        "copyright": "© 2007 New Spring/Lehajoes Music/Row J, Seat 9 Songs/Solivia Music/Imagem/Small Stone Media BV Holland/Adm. by Song Solutions Daybreak"
+      },
+      "song_index": 106
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "id": "fe06b4283e7d56ad8df27744181cb061",
+  "title": "I’m dreaming of a holy night",
+  "content_type": "vpc",
+  "text": "I’m dreaming of a holy night,\nDreaming of a silent night,\nThe kind of night I’ve wanted so long.\nBut I’m waking to reality\nIn another war-torn century,\nAnd it’s drowning out the angel song.\nThough I know it’s way out of sight,\nI’m longing for a future that’s bright;\nDreaming of a holy night.\n\nI’m dreaming of a holy night,\nAnd I’m praying:\nLord, we need some heaven here on earth.\nCome and melt our bleak mid-winter hearts,\nO come and heal what’s torn apart,\nLet’s never stop believing in\nA holy night.\n\nI’m believing in a holy scene,\nWhen all across our TV screens\nThe headline’s saying, ‘No bad news.’\nAnd we hear all heaven and nature sing,\nAs earth at last receives her King,\nAnd joy fills every avenue.\nI feel it though it’s still out of sight,\nImagining a world that’s put right,\nDreaming of a holy night.\n\nA holy night;\nGive me that holy night;\nHurry that holy night,\nA holy night.\nI want joy to the world,\nI want peace on earth,\nAnd goodwill as the silent stars go by.\nLet it be upon a midnight clear,\nAnd let a guiding star appear;\nLet the music of the angel song\nRing loud and clear and strong,\nUntil that holy night.\n\nI’m dreaming of a holy night,\nAnd I’m praying:\nLord, we need some heaven here on earth.\nA holy night,\nHurry that holy night.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "549b59618bd8dfdc619074bdd8d684e72d4682d382dd8e23c89a3efb008ea6a0",
+  "created_at": "2026-12-04T02:25:03.061190+00:00",
+  "updated_at": "2026-12-04T02:25:03.061190+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "I’m dreaming of a holy night,\nDreaming of a silent night,\nThe kind of night I’ve wanted so long.\nBut I’m waking to reality\nIn another war-torn century,\nAnd it’s drowning out the angel song.\nThough I know it’s way out of sight,\nI’m longing for a future that’s bright;\nDreaming of a holy night.",
+      "level": 0,
+      "line_count": 9,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I’m dreaming of a holy night,\nAnd I’m praying:\nLord, we need some heaven here on earth.\nCome and melt our bleak mid-winter hearts,\nO come and heal what’s torn apart,\nLet’s never stop believing in\nA holy night.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I’m believing in a holy scene,\nWhen all across our TV screens\nThe headline’s saying, ‘No bad news.’\nAnd we hear all heaven and nature sing,\nAs earth at last receives her King,\nAnd joy fills every avenue.\nI feel it though it’s still out of sight,\nImagining a world that’s put right,\nDreaming of a holy night.",
+      "level": 0,
+      "line_count": 9,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "A holy night;\nGive me that holy night;\nHurry that holy night,\nA holy night.\nI want joy to the world,\nI want peace on earth,\nAnd goodwill as the silent stars go by.\nLet it be upon a midnight clear,\nAnd let a guiding star appear;\nLet the music of the angel song\nRing loud and clear and strong,\nUntil that holy night.",
+      "level": 0,
+      "line_count": 12,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I’m dreaming of a holy night,\nAnd I’m praying:\nLord, we need some heaven here on earth.\nA holy night,\nHurry that holy night.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 85,
+        "guid": "a33a1e2c-3d09-487b-917d-bcf61a4f8e2f",
+        "attribution": "Graham Kendrick",
+        "copyright": "© 2007 Make Way Music"
+      },
+      "song_index": 84
+    }
+  }
+}

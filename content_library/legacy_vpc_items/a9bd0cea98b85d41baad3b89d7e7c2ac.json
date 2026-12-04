@@ -1,0 +1,156 @@
+{
+  "id": "a9bd0cea98b85d41baad3b89d7e7c2ac",
+  "title": "I’m not alone",
+  "content_type": "vpc",
+  "text": "I’m not alone for my Father is with me,\nWith me wherever I go.\nSpeaking words of faith, of courage and of love,\nHe’s with me, He loves me, wherever I go.\n\nWaking in the morning,\nGetting ready for school,\nWalking down the road;\nIn class, at work, or at play,\nHe’s with me, He loves me, wherever I go.\n\nI’m not alone for my Father is with me,\nWith me wherever I go.\nSpeaking words of faith, of courage and of love,\nHe’s with me, He loves me, wherever I go.\n\nAnd when I find myself in a mess,\nI can trust in Him;\nCall on His name and watch Him move,\nHe’s with me, He loves me, wherever I go.\n\nI’m not alone for my Father is with me,\nWith me wherever I go.\nSpeaking words of faith, of courage and of love,\nHe’s with me, He loves me, wherever I go.\n\nAll of my life, everywhere that I go,\nI will walk with Him;\nPraising Him and blessing His name,\nHe’s with me, He loves me, wherever I go.\n\nI’m not alone for my Father is with me,\nWith me wherever I go.\nSpeaking words of faith, of courage and of love,\nHe’s with me, He loves me, wherever I go.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "22011cfb6af6a37e49c1c49ba5e281828fb13cef4af027e660802e3026462baf",
+  "created_at": "2026-12-04T02:29:15.428161+00:00",
+  "updated_at": "2026-12-04T02:29:15.428161+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "I’m not alone for my Father is with me,\nWith me wherever I go.\nSpeaking words of faith, of courage and of love,\nHe’s with me, He loves me, wherever I go.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Waking in the morning,\nGetting ready for school,\nWalking down the road;\nIn class, at work, or at play,\nHe’s with me, He loves me, wherever I go.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I’m not alone for my Father is with me,\nWith me wherever I go.\nSpeaking words of faith, of courage and of love,\nHe’s with me, He loves me, wherever I go.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "And when I find myself in a mess,\nI can trust in Him;\nCall on His name and watch Him move,\nHe’s with me, He loves me, wherever I go.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I’m not alone for my Father is with me,\nWith me wherever I go.\nSpeaking words of faith, of courage and of love,\nHe’s with me, He loves me, wherever I go.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "All of my life, everywhere that I go,\nI will walk with Him;\nPraising Him and blessing His name,\nHe’s with me, He loves me, wherever I go.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I’m not alone for my Father is with me,\nWith me wherever I go.\nSpeaking words of faith, of courage and of love,\nHe’s with me, He loves me, wherever I go.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 235,
+        "guid": "78a1930e-9567-44d8-9e91-a421aed09a66",
+        "attribution": null,
+        "copyright": "Copyright © 1971, 1975 Celebration/The Community of Celebration"
+      },
+      "song_index": 234
+    }
+  }
+}

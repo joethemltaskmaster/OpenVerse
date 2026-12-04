@@ -1,0 +1,105 @@
+{
+  "id": "35049849df905bddbcadd8131e1ba11a",
+  "title": "We declare that the kingdom of God is here",
+  "content_type": "vpc",
+  "text": "(Men and women in canon)\nWe declare that the kingdom of God is here,\nWe declare that the kingdom of God is here,\nAmong you, among you.\n\n(Last time)\nWe declare that the kingdom of God is here (Men)\nWe declare that the kingdom of God is here (Women)\nWe declare that the (Men)\nKingdom of God is here. (All)\n\nThe blind see, the deaf hear,\nThe lame men are walking;\nSicknesses flee at His voice.\nThe dead live again,\nAnd the poor hear the good news:\nJesus is King, so rejoice!\n\n(Last time)\nWe declare that the kingdom of God is here (Men)\nWe declare that the kingdom of God is here (Women)\nWe declare that the (Men)\nKingdom of God is here. (All)",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "4c32e05a20bfec1a13802537694a9296bbe405825c59cbdca43116bf19b75640",
+  "created_at": "2026-12-04T02:29:15.428501+00:00",
+  "updated_at": "2026-12-04T02:29:15.428501+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "(Men and women in canon)\nWe declare that the kingdom of God is here,\nWe declare that the kingdom of God is here,\nAmong you, among you.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "(Last time)\nWe declare that the kingdom of God is here (Men)\nWe declare that the kingdom of God is here (Women)\nWe declare that the (Men)\nKingdom of God is here. (All)",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "The blind see, the deaf hear,\nThe lame men are walking;\nSicknesses flee at His voice.\nThe dead live again,\nAnd the poor hear the good news:\nJesus is King, so rejoice!",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "(Last time)\nWe declare that the kingdom of God is here (Men)\nWe declare that the kingdom of God is here (Women)\nWe declare that the (Men)\nKingdom of God is here. (All)",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 575,
+        "guid": "96e57571-9644-4f1f-b545-a7a497e7a4d5",
+        "attribution": null,
+        "copyright": "Copyright © 1986 Thankyou Music"
+      },
+      "song_index": 574
+    }
+  }
+}

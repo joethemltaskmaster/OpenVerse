@@ -1,0 +1,105 @@
+{
+  "id": "83a53d4d262b50cfb50135adcb3f49a8",
+  "title": "In the bleak midwinter",
+  "content_type": "vpc",
+  "text": "In the bleak midwinter,\nFrosty wind made moan;\nEarth stood hard as iron,\nWater like a stone.\nSnow had fallen, snow on snow,\nSnow on snow;\nIn the bleak midwinter,\nLong ago.\n\nOur God, heaven cannot hold Him,\nNor earth sustain,\nHeaven and earth shall flee away\nWhen He comes to reign.\nIn the bleak midwinter\nA stable-place sufficed\nThe Lord God Almighty,\nJesus Christ.\n\nAngels and archangels\nMay have gathered there,\nCherubim and seraphim\nThronged the air.\nBut His mother only,\nIn her maiden bliss,\nWorshipped the Belovèd\nWith a kiss.\n\nWhat can I give Him,\nPoor as I am?\nIf I were a shepherd,\nI would bring a lamb.\nIf I were a wise man,\nI would do my part;\nYet what I can I give Him –\nGive my heart.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "5a6ad741d2cf98949367de2573a26e35475f668aa51237967cecef88a329baa2",
+  "created_at": "2026-12-04T02:25:03.061195+00:00",
+  "updated_at": "2026-12-04T02:25:03.061195+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "In the bleak midwinter,\nFrosty wind made moan;\nEarth stood hard as iron,\nWater like a stone.\nSnow had fallen, snow on snow,\nSnow on snow;\nIn the bleak midwinter,\nLong ago.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Our God, heaven cannot hold Him,\nNor earth sustain,\nHeaven and earth shall flee away\nWhen He comes to reign.\nIn the bleak midwinter\nA stable-place sufficed\nThe Lord God Almighty,\nJesus Christ.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Angels and archangels\nMay have gathered there,\nCherubim and seraphim\nThronged the air.\nBut His mother only,\nIn her maiden bliss,\nWorshipped the Belovèd\nWith a kiss.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "What can I give Him,\nPoor as I am?\nIf I were a shepherd,\nI would bring a lamb.\nIf I were a wise man,\nI would do my part;\nYet what I can I give Him –\nGive my heart.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 90,
+        "guid": "e0fd1d42-528a-40d0-a605-b49d16c89785",
+        "attribution": "Christina G. Rossetti (1830–94)",
+        "copyright": null
+      },
+      "song_index": 89
+    }
+  }
+}

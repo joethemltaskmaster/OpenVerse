@@ -1,0 +1,88 @@
+{
+  "id": "122429c55ff355bc8a946f4bc521bd99",
+  "title": "I heard the voice of Jesus say",
+  "content_type": "vpc",
+  "text": "I heard the voice of Jesus say:\n‘Come unto Me and rest;\nLay down, thou weary one, lay down\nThy head upon My breast.’\nI came to Jesus as I was,\nWeary and worn and sad;\nI found in Him a resting place,\nAnd He has made me glad.\n\nI heard the voice of Jesus say:\n‘Behold I freely give\nThe living water, thirsty one,\nStoop down and drink and live.’\nI came to Jesus, and I drank\nOf that life-giving stream;\nMy thirst was quenched, my soul revived,\nAnd now I live in Him.\n\nI heard the voice of Jesus say:\n‘I am this dark world’s light;\nLook unto Me, thy morn shall rise,\nAnd all thy day be bright.’\nI looked to Jesus, and I found\nIn Him my Star, my Sun;\nAnd in that light of life I’ll walk,\nTill travelling days are done.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "3a1bd19edc77a116d3c5852488076befcc09a8ede579801acc280b295860fe1d",
+  "created_at": "2026-12-04T02:29:15.428141+00:00",
+  "updated_at": "2026-12-04T02:29:15.428141+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "I heard the voice of Jesus say:\n‘Come unto Me and rest;\nLay down, thou weary one, lay down\nThy head upon My breast.’\nI came to Jesus as I was,\nWeary and worn and sad;\nI found in Him a resting place,\nAnd He has made me glad.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I heard the voice of Jesus say:\n‘Behold I freely give\nThe living water, thirsty one,\nStoop down and drink and live.’\nI came to Jesus, and I drank\nOf that life-giving stream;\nMy thirst was quenched, my soul revived,\nAnd now I live in Him.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I heard the voice of Jesus say:\n‘I am this dark world’s light;\nLook unto Me, thy morn shall rise,\nAnd all thy day be bright.’\nI looked to Jesus, and I found\nIn Him my Star, my Sun;\nAnd in that light of life I’ll walk,\nTill travelling days are done.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 215,
+        "guid": "5765c0fa-f981-4440-8119-c1cbba36165a",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 214
+    }
+  }
+}

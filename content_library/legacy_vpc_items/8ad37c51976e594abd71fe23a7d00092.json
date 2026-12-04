@@ -1,0 +1,122 @@
+{
+  "id": "8ad37c51976e594abd71fe23a7d00092",
+  "title": "I have travelled",
+  "content_type": "vpc",
+  "text": "I have travelled many moonless nights,\nCold and weary, with a babe inside,\nAnd I wonder what I’ve done.\nHoly Father, You have come\nAnd chosen me now to carry Your Son.\n\nI am waiting in a silent prayer,\nI am frightened by the load I bear;\nIn a world as cold as stone,\nMust I walk this path alone?\nBe with me now,\nBe with me now.\n\nBreath of heaven,\nHold me together,\nBe forever near me,\nBreath of heaven.\nBreath of heaven,\nLighten my darkness,\nPour over me Your holiness,\nFor You are holy.\n\nDo You wonder, as You watch my face,\nIf a wiser one should have had my place?\nBut I offer all I am\nFor the mercy of Your plan.\nHelp me be strong,\nHelp me be strong.\n\nBreath of heaven.\nBreath of heaven.\nBreath of heaven.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "6622610f17f326f502ad0f17a37d9edf172e920d378e8ee97d686a46bd34f709",
+  "created_at": "2026-12-04T02:25:03.061187+00:00",
+  "updated_at": "2026-12-04T02:25:03.061187+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "I have travelled many moonless nights,\nCold and weary, with a babe inside,\nAnd I wonder what I’ve done.\nHoly Father, You have come\nAnd chosen me now to carry Your Son.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I am waiting in a silent prayer,\nI am frightened by the load I bear;\nIn a world as cold as stone,\nMust I walk this path alone?\nBe with me now,\nBe with me now.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Breath of heaven,\nHold me together,\nBe forever near me,\nBreath of heaven.\nBreath of heaven,\nLighten my darkness,\nPour over me Your holiness,\nFor You are holy.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Do You wonder, as You watch my face,\nIf a wiser one should have had my place?\nBut I offer all I am\nFor the mercy of Your plan.\nHelp me be strong,\nHelp me be strong.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Breath of heaven.\nBreath of heaven.\nBreath of heaven.",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 82,
+        "guid": "327b4d70-7a45-46ae-995a-7990196ff5fe",
+        "attribution": "Chris Eaton & Amy Grant",
+        "copyright": "© 1992 Clouseau Music Ltd/Adm. Bug Music/Age to Age Music Inc./Riverstone Music/The Loving Company/Adm. by Song Solutions CopyCare"
+      },
+      "song_index": 81
+    }
+  }
+}

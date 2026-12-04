@@ -1,0 +1,105 @@
+{
+  "id": "b6d9bf25b59258b1a850ceef6bbd924a",
+  "title": "In the bleak midwinter",
+  "content_type": "vpc",
+  "text": "In the bleak midwinter,\nFrosty wind made moan;\nEarth stood hard as iron,\nWater like a stone.\nSnow had fallen, snow on snow,\nSnow on snow;\nIn the bleak midwinter,\nLong ago.\n\nOur God, heaven cannot hold Him,\nNor earth sustain,\nHeaven and earth shall flee away\nWhen He comes to reign.\nIn the bleak midwinter\nA stable-place sufficed\nThe Lord God Almighty,\nJesus Christ.\n\nAngels and archangels\nMay have gathered there,\nCherubim and seraphim\nThronged the air.\nBut His mother only,\nIn her maiden bliss,\nWorshipped the Belovèd\nWith a kiss.\n\nWhat can I give Him,\nPoor as I am?\nIf I were a shepherd,\nI would bring a lamb.\nIf I were a wise man,\nI would do my part;\nYet what I can I give Him—\nGive my heart.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "f9e61c71115d89df36a0edaa4ef3768de0f51b50df2707a3b5bf59adcee35b35",
+  "created_at": "2026-12-04T02:29:15.428169+00:00",
+  "updated_at": "2026-12-04T02:29:15.428169+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "In the bleak midwinter,\nFrosty wind made moan;\nEarth stood hard as iron,\nWater like a stone.\nSnow had fallen, snow on snow,\nSnow on snow;\nIn the bleak midwinter,\nLong ago.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Our God, heaven cannot hold Him,\nNor earth sustain,\nHeaven and earth shall flee away\nWhen He comes to reign.\nIn the bleak midwinter\nA stable-place sufficed\nThe Lord God Almighty,\nJesus Christ.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Angels and archangels\nMay have gathered there,\nCherubim and seraphim\nThronged the air.\nBut His mother only,\nIn her maiden bliss,\nWorshipped the Belovèd\nWith a kiss.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "What can I give Him,\nPoor as I am?\nIf I were a shepherd,\nI would bring a lamb.\nIf I were a wise man,\nI would do my part;\nYet what I can I give Him—\nGive my heart.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 243,
+        "guid": "e1827f55-687e-4bc4-9d22-c3025b1771ea",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 242
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "id": "3cceafc4e7ed5e7bbeaa06697d822340",
+  "title": "It is a thing most wonderful",
+  "content_type": "vpc",
+  "text": "It is a thing most wonderful,\nAlmost too wonderful to be,\nThat God’s own Son should come from heaven\nAnd die to save a child like me.\n\nAnd yet I know that it is true;\nHe came to this poor world below,\nAnd wept, and toiled, and mourned, and died,\nOnly because He loved us so.\n\nI cannot tell how He could love\nA child so weak and full of sin;\nHis love must be most wonderful,\nIf He could die my love to win.\n\nIt is most wonderful to know\nHis love for me so free and sure;\nBut ’tis more wonderful to see\nMy love for Him so faint and poor.\n\nAnd yet I want to love Thee, Lord;\nO light the flame within my heart,\nAnd I will love Thee more and more,\nUntil I see Thee as Thou art.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "8955f6f397629ec8364847108c3e4fa001d9e252eafcc4ab94eeffecc63c8f9a",
+  "created_at": "2026-12-04T02:29:15.428178+00:00",
+  "updated_at": "2026-12-04T02:29:15.428178+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "It is a thing most wonderful,\nAlmost too wonderful to be,\nThat God’s own Son should come from heaven\nAnd die to save a child like me.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "And yet I know that it is true;\nHe came to this poor world below,\nAnd wept, and toiled, and mourned, and died,\nOnly because He loved us so.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I cannot tell how He could love\nA child so weak and full of sin;\nHis love must be most wonderful,\nIf He could die my love to win.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "It is most wonderful to know\nHis love for me so free and sure;\nBut ’tis more wonderful to see\nMy love for Him so faint and poor.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "And yet I want to love Thee, Lord;\nO light the flame within my heart,\nAnd I will love Thee more and more,\nUntil I see Thee as Thou art.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 252,
+        "guid": "77474a6f-809b-48ce-9a94-fddc7b16b849",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 251
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "920626975b115c36a232bad55a74f85b",
+  "title": "Praise the name of Jesus",
+  "content_type": "vpc",
+  "text": "Praise the name of Jesus,\nPraise the name of Jesus,\nHe’s my rock, He’s my fortress,\nHe’s my deliverer, in Him will I trust.\nPraise the name of Jesus.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "3dd8311cb708cf31017aa0c8bb7b378dea939b848dc0dae756443b8d80f5987d",
+  "created_at": "2026-12-04T02:29:15.428394+00:00",
+  "updated_at": "2026-12-04T02:29:15.428394+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Praise the name of Jesus,\nPraise the name of Jesus,\nHe’s my rock, He’s my fortress,\nHe’s my deliverer, in Him will I trust.\nPraise the name of Jesus.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 468,
+        "guid": "bb9d7657-4772-471c-8d6b-17e6b20ab57b",
+        "attribution": null,
+        "copyright": "Copyright © 1975 Latter Rain Music/ EMI Christian Music Publishing/ Adm. by Kevin Mayhew"
+      },
+      "song_index": 467
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "id": "00d8b9090a025c0587f3aa916229cea3",
+  "title": "My God, how wonderful Thou art",
+  "content_type": "vpc",
+  "text": "My God, how wonderful Thou art,\nThy majesty how bright!\nHow beautiful Thy mercy-seat,\nIn depths of burning light!\n\nHow dread are Thine eternal years,\nO everlasting Lord,\nBy prostrate spirits day and night\nIncessantly adored!\n\nHow wonderful, how beautiful\nThe sight of Thee must be,\nThine endless wisdom, boundless power,\nAnd awesome purity!\n\nO how I fear Thee, living God,\nWith deepest, tenderest fears,\nAnd worship Thee with trembling hope\nAnd penitential tears!\n\nYet I may love Thee too, O Lord,\nAlmighty as Thou art,\nFor Thou hast stooped to ask of me\nThe love of my poor heart.\n\nNo earthly father loves like Thee;\nNo mother e’er so mild\nBears and forbears as Thou hast done\nWith me, Thy sinful child.\n\nFather of Jesus, love’s reward,\nWhat rapture will it be\nProstrate before Thy throne to lie,\nAnd gaze, and gaze on Thee.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "98b34c287ebbdda1b56215e4a6a4ee33fff495cba12483da6859e36d522ec988",
+  "created_at": "2026-12-04T02:29:15.428321+00:00",
+  "updated_at": "2026-12-04T02:29:15.428321+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "My God, how wonderful Thou art,\nThy majesty how bright!\nHow beautiful Thy mercy-seat,\nIn depths of burning light!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "How dread are Thine eternal years,\nO everlasting Lord,\nBy prostrate spirits day and night\nIncessantly adored!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "How wonderful, how beautiful\nThe sight of Thee must be,\nThine endless wisdom, boundless power,\nAnd awesome purity!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "O how I fear Thee, living God,\nWith deepest, tenderest fears,\nAnd worship Thee with trembling hope\nAnd penitential tears!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Yet I may love Thee too, O Lord,\nAlmighty as Thou art,\nFor Thou hast stooped to ask of me\nThe love of my poor heart.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "No earthly father loves like Thee;\nNo mother e’er so mild\nBears and forbears as Thou hast done\nWith me, Thy sinful child.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 6,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Father of Jesus, love’s reward,\nWhat rapture will it be\nProstrate before Thy throne to lie,\nAnd gaze, and gaze on Thee.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 7,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 395,
+        "guid": "ccdd0574-327f-479d-9b56-8b61bef9a73b",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 394
+    }
+  }
+}

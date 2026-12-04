@@ -1,0 +1,71 @@
+{
+  "id": "b1404e8382975353904d0a4843532f76",
+  "title": "Give thanks to the Lord",
+  "content_type": "vpc",
+  "text": "Give thanks to the Lord,\nCall upon His name,\nMake known among the nations\nWhat He has done.\n(Repeat)\n\nSing to Him,\nSing praise to Him,\nTell of all His wonderful acts.\nGlory in His holy name,\nLet the hearts of those\nWho seek the Lord rejoice.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "e7372d0dee57a9687b13e7d6b8be85b7c43db99ca15ab3400a1540780c51cea8",
+  "created_at": "2026-12-04T02:29:15.428051+00:00",
+  "updated_at": "2026-12-04T02:29:15.428051+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Give thanks to the Lord,\nCall upon His name,\nMake known among the nations\nWhat He has done.\n(Repeat)",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Sing to Him,\nSing praise to Him,\nTell of all His wonderful acts.\nGlory in His holy name,\nLet the hearts of those\nWho seek the Lord rejoice.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 125,
+        "guid": "7d0316af-4977-4bd1-bd0d-16fd153a06ca",
+        "attribution": null,
+        "copyright": "Copyright © 1988 Coronation/Adm. by Kingswaysongs"
+      },
+      "song_index": 124
+    }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "id": "91be240ed0275f6b879e379df813b33f",
+  "title": "Lord, the light of Your love",
+  "content_type": "vpc",
+  "text": "Lord, the light of Your love is shining,\nIn the midst of the darkness, shining;\nJesus, Light of the world, shine upon us,\nSet us free by the truth You now bring us,\nShine on me, shine on me.\n\nShine, Jesus, shine,\nFill this land with the Father’s glory;\nBlaze, Spirit, blaze,\nSet our hearts on fire.\nFlow, river, flow,\nFlood the nations with grace and mercy;\nSend forth Your word,\nLord, and let there be light.\n\nLord, I come to Your awesome presence,\nFrom the shadows into Your radiance;\nBy the blood I may enter Your brightness,\nSearch me, try me, consume all my darkness.\nShine on me, shine on me.\n\nShine, Jesus, shine,\nFill this land with the Father’s glory;\nBlaze, Spirit, blaze,\nSet our hearts on fire.\nFlow, river, flow,\nFlood the nations with grace and mercy;\nSend forth Your word,\nLord, and let there be light.\n\nAs we gaze on Your kingly brightness\nSo our faces display Your likeness.\nEver changing from glory to glory,\nMirrored here may our lives tell Your story.\nShine on me, shine on me.\n\nShine, Jesus, shine,\nFill this land with the Father’s glory;\nBlaze, Spirit, blaze,\nSet our hearts on fire.\nFlow, river, flow,\nFlood the nations with grace and mercy;\nSend forth Your word,\nLord, and let there be light.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "5bf3305d082eca4abd82150b147554e89601806f9e05642240b5f6022b804d1f",
+  "created_at": "2026-12-04T02:29:15.428288+00:00",
+  "updated_at": "2026-12-04T02:29:15.428288+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Lord, the light of Your love is shining,\nIn the midst of the darkness, shining;\nJesus, Light of the world, shine upon us,\nSet us free by the truth You now bring us,\nShine on me, shine on me.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Shine, Jesus, shine,\nFill this land with the Father’s glory;\nBlaze, Spirit, blaze,\nSet our hearts on fire.\nFlow, river, flow,\nFlood the nations with grace and mercy;\nSend forth Your word,\nLord, and let there be light.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Lord, I come to Your awesome presence,\nFrom the shadows into Your radiance;\nBy the blood I may enter Your brightness,\nSearch me, try me, consume all my darkness.\nShine on me, shine on me.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Shine, Jesus, shine,\nFill this land with the Father’s glory;\nBlaze, Spirit, blaze,\nSet our hearts on fire.\nFlow, river, flow,\nFlood the nations with grace and mercy;\nSend forth Your word,\nLord, and let there be light.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "As we gaze on Your kingly brightness\nSo our faces display Your likeness.\nEver changing from glory to glory,\nMirrored here may our lives tell Your story.\nShine on me, shine on me.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Shine, Jesus, shine,\nFill this land with the Father’s glory;\nBlaze, Spirit, blaze,\nSet our hearts on fire.\nFlow, river, flow,\nFlood the nations with grace and mercy;\nSend forth Your word,\nLord, and let there be light.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 362,
+        "guid": "3d20a738-9600-49fe-b3f4-241d6846f7af",
+        "attribution": null,
+        "copyright": "Copyright © 1987 Make Way Music"
+      },
+      "song_index": 361
+    }
+  }
+}

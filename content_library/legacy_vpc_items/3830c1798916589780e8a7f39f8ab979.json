@@ -1,0 +1,173 @@
+{
+  "id": "3830c1798916589780e8a7f39f8ab979",
+  "title": "Father, we adore You",
+  "content_type": "vpc",
+  "text": "Father, we adore You,\nYou’ve drawn us to this place.\nWe bow down before You,\nHumbly on our face.\n\nAll the earth shall worship\nAt the throne of the King.\nOf His great and awesome power,\nWe shall sing!\n(Repeat)\n\nJesus, we love You,\nBecause You first loved us;\nYou reached out and healed us\nWith Your mighty touch.\n\nAll the earth shall worship\nAt the throne of the King.\nOf His great and awesome power,\nWe shall sing!\n(Repeat)\n\nSpirit, we need You\nTo lift us from this mire;\nConsume and empower us\nWith Your holy fire.\n\nAll the earth shall worship\nAt the throne of the King.\nOf His great and awesome power,\nWe shall sing!\n(Repeat)\n\nHoly is He; Blessed is He;\nWorthy is He; Gracious is He;\nFaithful is He; Awesome is He;\nSaviour is He; Master is He;\nMighty is He; Have mercy on me.\n\nAll the earth shall worship\nAt the throne of the King.\nOf His great and awesome power,\nWe shall sing!\n(Repeat)",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "5dee52bba1d4dea70ff20a1e79ca585e327a460077203078451598f2c7a741d3",
+  "created_at": "2026-12-04T02:29:15.428027+00:00",
+  "updated_at": "2026-12-04T02:29:15.428027+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Father, we adore You,\nYou’ve drawn us to this place.\nWe bow down before You,\nHumbly on our face.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "All the earth shall worship\nAt the throne of the King.\nOf His great and awesome power,\nWe shall sing!\n(Repeat)",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Jesus, we love You,\nBecause You first loved us;\nYou reached out and healed us\nWith Your mighty touch.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "All the earth shall worship\nAt the throne of the King.\nOf His great and awesome power,\nWe shall sing!\n(Repeat)",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Spirit, we need You\nTo lift us from this mire;\nConsume and empower us\nWith Your holy fire.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "All the earth shall worship\nAt the throne of the King.\nOf His great and awesome power,\nWe shall sing!\n(Repeat)",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Holy is He; Blessed is He;\nWorthy is He; Gracious is He;\nFaithful is He; Awesome is He;\nSaviour is He; Master is He;\nMighty is He; Have mercy on me.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "All the earth shall worship\nAt the throne of the King.\nOf His great and awesome power,\nWe shall sing!\n(Repeat)",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 7,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 7,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 101,
+        "guid": "5604b6bc-598e-4b21-9175-23393befab89",
+        "attribution": null,
+        "copyright": "Copyright © 1982 Shadow Spring Music/Adm. Song Solutions CopyCare"
+      },
+      "song_index": 100
+    }
+  }
+}

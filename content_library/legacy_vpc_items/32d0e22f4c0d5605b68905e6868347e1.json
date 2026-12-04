@@ -1,0 +1,173 @@
+{
+  "id": "32d0e22f4c0d5605b68905e6868347e1",
+  "title": "Who is He in yonder stall",
+  "content_type": "vpc",
+  "text": "Who is He in yonder stall,\nAt whose feet the shepherds fall?\n\n’Tis the Lord! O wondrous story!\n’Tis the Lord, the King of glory!\nAt His feet we humbly fall.\nCrown Him! Crown Him Lord of all!\n\nWho is He to whom they bring\nAll the sick and sorrowing?\n\nWho is He that stands and weeps\nAt the grave where Lazarus sleeps?\n\nWho is He on yonder tree\nDies in pain and agony?\n\nWho is He who from the grave\nComes to rescue, help and save?\n\nWho is He who from His throne\nSends the Spirit to His own?\n\nWho is He who comes again,\nJudge of angels and of men?",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "80af54d8cf08705edad08372d2e942edc3fcb7d5c64316ae01872544cafd06d1",
+  "created_at": "2026-12-04T02:25:03.061318+00:00",
+  "updated_at": "2026-12-04T02:25:03.061318+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Who is He in yonder stall,\nAt whose feet the shepherds fall?",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "’Tis the Lord! O wondrous story!\n’Tis the Lord, the King of glory!\nAt His feet we humbly fall.\nCrown Him! Crown Him Lord of all!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Who is He to whom they bring\nAll the sick and sorrowing?",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Who is He that stands and weeps\nAt the grave where Lazarus sleeps?",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Who is He on yonder tree\nDies in pain and agony?",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Who is He who from the grave\nComes to rescue, help and save?",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Who is He who from His throne\nSends the Spirit to His own?",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 6,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Who is He who comes again,\nJudge of angels and of men?",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 7,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 7,
+        "videopsalm_section": {
+          "ID": 7,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 211,
+        "guid": "6c118548-1d65-4064-9a0c-64f6756b3d98",
+        "attribution": "Benjamin R. Hanby (1833–67) altd",
+        "copyright": null
+      },
+      "song_index": 212
+    }
+  }
+}

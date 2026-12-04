@@ -1,0 +1,105 @@
+{
+  "id": "66367cae4e165f7795accba9f02d513a",
+  "title": "Rise up",
+  "content_type": "vpc",
+  "text": "Rise up, you champions of God,\nRise up, you royal nation;\nRise up, and bear His light abroad,\nWe’ll reach this generation.\nWe’ve got our marching orders,\nWe’ve got our marching orders;\nNow is the time to carry them forth.\n\nGo forth! Jesus loves them.\nGo forth! Take the gospel.\nGo forth! The time is now.\nThe harvest is ripening:\nGo forth!\n\nFeel now the burden of the Lord,\nFeel how He longs to save them;\nFeel now for those who never heard\nAbout the Son He gave them.\nWe’ve got our marching orders,\nWe’ve got our marching orders;\nNow is the time to carry them forth.\n\nGo forth! Jesus loves them.\nGo forth! Take the gospel.\nGo forth! The time is now.\nThe harvest is ripening:\nGo forth!",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "f5d09164aabc1d15eb77fa378e854b2f98b19d3669a77f17f58300100c92d8f1",
+  "created_at": "2026-12-04T02:29:15.428412+00:00",
+  "updated_at": "2026-12-04T02:29:15.428412+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Rise up, you champions of God,\nRise up, you royal nation;\nRise up, and bear His light abroad,\nWe’ll reach this generation.\nWe’ve got our marching orders,\nWe’ve got our marching orders;\nNow is the time to carry them forth.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Go forth! Jesus loves them.\nGo forth! Take the gospel.\nGo forth! The time is now.\nThe harvest is ripening:\nGo forth!",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Feel now the burden of the Lord,\nFeel how He longs to save them;\nFeel now for those who never heard\nAbout the Son He gave them.\nWe’ve got our marching orders,\nWe’ve got our marching orders;\nNow is the time to carry them forth.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Go forth! Jesus loves them.\nGo forth! Take the gospel.\nGo forth! The time is now.\nThe harvest is ripening:\nGo forth!",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 486,
+        "guid": "c019a492-dc8d-45d6-b14f-41d7620fc416",
+        "attribution": null,
+        "copyright": "Copyright © 1982 Sovereign Grace Praise/ Adm. by Song Solutions CopyCare"
+      },
+      "song_index": 485
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "25ceb30c40c35491b193ee7ec1b3a542",
+  "title": "God of glory",
+  "content_type": "vpc",
+  "text": "God of glory, we exalt Your name,\nYou who reign in majesty.\nWe lift our hearts to You\nAnd we will worship, praise and magnify\nYour holy name.\n\nIn power resplendent\nYou reign in glory,\nEternal King, You reign forever.\nYour word is mighty,\nReleasing captives,\nYour love is gracious,\nYou are my God.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "3d5d99b42d5bf3074899c696598fb4b94d64922a9fbaf97a5b0f97a5ce850988",
+  "created_at": "2026-12-04T02:29:15.428063+00:00",
+  "updated_at": "2026-12-04T02:29:15.428063+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "God of glory, we exalt Your name,\nYou who reign in majesty.\nWe lift our hearts to You\nAnd we will worship, praise and magnify\nYour holy name.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "In power resplendent\nYou reign in glory,\nEternal King, You reign forever.\nYour word is mighty,\nReleasing captives,\nYour love is gracious,\nYou are my God.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 137,
+        "guid": "6ba4845c-8a2b-4494-9c7f-d83f4ffa04ec",
+        "attribution": null,
+        "copyright": "Copyright © 1982 Thankyou Music"
+      },
+      "song_index": 136
+    }
+  }
+}

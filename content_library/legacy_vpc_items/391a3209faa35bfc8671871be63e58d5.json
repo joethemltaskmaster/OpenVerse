@@ -1,0 +1,156 @@
+{
+  "id": "391a3209faa35bfc8671871be63e58d5",
+  "title": "O heaven, is in my heart",
+  "content_type": "vpc",
+  "text": "O heaven, is in my heart.\nO, heaven is in my heart.\n\nThe kingdom of our God is here, (Leader)\nHeaven is in my heart. (All)\nThe presence of His majesty, (Leader)\nHeaven is in my heart. (All)\nAnd in His presence joy abounds, (Leader)\nHeaven is in my heart. (All)\nThe light of holiness surrounds, (Leader)\nHeaven is in my heart. (All)\n\nO heaven, is in my heart.\nO, heaven is in my heart.\n\nHis precious life on me He spent, (All)\nHeaven is in my heart.\nTo give me life without an end,\nHeaven is in my heart.\nIn Christ is all my confidence,\nHeaven is in my heart.\nThe hope of my inheritance,\nHeaven is in my heart.\n\nO heaven, is in my heart.\nO, heaven is in my heart.\n\nWe are a temple for His throne, (Women)\nHeaven is in my heart. (All)\nAnd Christ is the foundation stone, (Women)\nHeaven is in my heart. (All)\nHe will return to take us home, (Women)\nHeaven is in my heart. (All)\nThe Spirit and the Bride say ‘Come!’ (Women)\nHeaven is in my heart.\n\nO heaven, is in my heart.\nO, heaven is in my heart.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "981e208228e534d41ee3575ae62a3d86d91f3ca4f749289fcec459043c8ac47c",
+  "created_at": "2026-12-04T02:29:15.428342+00:00",
+  "updated_at": "2026-12-04T02:29:15.428342+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "O heaven, is in my heart.\nO, heaven is in my heart.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "The kingdom of our God is here, (Leader)\nHeaven is in my heart. (All)\nThe presence of His majesty, (Leader)\nHeaven is in my heart. (All)\nAnd in His presence joy abounds, (Leader)\nHeaven is in my heart. (All)\nThe light of holiness surrounds, (Leader)\nHeaven is in my heart. (All)",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "O heaven, is in my heart.\nO, heaven is in my heart.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "His precious life on me He spent, (All)\nHeaven is in my heart.\nTo give me life without an end,\nHeaven is in my heart.\nIn Christ is all my confidence,\nHeaven is in my heart.\nThe hope of my inheritance,\nHeaven is in my heart.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "O heaven, is in my heart.\nO, heaven is in my heart.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We are a temple for His throne, (Women)\nHeaven is in my heart. (All)\nAnd Christ is the foundation stone, (Women)\nHeaven is in my heart. (All)\nHe will return to take us home, (Women)\nHeaven is in my heart. (All)\nThe Spirit and the Bride say ‘Come!’ (Women)\nHeaven is in my heart.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "O heaven, is in my heart.\nO, heaven is in my heart.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 416,
+        "guid": "88a3af0e-28ec-4aff-ad74-ab1264a33974",
+        "attribution": null,
+        "copyright": "Copyright © 1991 Make Way Music"
+      },
+      "song_index": 415
+    }
+  }
+}

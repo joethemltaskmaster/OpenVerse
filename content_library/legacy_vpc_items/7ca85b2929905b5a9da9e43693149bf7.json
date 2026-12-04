@@ -1,0 +1,54 @@
+{
+  "id": "7ca85b2929905b5a9da9e43693149bf7",
+  "title": "A new commandment",
+  "content_type": "vpc",
+  "text": "A new commandment\nI give unto you,\nThat you love one another\nAs I have loved you,\nThat you love one another\nAs I have loved you.\nBy this shall all men know\nThat you are My disciples,\nIf you have love one for another.\nBy this shall all men know\nThat you are My disciples,\nIf you have love one for another.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "c160390c8bccc504ad0cf7b49243db0ca0ef30fd3e9560c80d2f256c113613ea",
+  "created_at": "2026-12-04T02:29:15.427948+00:00",
+  "updated_at": "2026-12-04T02:29:15.427948+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "A new commandment\nI give unto you,\nThat you love one another\nAs I have loved you,\nThat you love one another\nAs I have loved you.\nBy this shall all men know\nThat you are My disciples,\nIf you have love one for another.\nBy this shall all men know\nThat you are My disciples,\nIf you have love one for another.",
+      "level": 0,
+      "line_count": 12,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 22,
+        "guid": "d5dfa8ba-aec8-4d28-8622-a46549af817f",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 21
+    }
+  }
+}

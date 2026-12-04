@@ -1,0 +1,54 @@
+{
+  "id": "e591c442953f5bf9a2b2c9e87a6b9c62",
+  "title": "Just like You promised",
+  "content_type": "vpc",
+  "text": "Just like You promised, You’ve come;\nJust like You told us, You’re here,\nAnd our desire is that You know\nWe love You, we worship You,\nWe welcome You here.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "8ff5da2a036dd6a7f13ee9edd0209740683fef707c0a6764a15341d66aff8f19",
+  "created_at": "2026-12-04T02:29:15.428243+00:00",
+  "updated_at": "2026-12-04T02:29:15.428243+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Just like You promised, You’ve come;\nJust like You told us, You’re here,\nAnd our desire is that You know\nWe love You, we worship You,\nWe welcome You here.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 317,
+        "guid": "a1b3954b-3169-46bd-af6b-99a9e58b150c",
+        "attribution": null,
+        "copyright": "Copyright © 1982 Mercy/Vineyard Publishing/Adm. Song Solutions CopyCare"
+      },
+      "song_index": 316
+    }
+  }
+}

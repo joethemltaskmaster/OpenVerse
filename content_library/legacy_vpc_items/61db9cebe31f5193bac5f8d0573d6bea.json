@@ -1,0 +1,139 @@
+{
+  "id": "61db9cebe31f5193bac5f8d0573d6bea",
+  "title": "While shepherds watched",
+  "content_type": "vpc",
+  "text": "While shepherds watched their flocks by night,\nAll seated on the ground,\nThe angel of the Lord came down\nAnd glory shone around,\nAnd glory shone around.\n\n‘Fear not,’ said he, for mighty dread\nHad seized their troubled mind;\n‘Glad tidings of great joy I bring\nTo you and all mankind,\nTo you and all mankind.\n\n‘To you in David’s town this day\nIs born of David’s line\nA Saviour, who is Christ the Lord,\nAnd this shall be the sign.\nAnd this shall be the sign:\n\n‘The heavenly babe you there shall find\nTo human view displayed,\nAll meanly wrapped in swaddling bands,\nAnd in a manger laid,\nAnd in a manger laid.’\n\nThus spake the seraph; and forthwith\nAppeared a shining throng\nOf angels, praising God, who thus\nAddressed their joyful song,\nAddressed their joyful song:\n\n‘All glory be to God on high\nAnd on the earth be peace;\nGoodwill henceforth from heaven to men\nBegin and never cease,\nBegin and never cease.’",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "6c1d78c92c1b2cb92fa6702c7f6929680faab76f386446f5ef77025d9aa4ebd1",
+  "created_at": "2026-12-04T02:25:03.061316+00:00",
+  "updated_at": "2026-12-04T02:25:03.061316+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "While shepherds watched their flocks by night,\nAll seated on the ground,\nThe angel of the Lord came down\nAnd glory shone around,\nAnd glory shone around.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "‘Fear not,’ said he, for mighty dread\nHad seized their troubled mind;\n‘Glad tidings of great joy I bring\nTo you and all mankind,\nTo you and all mankind.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "‘To you in David’s town this day\nIs born of David’s line\nA Saviour, who is Christ the Lord,\nAnd this shall be the sign.\nAnd this shall be the sign:",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "‘The heavenly babe you there shall find\nTo human view displayed,\nAll meanly wrapped in swaddling bands,\nAnd in a manger laid,\nAnd in a manger laid.’",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Thus spake the seraph; and forthwith\nAppeared a shining throng\nOf angels, praising God, who thus\nAddressed their joyful song,\nAddressed their joyful song:",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "‘All glory be to God on high\nAnd on the earth be peace;\nGoodwill henceforth from heaven to men\nBegin and never cease,\nBegin and never cease.’",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 6,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 209,
+        "guid": "a4063a45-bc77-47ef-80b0-94b24d7d735e",
+        "attribution": "Nahum Tate (1652–1715)",
+        "copyright": null
+      },
+      "song_index": 210
+    }
+  }
+}

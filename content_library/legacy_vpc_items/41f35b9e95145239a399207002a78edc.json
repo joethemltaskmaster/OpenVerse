@@ -1,0 +1,88 @@
+{
+  "id": "41f35b9e95145239a399207002a78edc",
+  "title": "Jesus Christ is risen today",
+  "content_type": "vpc",
+  "text": "Jesus Christ is risen today; Hallelujah!\nOur triumphant holy day; Hallelujah!\nWho did once upon the cross; Hallelujah!\nSuffer to redeem our loss; Hallelujah!\n\nHymns of praise then let us sing; Hallelujah!\nUnto Christ our heavenly King; Hallelujah!\nWho endured the cross and grave; Hallelujah!\nSinners to redeem and save: Hallelujah!\n\nBut the pains which He endured; Hallelujah!\nOur salvation have procured; Hallelujah!\nNow in heaven above He’s King; Hallelujah!\nWhere the angels ever sing: Hallelujah!",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "4240da7522edb4761e8e7c92cc1721ab987d4a42270b83f9bd7e8b1de313e51a",
+  "created_at": "2026-12-04T02:29:15.428211+00:00",
+  "updated_at": "2026-12-04T02:29:15.428211+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Jesus Christ is risen today; Hallelujah!\nOur triumphant holy day; Hallelujah!\nWho did once upon the cross; Hallelujah!\nSuffer to redeem our loss; Hallelujah!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Hymns of praise then let us sing; Hallelujah!\nUnto Christ our heavenly King; Hallelujah!\nWho endured the cross and grave; Hallelujah!\nSinners to redeem and save: Hallelujah!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "But the pains which He endured; Hallelujah!\nOur salvation have procured; Hallelujah!\nNow in heaven above He’s King; Hallelujah!\nWhere the angels ever sing: Hallelujah!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 285,
+        "guid": "c29c90d0-37b1-4bbd-a7e0-6e74c54171a1",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 284
+    }
+  }
+}

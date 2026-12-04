@@ -1,0 +1,54 @@
+{
+  "id": "356278d7fe665569a82bd513740a3b6d",
+  "title": "We worship and adore You",
+  "content_type": "vpc",
+  "text": "We worship and adore You,\nChrist our King. (Christ our King.)\nWe worship and adore You,\nChrist our King. (Christ our King.)\nAnd we follow You together,\nWe follow You together,\nAnd we follow You together,\nChrist our King. (Christ our King.)",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "2552806fd28eb6e447f6678359553eeb7b24645e2797925b4fdd6b12cb3ad417",
+  "created_at": "2026-12-04T02:29:15.428518+00:00",
+  "updated_at": "2026-12-04T02:29:15.428518+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "We worship and adore You,\nChrist our King. (Christ our King.)\nWe worship and adore You,\nChrist our King. (Christ our King.)\nAnd we follow You together,\nWe follow You together,\nAnd we follow You together,\nChrist our King. (Christ our King.)",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 592,
+        "guid": "0f6cace6-68bc-428e-b786-48c5216e66ae",
+        "attribution": null,
+        "copyright": "Copyright © 1983 Thankyou Music"
+      },
+      "song_index": 591
+    }
+  }
+}

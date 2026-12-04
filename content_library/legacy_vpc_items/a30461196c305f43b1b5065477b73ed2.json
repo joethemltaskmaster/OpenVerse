@@ -1,0 +1,88 @@
+{
+  "id": "a30461196c305f43b1b5065477b73ed2",
+  "title": "Away in a manger",
+  "content_type": "vpc",
+  "text": "Away in a manger, no crib for a bed,\nThe little Lord Jesus laid down His sweet head;\nThe stars in the bright sky looked down where He lay;\nThe little Lord Jesus asleep on the hay.\n\nThe cattle are lowing, the Baby awakes,\nBut little Lord Jesus, no crying He makes:\nI love You, Lord Jesus! Look down from the sky\nAnd stay by my side until morning is nigh.\n\nBe near me, Lord Jesus: I ask You to stay\nClose by me forever and love me, I pray;\nBless all the dear children in Your tender care,\nAnd fit us for heaven to live with You there.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "c4a5fe3f479d72737887025fc5a7daff252bcd62682b1d123bd0db30213be4f3",
+  "created_at": "2026-12-04T02:29:15.427962+00:00",
+  "updated_at": "2026-12-04T02:29:15.427962+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Away in a manger, no crib for a bed,\nThe little Lord Jesus laid down His sweet head;\nThe stars in the bright sky looked down where He lay;\nThe little Lord Jesus asleep on the hay.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "The cattle are lowing, the Baby awakes,\nBut little Lord Jesus, no crying He makes:\nI love You, Lord Jesus! Look down from the sky\nAnd stay by my side until morning is nigh.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Be near me, Lord Jesus: I ask You to stay\nClose by me forever and love me, I pray;\nBless all the dear children in Your tender care,\nAnd fit us for heaven to live with You there.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 36,
+        "guid": "f5defd2c-f001-47c1-bd04-71fd4c24721a",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 35
+    }
+  }
+}

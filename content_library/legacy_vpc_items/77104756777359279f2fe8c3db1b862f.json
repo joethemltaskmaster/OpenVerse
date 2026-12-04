@@ -1,0 +1,122 @@
+{
+  "id": "77104756777359279f2fe8c3db1b862f",
+  "title": "God of God, the Uncreated",
+  "content_type": "vpc",
+  "text": "God of God, the Uncreated,\nLove before the world began;\nHe the source and He the ending,\nSon of God and Son of Man.\nLord of all the things that have been,\nMaster of the eternal plan,\nEvermore and evermore!\n\nHe is here, whom generations\nSought throughout the ages long;\nPromised by the ancient prophets,\nJustice for a world of wrong,\nGod’s salvation for the faithful:\nHim we praise in endless song\nEvermore and evermore!\n\nHappy is that day forever\nWhen, by God the Spirit’s grace,\nLowly Mary, virgin mother,\nBore the Saviour of our race.\nMan and child, the world’s Redeemer\nNow displays His sacred face\nEvermore and evermore!\n\nPraise Him, heaven of the heavens,\nPraise Him, angels in the height;\nPriests and prophets, bow before Him,\nSaints who longed to see this sight.\nLet no human voice be silent,\nIn His glory hearts unite\nEvermore and evermore!\n\nChrist be praised with God the Father,\nAnd the Holy Spirit, praised!\nHymns of worship, high thanksgiving\nEcho through a world amazed:\nHonour, majesty, dominion!\nSongs of victory be raised\nEvermore and evermore!",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "a41449ace513e739734d47fd06c96d21d62c98a48833bf6a25326f411ab5a6c4",
+  "created_at": "2026-12-04T02:25:03.061155+00:00",
+  "updated_at": "2026-12-04T02:25:03.061155+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "God of God, the Uncreated,\nLove before the world began;\nHe the source and He the ending,\nSon of God and Son of Man.\nLord of all the things that have been,\nMaster of the eternal plan,\nEvermore and evermore!",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He is here, whom generations\nSought throughout the ages long;\nPromised by the ancient prophets,\nJustice for a world of wrong,\nGod’s salvation for the faithful:\nHim we praise in endless song\nEvermore and evermore!",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Happy is that day forever\nWhen, by God the Spirit’s grace,\nLowly Mary, virgin mother,\nBore the Saviour of our race.\nMan and child, the world’s Redeemer\nNow displays His sacred face\nEvermore and evermore!",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Praise Him, heaven of the heavens,\nPraise Him, angels in the height;\nPriests and prophets, bow before Him,\nSaints who longed to see this sight.\nLet no human voice be silent,\nIn His glory hearts unite\nEvermore and evermore!",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Christ be praised with God the Father,\nAnd the Holy Spirit, praised!\nHymns of worship, high thanksgiving\nEcho through a world amazed:\nHonour, majesty, dominion!\nSongs of victory be raised\nEvermore and evermore!",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 50,
+        "guid": "3f38a382-ccc5-479d-a4eb-7aa48984acad",
+        "attribution": "After Prudentius, J. M. Neale and H. W. Baker",
+        "copyright": "© in this version The Jubilate Group"
+      },
+      "song_index": 49
+    }
+  }
+}

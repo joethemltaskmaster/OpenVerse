@@ -1,0 +1,207 @@
+{
+  "id": "68e5e044e77d520cb25402907bccb6ab",
+  "title": "Rejoice, the Lord is King!",
+  "content_type": "vpc",
+  "text": "Rejoice, the Lord is King!\nYour Lord and King adore;\nMortals, give thanks, and sing,\nAnd triumph ever more:\n\nLift up your heart, lift up your voice;\nRejoice! Again I say: rejoice!\n\nJesus the Saviour reigns,\nThe God of truth and love;\nWhen He had purged our stains,\nHe took His seat above:\n\nLift up your heart, lift up your voice;\nRejoice! Again I say: rejoice!\n\nHis kingdom cannot fail,\nHe rules o’er earth and heaven;\nThe keys of death and hell\nAre to our Jesus given:\n\nLift up your heart, lift up your voice;\nRejoice! Again I say: rejoice!\n\nHe sits at God’s right hand\nTill all His foes submit,\nAnd bow to His command,\nAnd fall beneath His feet:\n\nLift up your heart, lift up your voice;\nRejoice! Again I say: rejoice!\n\nRejoice in glorious hope;\nJesus the Judge shall come,\nAnd take His servants up\nTo their eternal home:\n\nWe soon shall hear the archangel’s voice;\nThe trump of God shall sound: rejoice!",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "4a0186759a2df073049134c56a23f721a618149467a955037fff6c63ec03f52a",
+  "created_at": "2026-12-04T02:29:15.428408+00:00",
+  "updated_at": "2026-12-04T02:29:15.428408+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Rejoice, the Lord is King!\nYour Lord and King adore;\nMortals, give thanks, and sing,\nAnd triumph ever more:",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Lift up your heart, lift up your voice;\nRejoice! Again I say: rejoice!",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Jesus the Saviour reigns,\nThe God of truth and love;\nWhen He had purged our stains,\nHe took His seat above:",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Lift up your heart, lift up your voice;\nRejoice! Again I say: rejoice!",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "His kingdom cannot fail,\nHe rules o’er earth and heaven;\nThe keys of death and hell\nAre to our Jesus given:",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Lift up your heart, lift up your voice;\nRejoice! Again I say: rejoice!",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He sits at God’s right hand\nTill all His foes submit,\nAnd bow to His command,\nAnd fall beneath His feet:",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Lift up your heart, lift up your voice;\nRejoice! Again I say: rejoice!",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 7,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 7,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Rejoice in glorious hope;\nJesus the Judge shall come,\nAnd take His servants up\nTo their eternal home:",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 8,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 8,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We soon shall hear the archangel’s voice;\nThe trump of God shall sound: rejoice!",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 9,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 9,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 482,
+        "guid": "e32866ea-a4b0-4cee-b52d-7c7f45e617e1",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 481
+    }
+  }
+}

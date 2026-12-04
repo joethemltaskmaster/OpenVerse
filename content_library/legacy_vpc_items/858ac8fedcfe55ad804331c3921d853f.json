@@ -1,0 +1,71 @@
+{
+  "id": "858ac8fedcfe55ad804331c3921d853f",
+  "title": "See Him come",
+  "content_type": "vpc",
+  "text": "See Him come, the King upon a donkey.\nWhere is all His majesty and power?\nHe who was glorious, yet for my sake\nPut away glory to die upon the cross.\nHis body was broken,\nHis heart was torn apart for me upon the cross.\n\nSee the people line His path with palm leaves;\nHear the children shouting out His name.\nHe who was glorious, yet for my sake\nPut away power to die upon the cross.\nHis body was broken,\nHis heart was torn apart for me upon the cross.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "4df4df1233dbaf64024faa4437091b22b95e81743122454d91b8a7970bbf5b01",
+  "created_at": "2026-12-04T02:29:15.428416+00:00",
+  "updated_at": "2026-12-04T02:29:15.428416+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "See Him come, the King upon a donkey.\nWhere is all His majesty and power?\nHe who was glorious, yet for my sake\nPut away glory to die upon the cross.\nHis body was broken,\nHis heart was torn apart for me upon the cross.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "See the people line His path with palm leaves;\nHear the children shouting out His name.\nHe who was glorious, yet for my sake\nPut away power to die upon the cross.\nHis body was broken,\nHis heart was torn apart for me upon the cross.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 490,
+        "guid": "75925cdb-dad1-4c71-aae6-b229a4843f7c",
+        "attribution": null,
+        "copyright": "Copyright © 1988 Samsongs/Coronation Music/ Adm. by Kingswaysongs"
+      },
+      "song_index": 489
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id": "92c4628e199055ad9620262aed04ae8a",
+  "title": "O what a mystery I see",
+  "content_type": "vpc",
+  "text": "O what a mystery I see,\nWhat marvellous design,\nThat God should come as one of us,\nA Son in David’s line.\nFlesh of our flesh, of woman born,\nOur humanness He owns;\nAnd for a world of wickedness\nHis guiltless blood atones.\n\nThis perfect Man, incarnate God,\nBy selfless sacrifice\nDestroyed our sinful history,\nAll fallen Adam’s curse.\nIn Him the curse to blessing turns,\nMy barren spirit flowers,\nAs over the shattered power of sin\nThe cross of Jesus towers.\n\nBy faith a child of His I stand,\nAn heir in David’s line,\nRoyal descendant by His blood\nDestined by Love’s design.\nFathers of faith, my fathers now!\nBecause in Christ I am,\nAnd all God’s promises in Him\nTo me are ‘Yes, amen’!\n\nNo more then as a child of earth\nMust I my lifetime spend –\nHis history, His destiny\nAre mine to apprehend.\nO what a Saviour, what a Lord,\nO Master, Brother, Friend!\nWhat miracle has joined me to\nThis life that never ends!",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "f2f2aae1eaced41825a48c08a1f9d87580f084d2598a499c6bb8023f7d4434d5",
+  "created_at": "2026-12-04T02:25:03.061263+00:00",
+  "updated_at": "2026-12-04T02:25:03.061263+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "O what a mystery I see,\nWhat marvellous design,\nThat God should come as one of us,\nA Son in David’s line.\nFlesh of our flesh, of woman born,\nOur humanness He owns;\nAnd for a world of wickedness\nHis guiltless blood atones.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "This perfect Man, incarnate God,\nBy selfless sacrifice\nDestroyed our sinful history,\nAll fallen Adam’s curse.\nIn Him the curse to blessing turns,\nMy barren spirit flowers,\nAs over the shattered power of sin\nThe cross of Jesus towers.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "By faith a child of His I stand,\nAn heir in David’s line,\nRoyal descendant by His blood\nDestined by Love’s design.\nFathers of faith, my fathers now!\nBecause in Christ I am,\nAnd all God’s promises in Him\nTo me are ‘Yes, amen’!",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "No more then as a child of earth\nMust I my lifetime spend –\nHis history, His destiny\nAre mine to apprehend.\nO what a Saviour, what a Lord,\nO Master, Brother, Friend!\nWhat miracle has joined me to\nThis life that never ends!",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 157,
+        "guid": "999bfb71-60a1-4076-a111-11310a3d1791",
+        "attribution": "Graham Kendrick",
+        "copyright": "© 1988 Make Way Music"
+      },
+      "song_index": 157
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "9d5c6c1bfba951469444abdd5f1fd932",
+  "title": "I receive Your love",
+  "content_type": "vpc",
+  "text": "I receive Your love,\nI receive Your love,\nIn my heart I receive Your love, O Lord.\nI receive Your love\nBy Your Spirit within me,\nI receive, I receive Your love.\n\nI confess Your love,\nI confess Your love,\nFrom my heart I confess Your love, O Lord.\nI confess Your love\nBy Your Spirit within me,\nI confess, I confess Your love.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "f40a19d7dd53b4a4c0d72de082415e750fa7f9630b96514bbd4120c5bc72445e",
+  "created_at": "2026-12-04T02:29:15.428174+00:00",
+  "updated_at": "2026-12-04T02:29:15.428174+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "I receive Your love,\nI receive Your love,\nIn my heart I receive Your love, O Lord.\nI receive Your love\nBy Your Spirit within me,\nI receive, I receive Your love.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I confess Your love,\nI confess Your love,\nFrom my heart I confess Your love, O Lord.\nI confess Your love\nBy Your Spirit within me,\nI confess, I confess Your love.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 248,
+        "guid": "0b1afdb7-877d-4d75-94e1-5d0d5ee604ed",
+        "attribution": null,
+        "copyright": "Copyright © 1980 Authentic Publishing/Adm. by Kingswaysongs"
+      },
+      "song_index": 247
+    }
+  }
+}

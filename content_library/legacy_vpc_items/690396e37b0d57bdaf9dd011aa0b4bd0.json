@@ -1,0 +1,156 @@
+{
+  "id": "690396e37b0d57bdaf9dd011aa0b4bd0",
+  "title": "O for a thousand tongues",
+  "content_type": "vpc",
+  "text": "O for a thousand tongues to sing\nMy great Redeemer’s praise,\nMy great Redeemer’s praise!\nThe glories of my God and King,\nThe triumphs of His grace!\n\nJesus! the name that charms our fears,\nThat bids our sorrows cease,\nThat bids our sorrows cease;\n’Tis music in the sinner’s ears,\n’Tis life, and health, and peace.\n\nSee all your sins on Jesus laid;\nThe Lamb of God was slain,\nThe Lamb of God was slain;\nHis soul was once an offering made\nFor every soul of man.\n\nHe breaks the power of cancelled sin,\nHe sets the prisoner free,\nHe sets the prisoner free;\nHis blood can make the foulest clean,\nHis blood availed for me.\n\nHe speaks and, listening to His voice,\nNew life the dead receive,\nNew life the dead receive;\nThe mournful, broken hearts rejoice,\nThe humble poor believe.\n\nHear Him, ye deaf; His praise, ye dumb,\nYour loosened tongues employ,\nYour loosened tongues employ;\nYe blind, behold your Saviour come;\nAnd leap, ye lame, for joy!\n\nMy gracious Master and my God,\nAssist me to proclaim,\nAssist me to proclaim,\nTo spread through all the earth abroad\nThe honours of Thy name.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "b803502738619ee819387b4f448cf684978ab5af435d0994d772b5f3690994c2",
+  "created_at": "2026-12-04T02:29:15.428338+00:00",
+  "updated_at": "2026-12-04T02:29:15.428338+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "O for a thousand tongues to sing\nMy great Redeemer’s praise,\nMy great Redeemer’s praise!\nThe glories of my God and King,\nThe triumphs of His grace!",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Jesus! the name that charms our fears,\nThat bids our sorrows cease,\nThat bids our sorrows cease;\n’Tis music in the sinner’s ears,\n’Tis life, and health, and peace.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "See all your sins on Jesus laid;\nThe Lamb of God was slain,\nThe Lamb of God was slain;\nHis soul was once an offering made\nFor every soul of man.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He breaks the power of cancelled sin,\nHe sets the prisoner free,\nHe sets the prisoner free;\nHis blood can make the foulest clean,\nHis blood availed for me.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He speaks and, listening to His voice,\nNew life the dead receive,\nNew life the dead receive;\nThe mournful, broken hearts rejoice,\nThe humble poor believe.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Hear Him, ye deaf; His praise, ye dumb,\nYour loosened tongues employ,\nYour loosened tongues employ;\nYe blind, behold your Saviour come;\nAnd leap, ye lame, for joy!",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 6,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "My gracious Master and my God,\nAssist me to proclaim,\nAssist me to proclaim,\nTo spread through all the earth abroad\nThe honours of Thy name.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 7,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 412,
+        "guid": "1b4a17b4-1fec-4157-986b-85b2cd52a2a7",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 411
+    }
+  }
+}

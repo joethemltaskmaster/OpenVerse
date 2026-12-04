@@ -1,0 +1,54 @@
+{
+  "id": "32361526af415d4681fa0cc18631d41d",
+  "title": "Exalt the Lord our God",
+  "content_type": "vpc",
+  "text": "Exalt the Lord our God,\nExalt the Lord our God,\nAnd worship at His footstool,\nWorship at His footstool;\nHoly is He, holy is He.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "9d323274244a6353b3aac28225c399a58eb38d2ce6d8855ceb9b57d189feddeb",
+  "created_at": "2026-12-04T02:29:15.428013+00:00",
+  "updated_at": "2026-12-04T02:29:15.428013+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Exalt the Lord our God,\nExalt the Lord our God,\nAnd worship at His footstool,\nWorship at His footstool;\nHoly is He, holy is He.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 87,
+        "guid": "ed72b919-9275-451d-a889-c47424617e46",
+        "attribution": null,
+        "copyright": "Copyright © 1977 Scripture in Song/Adm. Maranatha Music/Unisong"
+      },
+      "song_index": 86
+    }
+  }
+}

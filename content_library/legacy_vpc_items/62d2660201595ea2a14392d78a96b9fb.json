@@ -1,0 +1,122 @@
+{
+  "id": "62d2660201595ea2a14392d78a96b9fb",
+  "title": "Thine, O Lord, is the greatness",
+  "content_type": "vpc",
+  "text": "Thine, O Lord, is the greatness,\nAnd the power and the glory.\nThine, O Lord, is the victory,\nAnd majesty, and majesty.\n\nAll that is in heaven and earth is Thine,\nThou art exalted as head over all!\n\nThine, O Lord, is the greatness,\nAnd the power and the glory.\nThine, O Lord, is the victory,\nAnd majesty, and majesty.\n\nIn Thy hand is power and might to make great,\nIn Thy hand is power to give strength to all!\nNow is come salvation and power and might,\nFor the kingdom of our God has been given to His Christ!\n\nThine, O Lord, is the greatness,\nAnd the power and the glory.\nThine, O Lord, is the victory,\nAnd majesty, and majesty.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "2edf5aa23652354bf7d98deb1f62e2de7c2a4d4ed5cb97348bea5cf5d6ff57d8",
+  "created_at": "2026-12-04T02:29:15.428478+00:00",
+  "updated_at": "2026-12-04T02:29:15.428478+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Thine, O Lord, is the greatness,\nAnd the power and the glory.\nThine, O Lord, is the victory,\nAnd majesty, and majesty.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "All that is in heaven and earth is Thine,\nThou art exalted as head over all!",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Thine, O Lord, is the greatness,\nAnd the power and the glory.\nThine, O Lord, is the victory,\nAnd majesty, and majesty.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "In Thy hand is power and might to make great,\nIn Thy hand is power to give strength to all!\nNow is come salvation and power and might,\nFor the kingdom of our God has been given to His Christ!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Thine, O Lord, is the greatness,\nAnd the power and the glory.\nThine, O Lord, is the victory,\nAnd majesty, and majesty.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 552,
+        "guid": "7df260c0-a18f-4659-a7b5-e15c6ab77804",
+        "attribution": null,
+        "copyright": "Copyright © Gary Behrns"
+      },
+      "song_index": 551
+    }
+  }
+}

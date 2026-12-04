@@ -1,0 +1,139 @@
+{
+  "id": "b133a809314c5d4e92ae9c8237b3c00a",
+  "title": "I hear the sound of rustling",
+  "content_type": "vpc",
+  "text": "I hear the sound of rustling in the leaves of the trees,\nThe Spirit of the Lord has come down on the earth.\nThe church that seemed in slumber has now risen from its knees,\nAnd dry bones are responding with the fruits of new birth.\nOh, this is now a time for declaration,\nThe word will go to all men everywhere;\nThe church is here for healing of the nations,\nBehold the day of Jesus drawing near.\n\nMy tongue will be the pen of a ready writer,\nAnd what the Father gives to me I’ll sing;\nI only want to be His breath,\nI only want to glorify the King.\n\nAnd all around the world the body waits expectantly,\nThe promise of the Father is now ready to fall.\nThe watchmen on the tower all exhort us to prepare,\nAnd the church responds—a people who will answer the call.\nAnd this is not a phase which is passing;\nIt’s the start of an age that is to come.\nAnd where is the wise man and the scoffer?\nBefore the face of Jesus they are dumb.\n\nMy tongue will be the pen of a ready writer,\nAnd what the Father gives to me I’ll sing;\nI only want to be His breath,\nI only want to glorify the King.\n\nA body now prepared by God and ready for war,\nThe prompting of the Spirit is our word of command.\nWe rise, a mighty army, at the bidding of the Lord,\nThe devils see and fear, for their time is at hand.\nAnd children of the Lord hear our commission\nThat we should love and serve our God as one.\nThe Spirit won’t be hindered by division\nIn the perfect work that Jesus has begun.\n\nMy tongue will be the pen of a ready writer,\nAnd what the Father gives to me I’ll sing;\nI only want to be His breath,\nI only want to glorify the King.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "1c8a417b30d4b88d811608faf55360667876286aa4f257ad7daa6fc236bb4988",
+  "created_at": "2026-12-04T02:29:15.428142+00:00",
+  "updated_at": "2026-12-04T02:29:15.428142+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "I hear the sound of rustling in the leaves of the trees,\nThe Spirit of the Lord has come down on the earth.\nThe church that seemed in slumber has now risen from its knees,\nAnd dry bones are responding with the fruits of new birth.\nOh, this is now a time for declaration,\nThe word will go to all men everywhere;\nThe church is here for healing of the nations,\nBehold the day of Jesus drawing near.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "My tongue will be the pen of a ready writer,\nAnd what the Father gives to me I’ll sing;\nI only want to be His breath,\nI only want to glorify the King.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "And all around the world the body waits expectantly,\nThe promise of the Father is now ready to fall.\nThe watchmen on the tower all exhort us to prepare,\nAnd the church responds—a people who will answer the call.\nAnd this is not a phase which is passing;\nIt’s the start of an age that is to come.\nAnd where is the wise man and the scoffer?\nBefore the face of Jesus they are dumb.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "My tongue will be the pen of a ready writer,\nAnd what the Father gives to me I’ll sing;\nI only want to be His breath,\nI only want to glorify the King.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "A body now prepared by God and ready for war,\nThe prompting of the Spirit is our word of command.\nWe rise, a mighty army, at the bidding of the Lord,\nThe devils see and fear, for their time is at hand.\nAnd children of the Lord hear our commission\nThat we should love and serve our God as one.\nThe Spirit won’t be hindered by division\nIn the perfect work that Jesus has begun.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "My tongue will be the pen of a ready writer,\nAnd what the Father gives to me I’ll sing;\nI only want to be His breath,\nI only want to glorify the King.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 216,
+        "guid": "59ef1c35-a81f-4b0f-8a38-c8f0e8e1c68a",
+        "attribution": null,
+        "copyright": "Copyright © 1979 Thankyou Music"
+      },
+      "song_index": 215
+    }
+  }
+}

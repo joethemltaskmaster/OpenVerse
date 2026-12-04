@@ -1,0 +1,88 @@
+{
+  "id": "38a8be87e84c5e4f98d1dc3f412726da",
+  "title": "Reconciled",
+  "content_type": "vpc",
+  "text": "Reconciled, I’m reconciled,\nI’m reconciled to God for ever;\nKnow He took away my sin,\nI know His love will leave me never.\nReconciled, I am His child,\nI know it was on me He smiled,\nI’m reconciled, I’m reconciled to God.\n\nHallelujah, I’m justified, I’m justified,\nIt’s just as if I’d never sinned,\nAnd once I knew such guilty fear,\nBut now I know His peace within me.\nJustified, I’m justified,\nIt’s all because my Jesus died,\nI’m justified, I’m justified by God.\n\nHallelujah I’ll magnify, I’ll magnify,\nI’ll magnify His name for ever,\nWear the robe of righteousness\nAnd bless the name of Jesus, Saviour.\nMagnify the One who died,\nThe One who reigns for me on high,\nI’ll magnify, I’ll magnify my God.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "3409e0b32a9ff61112b819e9811608ee2cf859e22340454ab8385406528ff3b5",
+  "created_at": "2026-12-04T02:29:15.428403+00:00",
+  "updated_at": "2026-12-04T02:29:15.428403+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Reconciled, I’m reconciled,\nI’m reconciled to God for ever;\nKnow He took away my sin,\nI know His love will leave me never.\nReconciled, I am His child,\nI know it was on me He smiled,\nI’m reconciled, I’m reconciled to God.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Hallelujah, I’m justified, I’m justified,\nIt’s just as if I’d never sinned,\nAnd once I knew such guilty fear,\nBut now I know His peace within me.\nJustified, I’m justified,\nIt’s all because my Jesus died,\nI’m justified, I’m justified by God.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Hallelujah I’ll magnify, I’ll magnify,\nI’ll magnify His name for ever,\nWear the robe of righteousness\nAnd bless the name of Jesus, Saviour.\nMagnify the One who died,\nThe One who reigns for me on high,\nI’ll magnify, I’ll magnify my God.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 477,
+        "guid": "5273ef24-45e3-40ce-91da-e8996bc5e688",
+        "attribution": null,
+        "copyright": "Copyright © 1984 Thankyou Music"
+      },
+      "song_index": 476
+    }
+  }
+}

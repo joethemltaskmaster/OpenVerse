@@ -1,0 +1,105 @@
+{
+  "id": "41dc0b0130e85f1c904c1cc5f4d21b4c",
+  "title": "Facing a task unfinished",
+  "content_type": "vpc",
+  "text": "Facing a task unfinished,\nThat drives us to our knees,\nA need that, undiminished,\nRebukes our slothful ease:\nWe, who rejoice to know Thee,\nRenew before Thy throne\nThe solemn pledge we owe Thee\nTo go and make Thee known.\n\nWhere other lords beside Thee\nHold their unhindered sway,\nWhere forces that defied Thee\nDefy Thee still today;\nWith none to heed their crying\nFor life, and love, and light,\nUnnumbered souls are dying,\nAnd pass into the night.\n\nWe bear the torch that flaming\nFell from the hands of those\nWho gave their lives proclaiming\nThat Jesus died and rose.\nOurs is the same commission,\nThe same glad message ours;\nFired by the same ambition,\nTo Thee we yield our powers.\n\nO Father who sustained them,\nO Spirit who inspired,\nSaviour, whose love constrained them\nTo toil with zeal untired,\nFrom cowardice defend us,\nFrom lethargy awake!\nForth on Thine errands send us\nTo labour for Thy sake.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "8a556d22e884e0d1fe721c70aad654742167099eafde2db2586248a7d5bd0a1e",
+  "created_at": "2026-12-04T02:29:15.428014+00:00",
+  "updated_at": "2026-12-04T02:29:15.428014+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Facing a task unfinished,\nThat drives us to our knees,\nA need that, undiminished,\nRebukes our slothful ease:\nWe, who rejoice to know Thee,\nRenew before Thy throne\nThe solemn pledge we owe Thee\nTo go and make Thee known.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Where other lords beside Thee\nHold their unhindered sway,\nWhere forces that defied Thee\nDefy Thee still today;\nWith none to heed their crying\nFor life, and love, and light,\nUnnumbered souls are dying,\nAnd pass into the night.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We bear the torch that flaming\nFell from the hands of those\nWho gave their lives proclaiming\nThat Jesus died and rose.\nOurs is the same commission,\nThe same glad message ours;\nFired by the same ambition,\nTo Thee we yield our powers.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "O Father who sustained them,\nO Spirit who inspired,\nSaviour, whose love constrained them\nTo toil with zeal untired,\nFrom cowardice defend us,\nFrom lethargy awake!\nForth on Thine errands send us\nTo labour for Thy sake.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 88,
+        "guid": "7460f7a0-f411-49db-8299-521e03c1c650",
+        "attribution": null,
+        "copyright": "Copyright © 1930 OMF International"
+      },
+      "song_index": 87
+    }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "id": "30d2acd6011957499b5d9dbaf6a3a771",
+  "title": "While shepherds watched",
+  "content_type": "vpc",
+  "text": "While shepherds watched their flocks by night,\nAll seated on the ground,\nThe angel of the Lord came down\nAnd glory shone around.\n\n‘Fear not’ said he, for mighty dread\nHad seized their troubled mind;\n‘Glad tidings of great joy I bring\nTo you and all mankind.\n\n‘To you in David’s town this day\nIs born of David’s line\nA Saviour, who is Christ the Lord,\nAnd this shall be the sign.\n\n‘The heavenly babe you there shall find\nTo human view displayed,\nAll meanly wrapped in swaddling bands,\nAnd in a manger laid.’\n\nThus spake the seraph; and forthwith\nAppeared a shining throng\nOf angels, praising God, who thus\nAddressed their joyful song:\n\n‘All glory be to God on high\nAnd on the earth be peace;\nGoodwill henceforth from heaven to men\nBegin and never cease.’",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "74593e2eb7042a4319b483b8e5fbc05e4e405a8514a8e278ecfa3758daac5c9a",
+  "created_at": "2026-12-04T02:29:15.428528+00:00",
+  "updated_at": "2026-12-04T02:29:15.428528+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "While shepherds watched their flocks by night,\nAll seated on the ground,\nThe angel of the Lord came down\nAnd glory shone around.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "‘Fear not’ said he, for mighty dread\nHad seized their troubled mind;\n‘Glad tidings of great joy I bring\nTo you and all mankind.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "‘To you in David’s town this day\nIs born of David’s line\nA Saviour, who is Christ the Lord,\nAnd this shall be the sign.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "‘The heavenly babe you there shall find\nTo human view displayed,\nAll meanly wrapped in swaddling bands,\nAnd in a manger laid.’",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Thus spake the seraph; and forthwith\nAppeared a shining throng\nOf angels, praising God, who thus\nAddressed their joyful song:",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "‘All glory be to God on high\nAnd on the earth be peace;\nGoodwill henceforth from heaven to men\nBegin and never cease.’",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 6,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 602,
+        "guid": "8f7fb8aa-fba3-4394-8914-60f345c2d48a",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 601
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "9db04e63d6d35a8da64f6e1d9b4f6021",
+  "title": "Father God",
+  "content_type": "vpc",
+  "text": "Father God,\nI give all thanks and praise to Thee,\nFather God,\nMy hands I humbly raise to Thee;\nFor Your mighty power and love\nAmazes me, amazes me,\nAnd I stand in awe and worship, Father God.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "500390d11d843bb41b5953dc570cf73062c7370728fcf4c78812b87726c5dd24",
+  "created_at": "2026-12-04T02:29:15.428017+00:00",
+  "updated_at": "2026-12-04T02:29:15.428017+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Father God,\nI give all thanks and praise to Thee,\nFather God,\nMy hands I humbly raise to Thee;\nFor Your mighty power and love\nAmazes me, amazes me,\nAnd I stand in awe and worship, Father God.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 91,
+        "guid": "5a9b862c-c916-4494-a1c8-3b3c55c6c475",
+        "attribution": null,
+        "copyright": "Copyright © 1981 Copyright © 1981 Rocksmith Music, USA/ Adm. by Bucks Music Ltd"
+      },
+      "song_index": 90
+    }
+  }
+}

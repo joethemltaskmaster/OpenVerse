@@ -1,0 +1,88 @@
+{
+  "id": "6521a5bb3cc35b5085722cc7b6811f6b",
+  "title": "As we come with praise",
+  "content_type": "vpc",
+  "text": "As we come with praise before His majesty,\nWe will celebrate with joy and victory,\nFor the Lord has come and set His people free,\nWe are marching on with Him,\nHe’s our deliverer.(Repeat)\n\nThe two-edgèd sword is sharpened in our hand.\nWe come with vengeance to possess our land.\nWe bind the kings because of God’s right hand,\nAnd carry out the sentence that our God has planned.\n\n(Last time)\nAs we come with praise before His majesty,\nWe will celebrate with joy and victory,\nFor the Lord has come and set His people free,\nWe are marching on with Him,\nHe’s our deliverer,\nHe’s our deliverer,\nHe’s our deliverer,\nHe’s our deliverer.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "f6ae4fda6d5c5453cc1d54d804b8b5fe5234edd790262511cd744d6a692cb7aa",
+  "created_at": "2026-12-04T02:29:15.427955+00:00",
+  "updated_at": "2026-12-04T02:29:15.427955+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "As we come with praise before His majesty,\nWe will celebrate with joy and victory,\nFor the Lord has come and set His people free,\nWe are marching on with Him,\nHe’s our deliverer.(Repeat)",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "The two-edgèd sword is sharpened in our hand.\nWe come with vengeance to possess our land.\nWe bind the kings because of God’s right hand,\nAnd carry out the sentence that our God has planned.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "(Last time)\nAs we come with praise before His majesty,\nWe will celebrate with joy and victory,\nFor the Lord has come and set His people free,\nWe are marching on with Him,\nHe’s our deliverer,\nHe’s our deliverer,\nHe’s our deliverer,\nHe’s our deliverer.",
+      "level": 0,
+      "line_count": 9,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 29,
+        "guid": "45b0209c-93e2-4332-b059-7657738c6dab",
+        "attribution": null,
+        "copyright": "Copyright © 1982 Scripture in Song/ Adm. Maranatha Music/Unisong"
+      },
+      "song_index": 28
+    }
+  }
+}

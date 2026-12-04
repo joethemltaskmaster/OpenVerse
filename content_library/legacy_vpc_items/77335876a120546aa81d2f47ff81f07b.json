@@ -1,0 +1,54 @@
+{
+  "id": "77335876a120546aa81d2f47ff81f07b",
+  "title": "This is the day",
+  "content_type": "vpc",
+  "text": "This is the day, this is the day\nThat the Lord has made, that the Lord has made;\nWe shall rejoice, we shall rejoice\nAnd be glad in it, and be glad in it.\nThis is the day that the Lord has made,\nWe shall rejoice and be glad in it;\nThis is the day, this is the day\nThat the Lord has made.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "9d54a25e8cbb8168bfe7425527d99b10ce823fa0e4973e693ea91024f84cf9b7",
+  "created_at": "2026-12-04T02:29:15.428479+00:00",
+  "updated_at": "2026-12-04T02:29:15.428479+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "This is the day, this is the day\nThat the Lord has made, that the Lord has made;\nWe shall rejoice, we shall rejoice\nAnd be glad in it, and be glad in it.\nThis is the day that the Lord has made,\nWe shall rejoice and be glad in it;\nThis is the day, this is the day\nThat the Lord has made.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 553,
+        "guid": "8c7e2b42-5c11-4641-9f08-d9cdca7c830e",
+        "attribution": null,
+        "copyright": "Copyright © 1967 Scripture in Song/Adm. Maranatha Music/Unisong"
+      },
+      "song_index": 552
+    }
+  }
+}

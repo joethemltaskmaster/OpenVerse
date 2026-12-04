@@ -18,6 +18,9 @@ from PySide6.QtWidgets import (
     QLabel,
     QListWidget,
     QListWidgetItem,
+    QTreeWidget,
+    QTreeWidgetItem,
+    QAbstractItemView,
     QMessageBox,
     QPushButton,
     QScrollArea,
@@ -113,6 +116,7 @@ class OperatorWindow(QWidget):
 
         self._pending = []
         self._draft: DraftPresentation | None = None
+        self._loaded_songbook = None
 
         self._current_profile: PresentationProfile = PresentationProfile(name="Default")
         self._background_profile: PresentationProfile = PresentationProfile(name="Global")
@@ -373,23 +377,66 @@ class OperatorWindow(QWidget):
 
         v.addLayout(top)
 
-        # Content library
-        self._content_list = QListWidget()
-        self._content_list.setMinimumHeight(80)
-
+        # Library: songbooks are parent nodes; ordinary files remain leaf items.
+        self._content_list = QTreeWidget()
+        self._content_list.setColumnCount(2)
+        self._content_list.setHeaderLabels(["Library", "Contents"])
+        self._content_list.setMinimumHeight(120)
+        self._content_list.setColumnWidth(0, 340)
+        self._content_list.setUniformRowHeights(True)
+        self._content_list.setSelectionMode(QAbstractItemView.SelectionMode.SingleSelection)
         self._content_list.itemDoubleClicked.connect(
-            lambda _item: self._load_selected_content()
+            lambda *_args: self._load_selected_content()
         )
 
-        self._load_btn = QPushButton("Load selected")
+        self._load_btn = QPushButton("Load selected into Draft")
+        self._load_btn.clicked.connect(self._load_selected_content)
 
-        self._load_btn.clicked.connect(
-            self._load_selected_content
-        )
-
-        v.addWidget(QLabel("Library:"))
+        library_tools = QHBoxLayout()
+        library_tools.addWidget(QLabel("Library:"))
+        library_tools.addStretch(1)
+        expand_library_btn = QPushButton("Expand")
+        collapse_library_btn = QPushButton("Collapse")
+        expand_library_btn.clicked.connect(self._content_list.expandAll)
+        collapse_library_btn.clicked.connect(self._content_list.collapseAll)
+        library_tools.addWidget(expand_library_btn)
+        library_tools.addWidget(collapse_library_btn)
+        v.addLayout(library_tools)
         v.addWidget(self._content_list)
         v.addWidget(self._load_btn)
+
+        # Songbook browser: a second hierarchy for choosing songs/sections.
+        # Loading a songbook expands its root, but each song starts collapsed.
+        browser_tools = QHBoxLayout()
+        browser_tools.addWidget(QLabel("Draft content browser:"))
+        browser_tools.addStretch(1)
+        expand_browser_btn = QPushButton("Expand all")
+        collapse_browser_btn = QPushButton("Collapse all")
+        browser_tools.addWidget(expand_browser_btn)
+        browser_tools.addWidget(collapse_browser_btn)
+        v.addLayout(browser_tools)
+
+        self._draft_content_tree = QTreeWidget()
+        self._draft_content_tree.setColumnCount(2)
+        self._draft_content_tree.setHeaderLabels(["Song / Section", "Type"])
+        self._draft_content_tree.setMinimumHeight(150)
+        self._draft_content_tree.setColumnWidth(0, 340)
+        self._draft_content_tree.setUniformRowHeights(True)
+        self._draft_content_tree.setToolTip(
+            "Select a song to add all its lyric sections, or Ctrl-select individual sections."
+        )
+        self._draft_content_tree.setSelectionMode(QAbstractItemView.SelectionMode.ExtendedSelection)
+        expand_browser_btn.clicked.connect(self._draft_content_tree.expandAll)
+        collapse_browser_btn.clicked.connect(self._draft_content_tree.collapseAll)
+        self._draft_content_tree.itemDoubleClicked.connect(
+            lambda *_args: self._add_selected_songbook_content()
+        )
+        self._draft_content_tree.itemExpanded.connect(self._on_draft_tree_item_expanded)
+        v.addWidget(self._draft_content_tree)
+
+        self._add_selected_to_draft_btn = QPushButton("＋ Add selected song / section to Draft")
+        self._add_selected_to_draft_btn.clicked.connect(self._add_selected_songbook_content)
+        v.addWidget(self._add_selected_to_draft_btn)
 
         # Draft slides
         self._draft_list = QListWidget()
@@ -708,15 +755,19 @@ class OperatorWindow(QWidget):
 
         for index, slide in enumerate(draft.slides):
 
-            preview = (
-                slide.body.split("\n", 1)[0][:40]
-                if slide.body
-                else f"[{slide.kind}]"
+            source_meta = next(
+                (block.source_meta for block in slide.blocks
+                 if isinstance(block.source_meta, dict) and block.source_meta.get("song_title")),
+                {},
             )
+            song_title = source_meta.get("song_title")
+            section_label = source_meta.get("section_label")
+            if song_title:
+                preview = f"{song_title} — {section_label or 'Section'}"
+            else:
+                preview = slide.body.split("\n", 1)[0][:40] if slide.body else f"[{slide.kind}]"
 
-            self._draft_list.addItem(
-                f"{index + 1}. {preview}"
-            )
+            self._draft_list.addItem(f"{index + 1}. {preview[:90]}")
 
         if draft.slides:
             selected_row = previous_row if had_previous_draft and previous_row >= 0 else 0
@@ -735,35 +786,201 @@ class OperatorWindow(QWidget):
 
             self._profile_combo.blockSignals(False)
 
+    def add_songbook(self, songbook) -> None:
+        """Add/update one collapsible songbook parent in the Library tree."""
+        existing_item = None
+        for index in range(self._content_list.topLevelItemCount()):
+            candidate = self._content_list.topLevelItem(index)
+            payload = candidate.data(0, Qt.ItemDataRole.UserRole)
+            if isinstance(payload, tuple) and payload and payload[0] == "songbook":
+                current_book = payload[1]
+                if getattr(current_book, "id", None) == songbook.id:
+                    existing_item = candidate
+                    break
+
+        if existing_item is None:
+            existing_item = QTreeWidgetItem()
+            self._content_list.addTopLevelItem(existing_item)
+        else:
+            existing_item.takeChildren()
+
+        abbreviation = f" [{songbook.abbreviation}]" if songbook.abbreviation else ""
+        existing_item.setText(0, f"📖 {songbook.title}{abbreviation}")
+        existing_item.setText(1, f"{len(songbook.songs)} songs")
+        existing_item.setToolTip(0, f"Source: {songbook.source_name}\nFormat: {songbook.source_format}")
+        existing_item.setData(0, Qt.ItemDataRole.UserRole, ("songbook", songbook))
+
+        for song_index, song in enumerate(songbook.songs):
+            number = song.collection_number
+            prefix = f"{number:03d} · " if isinstance(number, int) else (f"{number} · " if number else f"{song_index + 1:03d} · ")
+            child = QTreeWidgetItem(existing_item)
+            child.setText(0, f"♫ {prefix}{song.title}")
+            child.setText(1, f"{len(song.sections)} sections")
+            child.setData(0, Qt.ItemDataRole.UserRole, ("song_preview", songbook, song))
+        existing_item.setExpanded(False)
+
     def add_content_item(self, item) -> None:
-
-        for index in range(self._content_list.count()):
-
-            row = self._content_list.item(index)
-
-            existing = row.data(
-                Qt.ItemDataRole.UserRole
-            )
-
+        """Add/update a non-songbook resource in the Library tree."""
+        for index in range(self._content_list.topLevelItemCount()):
+            row = self._content_list.topLevelItem(index)
+            existing = row.data(0, Qt.ItemDataRole.UserRole)
+            if isinstance(existing, tuple) and existing and existing[0] == "content":
+                existing = existing[1]
             if getattr(existing, "id", None) == item.id:
-
-                row.setText(item.title)
-
-                row.setData(
-                    Qt.ItemDataRole.UserRole,
-                    item,
-                )
-
+                row.setText(0, getattr(item, "display_title", item.title))
+                row.setText(1, item.content_type.upper())
+                row.setData(0, Qt.ItemDataRole.UserRole, ("content", item))
                 return
 
-        row = QListWidgetItem(item.title)
+        row = QTreeWidgetItem()
+        row.setText(0, getattr(item, "display_title", item.title))
+        row.setText(1, item.content_type.upper())
+        row.setData(0, Qt.ItemDataRole.UserRole, ("content", item))
+        self._content_list.addTopLevelItem(row)
 
-        row.setData(
-            Qt.ItemDataRole.UserRole,
-            item,
+    def _load_songbook_browser(self, songbook, *, focus_song_id: str | None = None) -> None:
+        self._loaded_songbook = songbook
+        self._draft_content_tree.clear()
+        root = QTreeWidgetItem()
+        root.setText(0, f"📖 {songbook.title}")
+        root.setText(1, f"{len(songbook.songs)} songs")
+        root.setData(0, Qt.ItemDataRole.UserRole, ("songbook", songbook))
+        self._draft_content_tree.addTopLevelItem(root)
+        focus_item = None
+
+        for song_index, song in enumerate(songbook.songs):
+            number = song.collection_number
+            prefix = f"{number:03d} · " if isinstance(number, int) else (f"{number} · " if number else f"{song_index + 1:03d} · ")
+            song_item = QTreeWidgetItem(root)
+            song_item.setText(0, f"♫ {prefix}{song.title}")
+            song_item.setText(1, f"{len(song.sections)} sections")
+            song_item.setData(0, Qt.ItemDataRole.UserRole, ("song", song))
+            if song.sections:
+                placeholder = QTreeWidgetItem(song_item)
+                placeholder.setText(0, "Expand to load sections…")
+                placeholder.setText(1, "")
+            if song.id == focus_song_id:
+                focus_item = song_item
+
+        root.setExpanded(True)
+        if focus_item is not None:
+            focus_item.setExpanded(True)
+            self._draft_content_tree.setCurrentItem(focus_item)
+        self.set_status(
+            f"Loaded songbook '{songbook.title}' into Draft browser. "
+            "Expand a song to inspect its sections; select a song or sections to add."
         )
 
-        self._content_list.addItem(row)
+    def _on_draft_tree_item_expanded(self, item) -> None:
+        """Populate a song's section rows only when that song is expanded."""
+        payload = item.data(0, Qt.ItemDataRole.UserRole)
+        if not isinstance(payload, tuple) or not payload or payload[0] != "song":
+            return
+        loaded_role = int(Qt.ItemDataRole.UserRole) + 1
+        if item.data(0, loaded_role):
+            return
+        song = payload[1]
+        item.takeChildren()
+        for section in sorted(song.sections, key=lambda value: value.position):
+            section_item = QTreeWidgetItem(item)
+            section_item.setText(0, section.label)
+            section_item.setText(1, section.section_type)
+            section_item.setData(0, Qt.ItemDataRole.UserRole, ("section", song, section))
+            section_item.setToolTip(0, section.content[:1200])
+            if section.chords:
+                chord_item = QTreeWidgetItem(section_item)
+                chord_item.setText(0, "♫ Chords")
+                chord_item.setText(1, "chords")
+                chord_item.setData(0, Qt.ItemDataRole.UserRole, ("chords", song, section))
+                chord_item.setToolTip(0, str(section.chords)[:1200])
+        item.setData(0, loaded_role, True)
+
+    def _add_selected_songbook_content(self) -> None:
+        if self._loaded_songbook is None:
+            self.set_status("Load a songbook into the Draft content browser first.")
+            return
+        selected_items = self._draft_content_tree.selectedItems()
+        if not selected_items:
+            self.set_status("Select one or more songs or sections first.")
+            return
+
+        selected_by_song: dict[str, tuple[object, dict[str, object]]] = {}
+        selected_song_ids: set[str] = set()
+        for item in selected_items:
+            payload = item.data(0, Qt.ItemDataRole.UserRole)
+            if not isinstance(payload, tuple) or not payload:
+                continue
+            if payload[0] == "song":
+                song = payload[1]
+                selected_song_ids.add(song.id)
+                selected_by_song.setdefault(song.id, (song, {s.id: s for s in song.sections}))
+            elif payload[0] == "section":
+                song, section = payload[1], payload[2]
+                selected_by_song.setdefault(song.id, (song, {}))
+                selected_by_song[song.id][1][section.id] = section
+            elif payload[0] == "chords":
+                song, section = payload[1], payload[2]
+                selected_by_song.setdefault(song.id, (song, {}))
+                chord_section = dataclasses.replace(
+                    section,
+                    id=f"{section.id}:chords",
+                    label=f"{section.label} — Chords",
+                    section_type="chords",
+                    content=str(section.chords or ""),
+                    chords=None,
+                )
+                selected_by_song[song.id][1][chord_section.id] = chord_section
+
+        # A selected song represents all of its sections, so ignore redundant
+        # child selections. Keep song order from the source book, not click order.
+        selections = []
+        for song in self._loaded_songbook.songs:
+            entry = selected_by_song.get(song.id)
+            if entry is None:
+                continue
+            sections = list(entry[1].values())
+            if song.id in selected_song_ids:
+                sections = list(song.sections)
+            sections.sort(key=lambda value: value.position)
+            if sections:
+                selections.append((song, sections))
+
+        if not selections:
+            self.set_status("The selected nodes do not contain any sections.")
+            return
+
+        from content.builder import build_songbook_selection_draft
+        existing = self._draft if self._draft and self._draft.content_id == "songbook-selection" else None
+        if self._draft is not None and existing is None:
+            answer = QMessageBox.question(
+                self,
+                "Start song selection draft?",
+                "A different draft is currently open. Start a new song selection draft?\n"
+                "OpenVerse will save the current draft before starting the song selection draft.",
+                QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.No,
+                QMessageBox.StandardButton.No,
+            )
+            if answer != QMessageBox.StandardButton.Yes:
+                return
+            self.request_save_draft.emit()
+
+        try:
+            previous_slide_count = len(existing.slides) if existing is not None else 0
+            draft = build_songbook_selection_draft(
+                self._loaded_songbook,
+                selections,
+                existing_draft=existing,
+                profile=self._current_profile,
+            )
+            self.set_draft(draft)
+            if draft.slides:
+                self._draft_list.setCurrentRow(min(previous_slide_count, len(draft.slides) - 1))
+            self.set_status(
+                f"Added {sum(len(parts) for _song, parts in selections)} section(s) "
+                f"from {len(selections)} song(s) to Draft. Review and approve before presenting."
+            )
+        except Exception as exc:
+            QMessageBox.warning(self, "Cannot add songbook content", str(exc))
 
     def is_auto_run(self) -> bool:
         return self._auto_mode.isChecked()
@@ -935,7 +1152,7 @@ class OperatorWindow(QWidget):
             self,
             "Import content",
             "",
-            "Supported (*.txt *.docx *.doc *.pdf *.jpg *.jpeg *.png);;"
+            "Supported (*.txt *.docx *.doc *.pdf *.jpg *.jpeg *.png *.vpc);;"
             "All files (*)",
         )
 
@@ -951,39 +1168,36 @@ class OperatorWindow(QWidget):
             )
 
     def _load_selected_content(self) -> None:
-
         row = self._content_list.currentItem()
-
         if row is None:
             return
+        payload = row.data(0, Qt.ItemDataRole.UserRole)
+        if not isinstance(payload, tuple) or not payload:
+            return
+        node_type = payload[0]
 
-        item = row.data(
-            Qt.ItemDataRole.UserRole
-        )
-
-        if item is None:
+        if node_type == "songbook":
+            self._load_songbook_browser(payload[1])
+            return
+        if node_type == "song_preview":
+            _kind, songbook, song = payload
+            self._load_songbook_browser(songbook, focus_song_id=song.id)
+            return
+        if node_type != "content":
             return
 
+        item = payload[1]
         from content.builder import build_draft
-
         try:
-
             draft = build_draft(item)
-
+            self._loaded_songbook = None
+            self._draft_content_tree.clear()
             self.set_draft(draft)
-
             self.set_status(
-                f"Draft ready ({len(draft.slides)} slides). "
-                "Approve before presenting."
+                f"Draft ready ({len(draft.slides)} slides). Approve before presenting."
             )
-
         except Exception as exc:
-
-            QMessageBox.warning(
-                self,
-                "Cannot generate draft",
-                str(exc),
-            )
+            QMessageBox.warning(self, "Cannot generate draft", str(exc))
 
     # =========================================================
     # DRAFT PREVIEW AND EDITING

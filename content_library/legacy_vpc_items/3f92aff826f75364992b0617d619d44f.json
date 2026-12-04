@@ -1,0 +1,173 @@
+{
+  "id": "3f92aff826f75364992b0617d619d44f",
+  "title": "From heaven You came",
+  "content_type": "vpc",
+  "text": "From heaven You came,\nHelpless babe,\nEntered our world,\nYour glory veiled;\nNot to be served\nBut to serve,\nAnd give Your life\nThat we might live.\n\nThis is our God,\nThe Servant King,\nHe calls us now\nTo follow Him,\nTo bring our lives\nAs a daily offering\nOf worship to\nThe Servant King.\n\nThere in the garden\nOf tears,\nMy heavy load\nHe chose to bear;\nHis heart with sorrow\nWas torn,\n‘Yet not My will\nBut Yours,’ He said.\n\nThis is our God,\nThe Servant King,\nHe calls us now\nTo follow Him,\nTo bring our lives\nAs a daily offering\nOf worship to\nThe Servant King.\n\nCome see His hands\nAnd His feet,\nThe scars that speak\nOf sacrifice;\nHands that flung stars\nInto space\nTo cruel nails\nSurrendered.\n\nThis is our God,\nThe Servant King,\nHe calls us now\nTo follow Him,\nTo bring our lives\nAs a daily offering\nOf worship to\nThe Servant King.\n\nSo let us learn\nHow to serve,\nAnd in our lives\nEnthrone Him;\nEach other’s needs\nTo prefer,\nFor it is Christ\nWe’re serving.\n\nThis is our God,\nThe Servant King,\nHe calls us now\nTo follow Him,\nTo bring our lives\nAs a daily offering\nOf worship to\nThe Servant King.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "2133d7fd4c896bd5ea1a279f7f64da9fa0779aca891c95d0c80cf46d68f1b134",
+  "created_at": "2026-12-04T02:29:15.428046+00:00",
+  "updated_at": "2026-12-04T02:29:15.428046+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "From heaven You came,\nHelpless babe,\nEntered our world,\nYour glory veiled;\nNot to be served\nBut to serve,\nAnd give Your life\nThat we might live.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "This is our God,\nThe Servant King,\nHe calls us now\nTo follow Him,\nTo bring our lives\nAs a daily offering\nOf worship to\nThe Servant King.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "There in the garden\nOf tears,\nMy heavy load\nHe chose to bear;\nHis heart with sorrow\nWas torn,\n‘Yet not My will\nBut Yours,’ He said.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "This is our God,\nThe Servant King,\nHe calls us now\nTo follow Him,\nTo bring our lives\nAs a daily offering\nOf worship to\nThe Servant King.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Come see His hands\nAnd His feet,\nThe scars that speak\nOf sacrifice;\nHands that flung stars\nInto space\nTo cruel nails\nSurrendered.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "This is our God,\nThe Servant King,\nHe calls us now\nTo follow Him,\nTo bring our lives\nAs a daily offering\nOf worship to\nThe Servant King.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "So let us learn\nHow to serve,\nAnd in our lives\nEnthrone Him;\nEach other’s needs\nTo prefer,\nFor it is Christ\nWe’re serving.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "This is our God,\nThe Servant King,\nHe calls us now\nTo follow Him,\nTo bring our lives\nAs a daily offering\nOf worship to\nThe Servant King.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 7,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 7,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 120,
+        "guid": "a8c5e106-47c9-40cd-8280-89ec2fa0e8ec",
+        "attribution": null,
+        "copyright": "Copyright © 1983 Thankyou Music"
+      },
+      "song_index": 119
+    }
+  }
+}

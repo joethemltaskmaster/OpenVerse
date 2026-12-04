@@ -57,6 +57,25 @@ class ContentItem:
     blocks: tuple[SourceBlock, ...] = ()
     media_path: Optional[str] = None
     media_pages: tuple[str, ...] = ()
+    metadata: dict = field(default_factory=dict)
+
+    @property
+    def display_title(self) -> str:
+        """Library label; keeps duplicate imported hymn titles distinguishable."""
+        source = self.metadata.get("videopsalm") if isinstance(self.metadata, dict) else None
+        if isinstance(source, dict):
+            songbook = source.get("songbook") or {}
+            song = source.get("song") or {}
+            abbreviation = songbook.get("abbreviation") or "VPC"
+            song_number = song.get("source_id")
+            order = source.get("song_index")
+            if song_number is not None and order is not None:
+                return f"{self.title} [{abbreviation} #{song_number} · entry {int(order) + 1}]"
+            if song_number is not None:
+                return f"{self.title} [{abbreviation} #{song_number}]"
+            if order is not None:
+                return f"{self.title} [{abbreviation} · entry {int(order) + 1}]"
+        return self.title
 
     def to_dict(self) -> dict:
         return {
@@ -67,6 +86,7 @@ class ContentItem:
             "kind": self.kind, "extraction_mode": self.extraction_mode,
             "blocks": [block.to_dict() for block in self.blocks],
             "media_path": self.media_path, "media_pages": list(self.media_pages),
+            "metadata": self.metadata,
         }
 
     @classmethod
@@ -81,6 +101,7 @@ class ContentItem:
             blocks=tuple(SourceBlock.from_dict(b) for b in data.get("blocks", [])),
             media_path=data.get("media_path"),
             media_pages=tuple(data.get("media_pages", [])),
+            metadata=dict(data.get("metadata") or {}),
         )
 
 

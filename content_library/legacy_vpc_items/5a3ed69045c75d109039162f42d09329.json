@@ -1,0 +1,105 @@
+{
+  "id": "5a3ed69045c75d109039162f42d09329",
+  "title": "All You angels round His throne",
+  "content_type": "vpc",
+  "text": "All You angels round His throne, praise Him!\nAll you people on earth below, praise Him!\nMountains high and oceans wide, praise Him!\nBeasts of the field and birds of the sky, praise Him!\n\nGive Him praise, give Him praise,\nGive Him praise from your hearts.\nGive Him praise, give Him praise,\nGive Him praise for He is God.\n\nAll the angels round Your throne praise You!\nAll the people on earth below praise You!\nMountains high and oceans wide praise You!\nBeasts of the field and birds of the sky praise You!\n\nWe give You praise, we give You praise,\nWe give You praise from our hearts.\nWe give You praise, we give You praise,\nWe give You praise for You are God.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "1c7fea79314e8d979a650be86798eb6cd04cd3c05616d467f309bf39550fbb07",
+  "created_at": "2026-12-04T02:29:15.427941+00:00",
+  "updated_at": "2026-12-04T02:29:15.427941+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "All You angels round His throne, praise Him!\nAll you people on earth below, praise Him!\nMountains high and oceans wide, praise Him!\nBeasts of the field and birds of the sky, praise Him!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Give Him praise, give Him praise,\nGive Him praise from your hearts.\nGive Him praise, give Him praise,\nGive Him praise for He is God.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "All the angels round Your throne praise You!\nAll the people on earth below praise You!\nMountains high and oceans wide praise You!\nBeasts of the field and birds of the sky praise You!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We give You praise, we give You praise,\nWe give You praise from our hearts.\nWe give You praise, we give You praise,\nWe give You praise for You are God.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 15,
+        "guid": "b5a60a94-227e-4585-b76a-595e4236de89",
+        "attribution": null,
+        "copyright": "Copyright © 1989 Mercy/Vineyard Publishing/ Adm. Song Solutions CopyCare"
+      },
+      "song_index": 14
+    }
+  }
+}

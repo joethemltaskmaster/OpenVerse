@@ -1,0 +1,173 @@
+{
+  "id": "2910ea5533a95a2f926d9b6cd6c2cd3c",
+  "title": "Praise God for the body",
+  "content_type": "vpc",
+  "text": "Praise God for the body,\nPraise God for the Son;\nPraise God for the life\nThat binds our hearts in one.\n\nJoy is the food we share;\nLove is our home, brothers.\nPraise God for the body;\nShalom, Shalom.\n\nGuard your circle, brothers,\nClasp your hand in hand;\nSatan cannot break\nThe bond in which we stand.\n\nJoy is the food we share;\nLove is our home, brothers.\nPraise God for the body;\nShalom, Shalom.\n\nShed your extra clothing,\nKeep your baggage light;\nRough will be the battle,\nLong will be the fight, but...\n\nJoy is the food we share;\nLove is our home, brothers.\nPraise God for the body;\nShalom, Shalom.\n\nPraise God for the body,\nPraise God for the Son;\nPraise God for the life\nThat binds our hearts in one.\n\nJoy is the food we share;\nLove is our home, brothers.\nPraise God for the body;\nShalom, Shalom.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "4c065a9340f985b42a9eb834b207e399dd29c978c4c0190c75a854c3b3ba03a3",
+  "created_at": "2026-12-04T02:29:15.428387+00:00",
+  "updated_at": "2026-12-04T02:29:15.428387+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Praise God for the body,\nPraise God for the Son;\nPraise God for the life\nThat binds our hearts in one.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Joy is the food we share;\nLove is our home, brothers.\nPraise God for the body;\nShalom, Shalom.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Guard your circle, brothers,\nClasp your hand in hand;\nSatan cannot break\nThe bond in which we stand.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Joy is the food we share;\nLove is our home, brothers.\nPraise God for the body;\nShalom, Shalom.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Shed your extra clothing,\nKeep your baggage light;\nRough will be the battle,\nLong will be the fight, but...",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Joy is the food we share;\nLove is our home, brothers.\nPraise God for the body;\nShalom, Shalom.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Praise God for the body,\nPraise God for the Son;\nPraise God for the life\nThat binds our hearts in one.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Joy is the food we share;\nLove is our home, brothers.\nPraise God for the body;\nShalom, Shalom.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 7,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 7,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 461,
+        "guid": "7ae32196-ccdc-4800-a8cb-64717580b520",
+        "attribution": null,
+        "copyright": "Copyright © 1970 Singspiration Music Corp., USA/ Adm. by Kevin Mayhew"
+      },
+      "song_index": 460
+    }
+  }
+}

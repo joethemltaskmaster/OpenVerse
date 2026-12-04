@@ -1,0 +1,71 @@
+{
+  "id": "7ed26927dad85f9085a5bd34581a9675",
+  "title": "Majesty",
+  "content_type": "vpc",
+  "text": "Majesty, worship His majesty,\nUnto Jesus be glory, honour and praise.\nMajesty, kingdom authority,\nFlow from His throne unto His own,\nHis anthem raise.\n\nSo exalt, lift up on high the name of Jesus,\nMagnify, come glorify Christ Jesus the King.\nMajesty, worship His majesty,\nJesus who died, now glorified,\nKing of all kings.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "d65c56c39e10ea4f25e5c7ad214099d2919141b496bb6d9ba83087ad9bb6efab",
+  "created_at": "2026-12-04T02:29:15.428305+00:00",
+  "updated_at": "2026-12-04T02:29:15.428305+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Majesty, worship His majesty,\nUnto Jesus be glory, honour and praise.\nMajesty, kingdom authority,\nFlow from His throne unto His own,\nHis anthem raise.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "So exalt, lift up on high the name of Jesus,\nMagnify, come glorify Christ Jesus the King.\nMajesty, worship His majesty,\nJesus who died, now glorified,\nKing of all kings.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 379,
+        "guid": "26b09dcb-14d6-4cff-ae69-8efd0f6bae94",
+        "attribution": null,
+        "copyright": "Copyright © 1976 Rocksmith Music, USA/Adm. by Kevin Mayhew"
+      },
+      "song_index": 378
+    }
+  }
+}

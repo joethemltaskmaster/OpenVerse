@@ -1,0 +1,139 @@
+{
+  "id": "15dabd09794b54599b0a3828b929999e",
+  "title": "How long",
+  "content_type": "vpc",
+  "text": "How long till we gaze upon Your face,\nGaze upon Your face, gaze upon Your face?\nJesus, we will gaze upon Your face\nIn the morning light.\n\nHow long till You wipe these tears away,\nWipe these tears away, wipe these tears away?\nJesus, You will wipe these tears away\nWhen the morning comes.\n\nYes, I know You will come.\nYes, I know You’ve already won.\nYes, I know my Redeemer lives,\nMy Redeemer lives.\n\nHow long till there’s justice on the earth,\nJustice on the earth, justice on the earth?\nJesus, there’ll be justice on the earth\nWhen You come again.\n\nCome, Lord Jesus!\nWe are desperate for You here.\nCome, Lord Jesus!\nAll creation calling out.\nYeah, yeah, yeah.\n\nHow long till we hear the victory roar,\nHear the victory roar, hear the victory roar?\nJesus, we will hear the victory roar\nWhen this race is run.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "9c0352630c69032f3e0f7859fd8e75379f1cad402ad5d2f4554ade7f65221a12",
+  "created_at": "2026-12-04T02:25:03.061184+00:00",
+  "updated_at": "2026-12-04T02:25:03.061184+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "How long till we gaze upon Your face,\nGaze upon Your face, gaze upon Your face?\nJesus, we will gaze upon Your face\nIn the morning light.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "How long till You wipe these tears away,\nWipe these tears away, wipe these tears away?\nJesus, You will wipe these tears away\nWhen the morning comes.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Yes, I know You will come.\nYes, I know You’ve already won.\nYes, I know my Redeemer lives,\nMy Redeemer lives.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "How long till there’s justice on the earth,\nJustice on the earth, justice on the earth?\nJesus, there’ll be justice on the earth\nWhen You come again.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Come, Lord Jesus!\nWe are desperate for You here.\nCome, Lord Jesus!\nAll creation calling out.\nYeah, yeah, yeah.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "How long till we hear the victory roar,\nHear the victory roar, hear the victory roar?\nJesus, we will hear the victory roar\nWhen this race is run.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 79,
+        "guid": "a458e9ce-a86c-4098-bb63-28ca3cb3e289",
+        "attribution": "Al Gordon",
+        "copyright": "© 2007 Thankyou Music"
+      },
+      "song_index": 78
+    }
+  }
+}

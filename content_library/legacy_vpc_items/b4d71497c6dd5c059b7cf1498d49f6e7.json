@@ -1,0 +1,88 @@
+{
+  "id": "b4d71497c6dd5c059b7cf1498d49f6e7",
+  "title": "From another world",
+  "content_type": "vpc",
+  "text": "From another world,\nOut of the heavens into the earth,\nCame another love,\nA love that we’d never seen or heard;\nYou came and displayed Your love\nBy giving Your all for us.\n\nYou are the high and holy One;\nYou left the glory of Your throne\nAnd You gave Your life away.\nYou are the Lord of everything,\nThe reason for the song I sing,\nYou’re worthy to be praised.\nYou lived and died with arms open wide,\nWith arms open wide.\n\nFrom another time,\nYour will unfolded just like You planned.\nYour Spirit is alive\nAnd living in the hearts of man.\nHow deep Your unfailing love,\nThat You would remain with us.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "47eb800f0711d2b5def55f5b80ad3b444512a7d36da0e51843ff58d8e4a57f57",
+  "created_at": "2026-12-04T02:25:03.061146+00:00",
+  "updated_at": "2026-12-04T02:25:03.061146+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "From another world,\nOut of the heavens into the earth,\nCame another love,\nA love that we’d never seen or heard;\nYou came and displayed Your love\nBy giving Your all for us.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "You are the high and holy One;\nYou left the glory of Your throne\nAnd You gave Your life away.\nYou are the Lord of everything,\nThe reason for the song I sing,\nYou’re worthy to be praised.\nYou lived and died with arms open wide,\nWith arms open wide.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "From another time,\nYour will unfolded just like You planned.\nYour Spirit is alive\nAnd living in the hearts of man.\nHow deep Your unfailing love,\nThat You would remain with us.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 41,
+        "guid": "2ebc60e1-50b9-4177-ac0d-7f3f45631157",
+        "attribution": "Rita Baloche",
+        "copyright": "© 2003 Integrity’s Hosanna! Music/Sardache’ Songs/Adm. by Integrity Music Europe"
+      },
+      "song_index": 40
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id": "32bff4899df35e35842e7902f51242e3",
+  "title": "There is a Redeemer",
+  "content_type": "vpc",
+  "text": "There is a Redeemer,\nJesus, God’s own Son,\nPrecious Lamb of God, Messiah,\nHoly One.\n\nThank You, O my Father,\nFor giving us Your Son,\nAnd leaving Your Spirit till\nThe work on earth is done.\n\nJesus my Redeemer,\nName above all names,\nPrecious Lamb of God, Messiah,\nO for sinners slain.\n\nWhen I stand in glory\nI will see His face,\nAnd there I’ll serve my King forever\nIn that holy place.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "c2fc5fad8f1cea248fba12879576a478368a7cbed2894baf12c3238400797b16",
+  "created_at": "2026-12-04T02:25:03.061291+00:00",
+  "updated_at": "2026-12-04T02:25:03.061291+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "There is a Redeemer,\nJesus, God’s own Son,\nPrecious Lamb of God, Messiah,\nHoly One.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Thank You, O my Father,\nFor giving us Your Son,\nAnd leaving Your Spirit till\nThe work on earth is done.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Jesus my Redeemer,\nName above all names,\nPrecious Lamb of God, Messiah,\nO for sinners slain.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "When I stand in glory\nI will see His face,\nAnd there I’ll serve my King forever\nIn that holy place.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 184,
+        "guid": "e589bb15-7042-40a2-8eeb-98be85131f3f",
+        "attribution": "Melody Green-Sievright",
+        "copyright": "© 1982 Birdwing Music/BMG Songs Inc./Ears To Hear/Small Stone Media BV Holland/Adm. by Song Solutions Daybreak"
+      },
+      "song_index": 185
+    }
+  }
+}

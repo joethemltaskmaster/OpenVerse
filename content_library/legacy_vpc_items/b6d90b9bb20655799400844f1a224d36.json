@@ -1,0 +1,54 @@
+{
+  "id": "b6d90b9bb20655799400844f1a224d36",
+  "title": "His name, His name",
+  "content_type": "vpc",
+  "text": "His name, His name shall be called Wonderful;\nHis name, His name shall be called Counsellor.\nThe mighty God, the everlasting Father,\nThe Prince of Peace through all eternity.\nThe mighty God, the everlasting Father,\nThe Prince of Peace through all eternity.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "4225171737df72cecbf6ea90a8db046da77335615a3de7809b75dacbeb7906a5",
+  "created_at": "2026-12-04T02:25:03.061178+00:00",
+  "updated_at": "2026-12-04T02:25:03.061178+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "His name, His name shall be called Wonderful;\nHis name, His name shall be called Counsellor.\nThe mighty God, the everlasting Father,\nThe Prince of Peace through all eternity.\nThe mighty God, the everlasting Father,\nThe Prince of Peace through all eternity.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 73,
+        "guid": "962d7072-7d52-4251-8dfe-d12e1d2e3961",
+        "attribution": "Author unknown",
+        "copyright": null
+      },
+      "song_index": 72
+    }
+  }
+}

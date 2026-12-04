@@ -1,0 +1,105 @@
+{
+  "id": "88b9d5bed2cd5aa6bf42c40b5e542cd7",
+  "title": "No wind at the window",
+  "content_type": "vpc",
+  "text": "No wind at the window,\nNo knock on the door;\nNo light from the lampstand,\nNo foot on the floor;\nNo dream born of tiredness,\nNo ghost raised by fear:\nJust an angel and a woman\nAnd a voice in her ear.\n\n‘Oh Mary, oh Mary,\nDon’t hide from my face.\nBe glad that you’re favoured\nAnd filled with God’s grace.\nThe time for redeeming\nThe world has begun;\nAnd you are requested\nTo mother God’s Son.’\n\n‘This child must be born\nThat the kingdom might come:\nSalvation for many,\nDestruction for some;\nBoth end and beginning,\nBoth message and sign;\nBoth victor and victim,\nBoth yours and divine.’\n\nNo payment was promised,\nNo promises made;\nNo wedding was dated,\nNo blueprint displayed.\nYet Mary, consenting\nTo what none could guess,\nReplied with conviction,\n‘Tell God, I say yes.’",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "00d7f974f1d30116b8fa750160f314f13b7b64916f449dd5385dbb685cdd0d63",
+  "created_at": "2026-12-04T02:25:03.061242+00:00",
+  "updated_at": "2026-12-04T02:25:03.061242+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "No wind at the window,\nNo knock on the door;\nNo light from the lampstand,\nNo foot on the floor;\nNo dream born of tiredness,\nNo ghost raised by fear:\nJust an angel and a woman\nAnd a voice in her ear.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "‘Oh Mary, oh Mary,\nDon’t hide from my face.\nBe glad that you’re favoured\nAnd filled with God’s grace.\nThe time for redeeming\nThe world has begun;\nAnd you are requested\nTo mother God’s Son.’",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "‘This child must be born\nThat the kingdom might come:\nSalvation for many,\nDestruction for some;\nBoth end and beginning,\nBoth message and sign;\nBoth victor and victim,\nBoth yours and divine.’",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "No payment was promised,\nNo promises made;\nNo wedding was dated,\nNo blueprint displayed.\nYet Mary, consenting\nTo what none could guess,\nReplied with conviction,\n‘Tell God, I say yes.’",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 137,
+        "guid": "d6633994-07ee-4dc5-a516-d791d6eb4b31",
+        "attribution": "John Bell",
+        "copyright": "© 1992 WGRG, Iona Community"
+      },
+      "song_index": 136
+    }
+  }
+}

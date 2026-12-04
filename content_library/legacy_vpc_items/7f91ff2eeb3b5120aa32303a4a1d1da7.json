@@ -1,0 +1,71 @@
+{
+  "id": "7f91ff2eeb3b5120aa32303a4a1d1da7",
+  "title": "God of all comfort",
+  "content_type": "vpc",
+  "text": "God of all comfort,\nGod of all grace,\nOh, we have come to seek You,\nWe have come to seek Your face.\n\nBecause You have called us,\nWe’re gathered in this place.\nOh, we have come to seek You,\nWe have come to seek Your face.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "8040bea04bfde53143a2aa85b4b6352c40f46976dd5808c66e2553522dc5b0ec",
+  "created_at": "2026-12-04T02:29:15.428062+00:00",
+  "updated_at": "2026-12-04T02:29:15.428062+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "God of all comfort,\nGod of all grace,\nOh, we have come to seek You,\nWe have come to seek Your face.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Because You have called us,\nWe’re gathered in this place.\nOh, we have come to seek You,\nWe have come to seek Your face.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 136,
+        "guid": "951f907e-336d-4e85-9a79-f094f07c51e4",
+        "attribution": null,
+        "copyright": "Copyright © 1988 Mercy/Vineyard Publishing/Adm. Song Solutions CopyCare"
+      },
+      "song_index": 135
+    }
+  }
+}

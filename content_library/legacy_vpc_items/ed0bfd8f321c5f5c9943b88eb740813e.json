@@ -1,0 +1,105 @@
+{
+  "id": "ed0bfd8f321c5f5c9943b88eb740813e",
+  "title": "Glorious things of Thee are spoken",
+  "content_type": "vpc",
+  "text": "Glorious things of Thee are spoken,\nZion, city of our God!\nHe whose word cannot be broken\nFormed thee for His own abode.\nOn the Rock of Ages founded,\nWhat can shake thy sure repose?\nWith salvation’s walls surrounded,\nThou mayest smile at all thy foes.\n\nSee! The streams of living waters,\nSpringing from eternal love,\nWell supply thy sons and daughters,\nAnd all fear of want remove;\nWho can faint, whilst such a river\nEver flows their thirst to assuage?\nGrace which, like the Lord, the Giver,\nNever fails from age to age.\n\nRound each habitation hovering,\nSee the cloud and fire appear!\nFor a glory and a covering,\nShowing that the Lord is near.\nHe who gives them daily manna,\nHe who listens when they cry:\nLet Him hear the loud hosanna\nRising to His throne on high.\n\nSaviour, if of Zion’s city\nI, through grace, a member am,\nLet the world deride or pity,\nI will glory in Thy name.\nFading is the worldling’s pleasure,\nAll his boasted pomp and show,\nSolid joys and lasting treasure\nNone but Zion’s children know.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "31b3f2502f3c8d2346845cd2ae0eedec0d1607afdc47c8ce61a749d4759e8677",
+  "created_at": "2026-12-04T02:29:15.428053+00:00",
+  "updated_at": "2026-12-04T02:29:15.428053+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Glorious things of Thee are spoken,\nZion, city of our God!\nHe whose word cannot be broken\nFormed thee for His own abode.\nOn the Rock of Ages founded,\nWhat can shake thy sure repose?\nWith salvation’s walls surrounded,\nThou mayest smile at all thy foes.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "See! The streams of living waters,\nSpringing from eternal love,\nWell supply thy sons and daughters,\nAnd all fear of want remove;\nWho can faint, whilst such a river\nEver flows their thirst to assuage?\nGrace which, like the Lord, the Giver,\nNever fails from age to age.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Round each habitation hovering,\nSee the cloud and fire appear!\nFor a glory and a covering,\nShowing that the Lord is near.\nHe who gives them daily manna,\nHe who listens when they cry:\nLet Him hear the loud hosanna\nRising to His throne on high.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Saviour, if of Zion’s city\nI, through grace, a member am,\nLet the world deride or pity,\nI will glory in Thy name.\nFading is the worldling’s pleasure,\nAll his boasted pomp and show,\nSolid joys and lasting treasure\nNone but Zion’s children know.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 127,
+        "guid": "8b5e93ba-e953-44bd-90dc-6d9b3be589ef",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 126
+    }
+  }
+}

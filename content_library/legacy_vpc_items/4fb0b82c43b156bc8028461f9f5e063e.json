@@ -1,0 +1,88 @@
+{
+  "id": "4fb0b82c43b156bc8028461f9f5e063e",
+  "title": "River, wash over me",
+  "content_type": "vpc",
+  "text": "River, wash over me,\nCleanse me and make me new.\nBathe me, refresh me and fill me anew,\nRiver wash over me.\n\nSpirit, watch over me,\nLead me to Jesus’ feet.\nCause me to worship and fill me anew,\nSpirit, watch over me.\n\nJesus, rule over me,\nReign over all my heart.\nTeach me to praise You and fill me anew,\nJesus, rule over me.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "b45668c0c79d993c573121547eb4e014653d082a62c009ea52ae603f8b0a3532",
+  "created_at": "2026-12-04T02:29:15.428413+00:00",
+  "updated_at": "2026-12-04T02:29:15.428413+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "River, wash over me,\nCleanse me and make me new.\nBathe me, refresh me and fill me anew,\nRiver wash over me.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Spirit, watch over me,\nLead me to Jesus’ feet.\nCause me to worship and fill me anew,\nSpirit, watch over me.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Jesus, rule over me,\nReign over all my heart.\nTeach me to praise You and fill me anew,\nJesus, rule over me.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 487,
+        "guid": "969e8e91-e3fd-4fdd-8e48-0a2feedb8f7e",
+        "attribution": null,
+        "copyright": "Copyright © 1980 Thankyou Music"
+      },
+      "song_index": 486
+    }
+  }
+}

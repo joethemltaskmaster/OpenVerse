@@ -1,0 +1,105 @@
+{
+  "id": "88848bcd417f5d96a2821e6658c46474",
+  "title": "O come and join the dance",
+  "content_type": "vpc",
+  "text": "O come and join the dance\nThat all began so long ago,\nWhen Christ the Lord was born in Bethlehem.\nThrough all the years of darkness\nStill the dance goes on and on,\nOh, take my hand and come and join the song.\n\nRejoice! Rejoice!\nRejoice! Rejoice!\nO lift your voice and sing,\nAnd open up your heart to welcome Him.\nRejoice! Rejoice!\nRejoice! Rejoice!\nAnd welcome now your King,\nFor Christ the Lord was born in Bethlehem.\n\nCome shed your heavy load\nAnd dance your worries all away,\nFor Christ the Lord was born in Bethlehem.\nHe came to break the power of sin\nAnd turn your night to day,\nOh, take my hand and come and join the song.\n\nLet laughter ring and angels sing\nAnd joy be all around,\nFor Christ the Lord was born in Bethlehem.\nAnd if you seek with all your heart\nHe surely can be found,\nOh, take my hand and come and join the song.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "36ba2b6cb0eba32a9a21436cf841f66f84cfb066d41da0dc5e93421f14d93243",
+  "created_at": "2026-12-04T02:25:03.061246+00:00",
+  "updated_at": "2026-12-04T02:25:03.061246+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "O come and join the dance\nThat all began so long ago,\nWhen Christ the Lord was born in Bethlehem.\nThrough all the years of darkness\nStill the dance goes on and on,\nOh, take my hand and come and join the song.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Rejoice! Rejoice!\nRejoice! Rejoice!\nO lift your voice and sing,\nAnd open up your heart to welcome Him.\nRejoice! Rejoice!\nRejoice! Rejoice!\nAnd welcome now your King,\nFor Christ the Lord was born in Bethlehem.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Come shed your heavy load\nAnd dance your worries all away,\nFor Christ the Lord was born in Bethlehem.\nHe came to break the power of sin\nAnd turn your night to day,\nOh, take my hand and come and join the song.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Let laughter ring and angels sing\nAnd joy be all around,\nFor Christ the Lord was born in Bethlehem.\nAnd if you seek with all your heart\nHe surely can be found,\nOh, take my hand and come and join the song.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 141,
+        "guid": "02411804-eba5-49c0-ac42-1b5919a04903",
+        "attribution": "Graham Kendrick",
+        "copyright": "© 1988 Make Way Music"
+      },
+      "song_index": 140
+    }
+  }
+}

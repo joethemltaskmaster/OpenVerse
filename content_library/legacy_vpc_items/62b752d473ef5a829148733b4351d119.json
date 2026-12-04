@@ -1,0 +1,71 @@
+{
+  "id": "62b752d473ef5a829148733b4351d119",
+  "title": "You are the King of glory",
+  "content_type": "vpc",
+  "text": "You are the King of glory,\nYou are the Prince of Peace;\nYou are the Lord of heaven and earth,\nYou’re the Sun of righteousness.\nAngels bow down before You,\nWorship and adore, for\nYou have the words of eternal life,\nYou are Jesus Christ the Lord.\n\nHosanna to the Son of David!\nHosanna to the King of kings!\nGlory in the highest heaven,\nFor Jesus the Messiah reigns.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "c67ac18ed24d75352b0b5fcd749c6bddd6d9c3b8a0e57ad8044bd6492ab2ecbc",
+  "created_at": "2026-12-04T02:29:15.428553+00:00",
+  "updated_at": "2026-12-04T02:29:15.428553+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "You are the King of glory,\nYou are the Prince of Peace;\nYou are the Lord of heaven and earth,\nYou’re the Sun of righteousness.\nAngels bow down before You,\nWorship and adore, for\nYou have the words of eternal life,\nYou are Jesus Christ the Lord.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Hosanna to the Son of David!\nHosanna to the King of kings!\nGlory in the highest heaven,\nFor Jesus the Messiah reigns.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 627,
+        "guid": "cf917d7a-5b77-4199-9c12-ef834eda414d",
+        "attribution": null,
+        "copyright": "Copyright © 1978 Authentic Publishing/Adm. by Kingswaysongs"
+      },
+      "song_index": 626
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "2bc6d6f689555d6a86a8bc4655aa829a",
+  "title": "Who is like unto Thee",
+  "content_type": "vpc",
+  "text": "Who is like unto Thee,\nO Lord, amongst gods?\nWho is like unto Thee, glorious in holiness,\nFearful in praises, doing wonders?\nWho is like unto Thee?",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "8fa0d10a9806ebc6cbc3d0bbeb9e0ffa7157d2d7a684fb1ac6fe065698de9813",
+  "created_at": "2026-12-04T02:29:15.428532+00:00",
+  "updated_at": "2026-12-04T02:29:15.428532+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Who is like unto Thee,\nO Lord, amongst gods?\nWho is like unto Thee, glorious in holiness,\nFearful in praises, doing wonders?\nWho is like unto Thee?",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 606,
+        "guid": "0b71e15b-211c-428b-9934-e3731f701c28",
+        "attribution": null,
+        "copyright": "Copyright © 1975 Integrity’s Hosanna! Music./Adm. Integrity Music Europe"
+      },
+      "song_index": 605
+    }
+  }
+}

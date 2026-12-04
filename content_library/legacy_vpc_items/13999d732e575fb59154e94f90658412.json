@@ -1,0 +1,122 @@
+{
+  "id": "13999d732e575fb59154e94f90658412",
+  "title": "The church’s one foundation",
+  "content_type": "vpc",
+  "text": "The church’s one foundation\nIs Jesus Christ, her Lord;\nShe is His new creation\nBy water and the word;\nFrom heaven He came and sought her\nTo be His holy bride,\nWith His own blood He bought her,\nAnd for her life He died.\n\nElect from every nation,\nYet one o’er all the earth,\nHer charter of salvation—\nOne Lord, one faith, one birth;\nOne holy name she blesses,\nPartakes one holy food,\nAnd to one hope she presses\nWith every grace endued.\n\nThough with a scornful wonder\nMen see her sore oppressed,\nBy schisms rent asunder,\nBy heresies distressed,\nYet saints their watch are keeping,\nTheir cry goes up, ‘How long?’\nAnd soon the night of weeping\nShall be the morn of song.\n\n’Mid toil, and tribulation,\nAnd tumult of her war,\nShe waits the consummation\nOf peace forever more;\nTill with the vision glorious\nHer longing eyes are blessed,\nAnd the great church victorious\nShall be the church at rest.\n\nYet she on earth hath union\nWith God the Three in One,\nAnd mystic sweet communion\nWith those whose rest is won:\nO happy ones and holy!\nLord, give us grace that we,\nLike them, the meek and lowly,\nOn high may dwell with Thee.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "ddf4f3ae85da10cc556e4ec90328887961c19e2686af38108f2ca6541f79d769",
+  "created_at": "2026-12-04T02:29:15.428451+00:00",
+  "updated_at": "2026-12-04T02:29:15.428451+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "The church’s one foundation\nIs Jesus Christ, her Lord;\nShe is His new creation\nBy water and the word;\nFrom heaven He came and sought her\nTo be His holy bride,\nWith His own blood He bought her,\nAnd for her life He died.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Elect from every nation,\nYet one o’er all the earth,\nHer charter of salvation—\nOne Lord, one faith, one birth;\nOne holy name she blesses,\nPartakes one holy food,\nAnd to one hope she presses\nWith every grace endued.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Though with a scornful wonder\nMen see her sore oppressed,\nBy schisms rent asunder,\nBy heresies distressed,\nYet saints their watch are keeping,\nTheir cry goes up, ‘How long?’\nAnd soon the night of weeping\nShall be the morn of song.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "’Mid toil, and tribulation,\nAnd tumult of her war,\nShe waits the consummation\nOf peace forever more;\nTill with the vision glorious\nHer longing eyes are blessed,\nAnd the great church victorious\nShall be the church at rest.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Yet she on earth hath union\nWith God the Three in One,\nAnd mystic sweet communion\nWith those whose rest is won:\nO happy ones and holy!\nLord, give us grace that we,\nLike them, the meek and lowly,\nOn high may dwell with Thee.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 525,
+        "guid": "673d23cd-ba1c-4749-9562-ad323a934aa0",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 524
+    }
+  }
+}

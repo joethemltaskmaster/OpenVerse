@@ -1,0 +1,122 @@
+{
+  "id": "363a2ac8619658649e79594fcb9b68d7",
+  "title": "El-Shaddai",
+  "content_type": "vpc",
+  "text": "El-Shaddai, El-Shaddai,\nEl-Elyon na Adonai,\nAge to age You’re still the same\nBy the power of the Name.\nEl-Shaddai, El-Shaddai,\nErkamka na Adonai,\nWe will praise and lift You high.\nEl-Shaddai.\n\nThrough Your love and through the ram\nYou saved the son of Abraham;\nThrough the power of Your hand,\nTurned the sea into dry land.\nTo the outcast on her knees\nYou were the God who really sees,\nAnd by Your might You set Your children free.\n\nEl-Shaddai, El-Shaddai,\nEl-Elyon na Adonai,\nAge to age You’re still the same\nBy the power of the Name.\nEl-Shaddai, El-Shaddai,\nErkamka na Adonai,\nWe will praise and lift You high.\nEl-Shaddai.\n\nThrough the years You made it clear\nThat the time of Christ was near,\nThough the people couldn’t see\nWhat Messiah ought to be.\nThough Your word contained the plan,\nThey just could not understand\nYour most awesome work was done\nThrough the frailty of Your Son.\n\nEl-Shaddai, El-Shaddai,\nEl-Elyon na Adonai,\nAge to age You’re still the same\nBy the power of the Name.\nEl-Shaddai, El-Shaddai,\nErkamka na Adonai,\nWe will praise and lift You high.\nEl-Shaddai.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "6e1a49bd6588bbd730c14045ac53296bf3308c3bb260039f674eea655d1d2662",
+  "created_at": "2026-12-04T02:29:15.428008+00:00",
+  "updated_at": "2026-12-04T02:29:15.428008+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "El-Shaddai, El-Shaddai,\nEl-Elyon na Adonai,\nAge to age You’re still the same\nBy the power of the Name.\nEl-Shaddai, El-Shaddai,\nErkamka na Adonai,\nWe will praise and lift You high.\nEl-Shaddai.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Through Your love and through the ram\nYou saved the son of Abraham;\nThrough the power of Your hand,\nTurned the sea into dry land.\nTo the outcast on her knees\nYou were the God who really sees,\nAnd by Your might You set Your children free.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "El-Shaddai, El-Shaddai,\nEl-Elyon na Adonai,\nAge to age You’re still the same\nBy the power of the Name.\nEl-Shaddai, El-Shaddai,\nErkamka na Adonai,\nWe will praise and lift You high.\nEl-Shaddai.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Through the years You made it clear\nThat the time of Christ was near,\nThough the people couldn’t see\nWhat Messiah ought to be.\nThough Your word contained the plan,\nThey just could not understand\nYour most awesome work was done\nThrough the frailty of Your Son.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "El-Shaddai, El-Shaddai,\nEl-Elyon na Adonai,\nAge to age You’re still the same\nBy the power of the Name.\nEl-Shaddai, El-Shaddai,\nErkamka na Adonai,\nWe will praise and lift You high.\nEl-Shaddai.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 82,
+        "guid": "4b4d130a-a5f9-4bb1-b537-2c516e0126de",
+        "attribution": null,
+        "copyright": "Copyright © 1981, 1982 Mole End Music/ Adm. by Song Solutions CopyCare"
+      },
+      "song_index": 81
+    }
+  }
+}

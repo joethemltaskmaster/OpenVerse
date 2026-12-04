@@ -1,0 +1,54 @@
+{
+  "id": "00c4e470746d50e1822602a5b1416c9e",
+  "title": "O Lord, give me an undivided heart",
+  "content_type": "vpc",
+  "text": "O Lord, give me an undivided heart\nTo follow You.\nO Lord, give me an undiminished love,\nTo see what You see, to do what You do,\nO Lord, give me an undivided heart.\nO Lord, give me an unrelenting mind\nTo seek Your face.\nO Lord, give me an undefeated faith,\nTo see victory in all that I do,\nTo worship in spirit and truth.\nTo see less of me, and much more of You,\nO Lord, give me an undivided heart.\nO Lord, give me an undivided heart.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "c810a4e8c1a200bbf606d340c17e1ac0ff764310d620711352a9736338ec8155",
+  "created_at": "2026-12-04T02:29:15.428347+00:00",
+  "updated_at": "2026-12-04T02:29:15.428347+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "O Lord, give me an undivided heart\nTo follow You.\nO Lord, give me an undiminished love,\nTo see what You see, to do what You do,\nO Lord, give me an undivided heart.\nO Lord, give me an unrelenting mind\nTo seek Your face.\nO Lord, give me an undefeated faith,\nTo see victory in all that I do,\nTo worship in spirit and truth.\nTo see less of me, and much more of You,\nO Lord, give me an undivided heart.\nO Lord, give me an undivided heart.",
+      "level": 0,
+      "line_count": 13,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 421,
+        "guid": "64024b62-416c-4f3d-a571-e3d011fb70fa",
+        "attribution": null,
+        "copyright": "Copyright © 1990 Thankyou Music"
+      },
+      "song_index": 420
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "cb0cb9f08a095a1dbb783c6284259550",
+  "title": "I worship You, Almighty God",
+  "content_type": "vpc",
+  "text": "I worship You, Almighty God,\nThere is none like You.\nI worship You, O Prince of Peace,\nThat is what I love to do.\nI give You praise,\nFor You are my righteousness.\nI worship You, Almighty God,\nThere is none like You.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "5d30faca28bcb95a7c55199a32d4f966e50fb3350a2588cc9a08b2cf95c0fff2",
+  "created_at": "2026-12-04T02:29:15.428208+00:00",
+  "updated_at": "2026-12-04T02:29:15.428208+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "I worship You, Almighty God,\nThere is none like You.\nI worship You, O Prince of Peace,\nThat is what I love to do.\nI give You praise,\nFor You are my righteousness.\nI worship You, Almighty God,\nThere is none like You.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 282,
+        "guid": "92eb41e8-388a-4dfc-ab35-d6302ef3e65a",
+        "attribution": null,
+        "copyright": "Copyright © 1986 Integrity’s Hosanna! Music./Adm. Integrity Music Europe"
+      },
+      "song_index": 281
+    }
+  }
+}

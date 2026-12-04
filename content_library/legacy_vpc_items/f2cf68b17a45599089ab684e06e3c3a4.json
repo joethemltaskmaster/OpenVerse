@@ -1,0 +1,105 @@
+{
+  "id": "f2cf68b17a45599089ab684e06e3c3a4",
+  "title": "An army of ordinary people",
+  "content_type": "vpc",
+  "text": "An army of ordinary people,\nA kingdom where love is the key,\nA city, a light to the nations,\nHeirs to the promise are we.\nA people whose life is in Jesus,\nA nation together we stand.\nOnly through grace are we worthy,\nInheritors of the land.\n\nA new day is dawning,\nA new age to come,\nWhen the children of promise\nShall flow together as one.\nA truth long neglected,\nBut the time has now come\nWhen the children of promise\nShall flow together as one.\n\nA people without recognition,\nBut with Him a destiny sealed,\nCalled to a heavenly vision,\nHis purpose shall be fulfilled.\nCome, let us stand strong together,\nAbandon ourselves to the King,\nHis love shall be ours forever,\nThis victory song we shall sing.\n\nA new day is dawning,\nA new age to come,\nWhen the children of promise\nShall flow together as one.\nA truth long neglected,\nBut the time has now come\nWhen the children of promise\nShall flow together as one.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "cd8e844e9be364608a19ec3ddc3e7981d6554a1380f110847081bba7db31b9e4",
+  "created_at": "2026-12-04T02:29:15.427946+00:00",
+  "updated_at": "2026-12-04T02:29:15.427946+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "An army of ordinary people,\nA kingdom where love is the key,\nA city, a light to the nations,\nHeirs to the promise are we.\nA people whose life is in Jesus,\nA nation together we stand.\nOnly through grace are we worthy,\nInheritors of the land.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "A new day is dawning,\nA new age to come,\nWhen the children of promise\nShall flow together as one.\nA truth long neglected,\nBut the time has now come\nWhen the children of promise\nShall flow together as one.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "A people without recognition,\nBut with Him a destiny sealed,\nCalled to a heavenly vision,\nHis purpose shall be fulfilled.\nCome, let us stand strong together,\nAbandon ourselves to the King,\nHis love shall be ours forever,\nThis victory song we shall sing.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "A new day is dawning,\nA new age to come,\nWhen the children of promise\nShall flow together as one.\nA truth long neglected,\nBut the time has now come\nWhen the children of promise\nShall flow together as one.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 20,
+        "guid": "6af7c75a-582c-491d-8fe5-88c048898217",
+        "attribution": null,
+        "copyright": "Copyright © 1983 Thankyou Music"
+      },
+      "song_index": 19
+    }
+  }
+}

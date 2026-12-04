@@ -1,0 +1,54 @@
+{
+  "id": "c3bf4093cd935cbca6497efaa2ebcd82",
+  "title": "Bring a psalm",
+  "content_type": "vpc",
+  "text": "Bring a psalm to the Lord,\nFrom the Spirit and from His word.\nLift your voice and rejoice,\nFor our God is a mighty King,\nSo come and clap your hands,\nRaise a shout, as we stand before the Lord,\nFor the Lord is He who has the power to free,\nWho by His mighty arm gives strength and victory.\nSo as we hail the King\nThen let His praises ring,\nAnd bring a psalm of joy before the Lord.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "18a98bb9593d15225072fb3a6e5ade87f3b20e1ec79986ff9984cb0f12d604f0",
+  "created_at": "2026-12-04T02:29:15.427978+00:00",
+  "updated_at": "2026-12-04T02:29:15.427978+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Bring a psalm to the Lord,\nFrom the Spirit and from His word.\nLift your voice and rejoice,\nFor our God is a mighty King,\nSo come and clap your hands,\nRaise a shout, as we stand before the Lord,\nFor the Lord is He who has the power to free,\nWho by His mighty arm gives strength and victory.\nSo as we hail the King\nThen let His praises ring,\nAnd bring a psalm of joy before the Lord.",
+      "level": 0,
+      "line_count": 11,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 52,
+        "guid": "e07b6c67-f8c8-4875-b2e9-171828ee43e3",
+        "attribution": null,
+        "copyright": "Copyright © 1979 Scripture in Song/Adm. Maranatha Music/Unisong"
+      },
+      "song_index": 51
+    }
+  }
+}

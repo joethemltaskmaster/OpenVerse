@@ -1,0 +1,88 @@
+{
+  "id": "0d5edc20fbda5adfae20463fc3beb5c8",
+  "title": "Father, we love You",
+  "content_type": "vpc",
+  "text": "Father, we love You,\nWe worship and adore You,\nGlorify Your name in all the earth.\nGlorify Your name,\nGlorify Your name,\nGlorify Your name in all the earth.\n\nJesus, we love You … (etc.)\n\nSpirit, we love You … (etc.)",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "f64dc19c21aa3991b25e8bbce569b23e355cdba0af1cedc596429605689b4180",
+  "created_at": "2026-12-04T02:29:15.428028+00:00",
+  "updated_at": "2026-12-04T02:29:15.428028+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Father, we love You,\nWe worship and adore You,\nGlorify Your name in all the earth.\nGlorify Your name,\nGlorify Your name,\nGlorify Your name in all the earth.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Jesus, we love You … (etc.)",
+      "level": 0,
+      "line_count": 1,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Spirit, we love You … (etc.)",
+      "level": 0,
+      "line_count": 1,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 102,
+        "guid": "cf8f79f9-7c36-4fdf-a27e-04c4f631622f",
+        "attribution": null,
+        "copyright": "Copyright © 1976 CCCM Music/Maranatha! Music/ Adm. Maranatha Music/Unisong"
+      },
+      "song_index": 101
+    }
+  }
+}

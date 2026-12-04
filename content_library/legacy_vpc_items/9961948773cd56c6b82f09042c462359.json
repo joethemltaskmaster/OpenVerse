@@ -1,0 +1,190 @@
+{
+  "id": "9961948773cd56c6b82f09042c462359",
+  "title": "Broken for me",
+  "content_type": "vpc",
+  "text": "Broken for me, broken for you,\nThe body of Jesus, broken for you.\n\nHe offered His body, He poured out His soul;\nJesus was broken, that we might be whole:\n\nBroken for me, broken for you,\nThe body of Jesus, broken for you.\n\nCome to My table and with Me dine;\nEat of My bread and drink of My wine.\n\nBroken for me, broken for you,\nThe body of Jesus, broken for you.\n\nThis is My body given for you;\nEat it remembering I died for you.\n\nBroken for me, broken for you,\nThe body of Jesus, broken for you.\n\nThis is My blood I shed for you;\nFor your forgiveness, making you new.\n\nBroken for me, broken for you,\nThe body of Jesus, broken for you.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "3fa4c6cc3a0a9e3b42c8b3d94e591a8293942d3e5b24689fb8c71442f63151ff",
+  "created_at": "2026-12-04T02:29:15.427979+00:00",
+  "updated_at": "2026-12-04T02:29:15.427979+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He offered His body, He poured out His soul;\nJesus was broken, that we might be whole:",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Come to My table and with Me dine;\nEat of My bread and drink of My wine.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "This is My body given for you;\nEat it remembering I died for you.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "This is My blood I shed for you;\nFor your forgiveness, making you new.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 7,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 7,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 8,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 8,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 53,
+        "guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+        "attribution": null,
+        "copyright": "Copyright © 1978 Sovereign Music UK"
+      },
+      "song_index": 52
+    }
+  }
+}

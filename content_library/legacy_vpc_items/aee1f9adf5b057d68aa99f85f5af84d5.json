@@ -1,0 +1,122 @@
+{
+  "id": "aee1f9adf5b057d68aa99f85f5af84d5",
+  "title": "When morning gilds the skies",
+  "content_type": "vpc",
+  "text": "When morning gilds the skies\nMy heart awaking cries:\n‘May Jesus Christ be praised!’\nAlike at work and prayer\nTo Jesus I repair:\n‘May Jesus Christ be praised!’\n\nDoes sadness fill my mind?\nA solace here I find:\n‘May Jesus Christ be praised!’\nWhen evil thoughts molest,\nWith this I shield my breast:\n‘May Jesus Christ be praised!’\n\nTo God, the Word, on high\nThe hosts of angels cry:\n‘May Jesus Christ be praised!’\nLet mortals, too, upraise\nTheir voice in hymns of praise:\n‘May Jesus Christ be praised!’\n\nLet earth’s wide circle round\nIn joyful notes resound:\n‘May Jesus Christ be praised!’\nLet air, and sea, and sky,\nFrom depth to height, reply:\n‘May Jesus Christ be praised!’\n\nBe this while life is mine\nMy canticle divine:\n‘May Jesus Christ be praised!’\nBe this the eternal song,\nThrough all the ages long:\n‘May Jesus Christ be praised!’",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "ebb8a762dc637f8bf493c35b60bbac20475bf8bb5137fc73f806ceaf3cb9bdd2",
+  "created_at": "2026-12-04T02:29:15.428523+00:00",
+  "updated_at": "2026-12-04T02:29:15.428523+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "When morning gilds the skies\nMy heart awaking cries:\n‘May Jesus Christ be praised!’\nAlike at work and prayer\nTo Jesus I repair:\n‘May Jesus Christ be praised!’",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Does sadness fill my mind?\nA solace here I find:\n‘May Jesus Christ be praised!’\nWhen evil thoughts molest,\nWith this I shield my breast:\n‘May Jesus Christ be praised!’",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "To God, the Word, on high\nThe hosts of angels cry:\n‘May Jesus Christ be praised!’\nLet mortals, too, upraise\nTheir voice in hymns of praise:\n‘May Jesus Christ be praised!’",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Let earth’s wide circle round\nIn joyful notes resound:\n‘May Jesus Christ be praised!’\nLet air, and sea, and sky,\nFrom depth to height, reply:\n‘May Jesus Christ be praised!’",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Be this while life is mine\nMy canticle divine:\n‘May Jesus Christ be praised!’\nBe this the eternal song,\nThrough all the ages long:\n‘May Jesus Christ be praised!’",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 597,
+        "guid": "70fc8b5f-e981-4ffa-b3f2-c2c4fef7fa1c",
+        "attribution": null,
+        "copyright": "Tr. Edward Caswall (1814–78)"
+      },
+      "song_index": 596
+    }
+  }
+}

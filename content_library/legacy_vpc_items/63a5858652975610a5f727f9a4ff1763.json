@@ -1,0 +1,71 @@
+{
+  "id": "63a5858652975610a5f727f9a4ff1763",
+  "title": "You are beautiful",
+  "content_type": "vpc",
+  "text": "You are beautiful beyond description,\nToo marvellous for words,\nToo wonderful for comprehension,\nLike nothing ever seen or heard.\nWho can grasp Your infinite wisdom?\nWho can fathom the depth of Your love?\nYou are beautiful beyond description,\nMajesty, enthroned above.\n\nAnd I stand, I stand in awe of You.\nI stand, I stand in awe of You.\nHoly God, to whom all praise is due,\nI stand in awe of You.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "097781b76c117d4d43d365b8e28d22f9f45d6a4d1971536f2acfb19420cc7e4e",
+  "created_at": "2026-12-04T02:29:15.428547+00:00",
+  "updated_at": "2026-12-04T02:29:15.428547+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "You are beautiful beyond description,\nToo marvellous for words,\nToo wonderful for comprehension,\nLike nothing ever seen or heard.\nWho can grasp Your infinite wisdom?\nWho can fathom the depth of Your love?\nYou are beautiful beyond description,\nMajesty, enthroned above.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "And I stand, I stand in awe of You.\nI stand, I stand in awe of You.\nHoly God, to whom all praise is due,\nI stand in awe of You.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 621,
+        "guid": "fca915e5-fd14-4167-b21e-76c688443212",
+        "attribution": null,
+        "copyright": "Copyright © 1987 Sovereign Grace Praise/ Adm. by Song Solutions CopyCare"
+      },
+      "song_index": 620
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "13d283c2491358fc97d6f5053b20f08e",
+  "title": "I will speak out",
+  "content_type": "vpc",
+  "text": "I will speak out for those who have no voices,\nI will stand up for the rights of all the oppressed;\nI will speak truth and justice,\nI’ll defend the poor and the needy,\nI will lift up the weak in Jesus’ name.\n\nI will speak out for those who have no choices,\nI will cry out for those who live without love;\nI will show God’s compassion\nTo the crushed and broken in spirit,\nI will lift up the weak in Jesus’ name.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "27aba104bee89cdc9c3b498093c8fe26c30cb299d0fa6161feb4126322eb3a72",
+  "created_at": "2026-12-04T02:29:15.428206+00:00",
+  "updated_at": "2026-12-04T02:29:15.428206+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "I will speak out for those who have no voices,\nI will stand up for the rights of all the oppressed;\nI will speak truth and justice,\nI’ll defend the poor and the needy,\nI will lift up the weak in Jesus’ name.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I will speak out for those who have no choices,\nI will cry out for those who live without love;\nI will show God’s compassion\nTo the crushed and broken in spirit,\nI will lift up the weak in Jesus’ name.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 280,
+        "guid": "9a4739c2-9fe2-4bab-911e-bc59c56d811d",
+        "attribution": null,
+        "copyright": "Steve Bassett\r\nCopyright © 1990 Authentic Publishing/Adm. by Kingswaysongs"
+      },
+      "song_index": 279
+    }
+  }
+}

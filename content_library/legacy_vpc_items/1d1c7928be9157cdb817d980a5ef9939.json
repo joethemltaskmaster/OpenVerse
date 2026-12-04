@@ -1,0 +1,139 @@
+{
+  "id": "1d1c7928be9157cdb817d980a5ef9939",
+  "title": "Once, in royal David’s city",
+  "content_type": "vpc",
+  "text": "Once, in royal David’s city,\nStood a lowly cattle shed,\nWhere a mother laid her baby\nIn a manger for His bed.\nMary was that mother mild,\nJesus Christ, her little child.\n\nHe came down to earth from heaven,\nWho is God and Lord of all,\nAnd His shelter was a stable,\nAnd His cradle was a stall:\nWith the poor and meek and lowly\nLived on earth our Saviour holy.\n\nAnd through all His wondrous childhood\nHe would honour and obey,\nLove and watch the lowly mother\nIn whose gentle arms He lay.\nChristian children all should be\nMild, obedient, good as He.\n\nFor He is our childhood’s pattern:\nDay by day like us He grew;\nHe was little, weak and helpless;\nTears and smiles like us He knew:\nAnd He feeleth for our sadness,\nAnd He shareth in our gladness.\n\nAnd our eyes at last shall see Him\nThrough His own redeeming love;\nFor that child, so dear and gentle,\nIs our Lord in heaven above;\nAnd He leads His children on\nTo the place where He is gone.\n\nNot in that poor lowly stable,\nWith the oxen standing by,\nWe shall see Him, but in heaven,\nSet at God’s right hand on high;\nWhen like stars His children crowned,\nAll in white shall wait around.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "d83d2670b1d1dc580dfd2b4b18431f6ee484057d636b62b5fd28bd529e2029a8",
+  "created_at": "2026-12-04T02:29:15.428364+00:00",
+  "updated_at": "2026-12-04T02:29:15.428364+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Once, in royal David’s city,\nStood a lowly cattle shed,\nWhere a mother laid her baby\nIn a manger for His bed.\nMary was that mother mild,\nJesus Christ, her little child.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He came down to earth from heaven,\nWho is God and Lord of all,\nAnd His shelter was a stable,\nAnd His cradle was a stall:\nWith the poor and meek and lowly\nLived on earth our Saviour holy.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "And through all His wondrous childhood\nHe would honour and obey,\nLove and watch the lowly mother\nIn whose gentle arms He lay.\nChristian children all should be\nMild, obedient, good as He.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "For He is our childhood’s pattern:\nDay by day like us He grew;\nHe was little, weak and helpless;\nTears and smiles like us He knew:\nAnd He feeleth for our sadness,\nAnd He shareth in our gladness.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "And our eyes at last shall see Him\nThrough His own redeeming love;\nFor that child, so dear and gentle,\nIs our Lord in heaven above;\nAnd He leads His children on\nTo the place where He is gone.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Not in that poor lowly stable,\nWith the oxen standing by,\nWe shall see Him, but in heaven,\nSet at God’s right hand on high;\nWhen like stars His children crowned,\nAll in white shall wait around.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 6,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 438,
+        "guid": "16ab7dac-2ef4-4622-9ded-c24b57ecd463",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 437
+    }
+  }
+}

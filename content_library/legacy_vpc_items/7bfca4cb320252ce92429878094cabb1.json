@@ -1,0 +1,105 @@
+{
+  "id": "7bfca4cb320252ce92429878094cabb1",
+  "title": "He walked where I walk",
+  "content_type": "vpc",
+  "text": "He walked where I walk, (echo)\nHe stood where I stand, (echo)\nHe felt what I feel, (echo)\nHe understands. (echo)\nHe knows my frailty, (echo)\nShared my humanity, (echo)\nTempted in every way, (echo)\nYet without sin. (echo)\n\nGod with us, so close to us. (all)\nGod with us, Immanuel!\n(Repeat)\n\nOne of a hated race, (echo)\nStung by the prejudice, (echo)\nSuffering injustice, (echo)\nYet He forgives. (echo)\nWept for my wasted years, (echo)\nPaid for my wickedness, (echo)\nHe died in my place (echo)\nThat I might live. (echo)\n\nGod with us, so close to us. (all)\nGod with us, Immanuel!\n(Repeat)",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "6528cbae977f39df8ec841accb6f2c2d826e8744c3297fa8ce9d94d0376f6c70",
+  "created_at": "2026-12-04T02:29:15.428098+00:00",
+  "updated_at": "2026-12-04T02:29:15.428098+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "He walked where I walk, (echo)\nHe stood where I stand, (echo)\nHe felt what I feel, (echo)\nHe understands. (echo)\nHe knows my frailty, (echo)\nShared my humanity, (echo)\nTempted in every way, (echo)\nYet without sin. (echo)",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "God with us, so close to us. (all)\nGod with us, Immanuel!\n(Repeat)",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "One of a hated race, (echo)\nStung by the prejudice, (echo)\nSuffering injustice, (echo)\nYet He forgives. (echo)\nWept for my wasted years, (echo)\nPaid for my wickedness, (echo)\nHe died in my place (echo)\nThat I might live. (echo)",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "God with us, so close to us. (all)\nGod with us, Immanuel!\n(Repeat)",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 172,
+        "guid": "5f8a9377-2a29-4016-b40b-685f09063d06",
+        "attribution": null,
+        "copyright": "Copyright © 1988 Make Way Music"
+      },
+      "song_index": 171
+    }
+  }
+}

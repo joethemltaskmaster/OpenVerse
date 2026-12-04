@@ -1,0 +1,71 @@
+{
+  "id": "418a7236c1d3595ab25796a2cc9b7c78",
+  "title": "For Thou O Lord art high",
+  "content_type": "vpc",
+  "text": "For Thou O Lord art high above all the earth,\nThou art exalted far above all gods.\nFor Thou O Lord art high above all the earth,\nThou art exalted far above all gods.\n\nI exalt Thee, I exalt Thee,\nI exalt Thee, O Lord.\nI exalt Thee, I exalt Thee,\nI exalt Thee, O Lord.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "d00e16045130a3a90ee7ac0a5024f083596f536bf2355f2543f23ccc43e7b189",
+  "created_at": "2026-12-04T02:29:15.428041+00:00",
+  "updated_at": "2026-12-04T02:29:15.428041+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "For Thou O Lord art high above all the earth,\nThou art exalted far above all gods.\nFor Thou O Lord art high above all the earth,\nThou art exalted far above all gods.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I exalt Thee, I exalt Thee,\nI exalt Thee, O Lord.\nI exalt Thee, I exalt Thee,\nI exalt Thee, O Lord.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 115,
+        "guid": "10f5552f-8722-48cc-b36b-fc5f9b2a5a5f",
+        "attribution": null,
+        "copyright": "Copyright © 1977 Pete Sanchez Jnr/Adm. by Gabriel Music Inc"
+      },
+      "song_index": 114
+    }
+  }
+}

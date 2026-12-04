@@ -1,0 +1,71 @@
+{
+  "id": "f16b704bcd67542a834347a13efb61f2",
+  "title": "God is our Father",
+  "content_type": "vpc",
+  "text": "God is our Father,\nFor He has made us His own,\nMade Jesus our brother\nAnd hand in hand we’ll grow together as one.\nSing praise to the Lord with the tambourine,\nSing praise to the Lord with clapping hands,\nSing praise to the Lord with dancing feet,\nSing praise to the Lord with our voice.\n\nLa, la, la … (etc.)",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "1905868fe59253c17db9e6ed68ae13e5f9bafcdf0e90b505c1288d6cef986c06",
+  "created_at": "2026-12-04T02:29:15.428060+00:00",
+  "updated_at": "2026-12-04T02:29:15.428060+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "God is our Father,\nFor He has made us His own,\nMade Jesus our brother\nAnd hand in hand we’ll grow together as one.\nSing praise to the Lord with the tambourine,\nSing praise to the Lord with clapping hands,\nSing praise to the Lord with dancing feet,\nSing praise to the Lord with our voice.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "La, la, la … (etc.)",
+      "level": 0,
+      "line_count": 1,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 134,
+        "guid": "f40ce636-2a6c-4b91-90bf-ba66e4923c8d",
+        "attribution": null,
+        "copyright": "Copyright © 1977 Celebration/The Community of Celebration"
+      },
+      "song_index": 133
+    }
+  }
+}

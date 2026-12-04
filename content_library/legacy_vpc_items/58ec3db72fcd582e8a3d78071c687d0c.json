@@ -1,0 +1,139 @@
+{
+  "id": "58ec3db72fcd582e8a3d78071c687d0c",
+  "title": "Meekness and Majesty",
+  "content_type": "vpc",
+  "text": "Meekness and Majesty,\nManhood and Deity,\nIn perfect harmony,\nThe Man who is God.\nLord of eternity\nDwells in humanity,\nKneels in humility\nAnd washes our feet.\n\nO what a mystery,\nMeekness and majesty.\nBow down and worship\nFor this is your God,\nThis is your God.\n\nFather’s pure radiance,\nPerfect in innocence,\nYet learns obedience\nTo death on a cross.\nSuffering to give us life,\nConquering through sacrifice,\nAnd as they crucify\nPrays: ‘Father forgive.’\n\nO what a mystery,\nMeekness and majesty.\nBow down and worship\nFor this is your God,\nThis is your God.\n\nWisdom unsearchable,\nGod the invisible,\nLove indestructible\nIn frailty appears.\nLord of infinity,\nStooping so tenderly,\nLifts our humanity\nTo the heights of His throne.\n\nO what a mystery,\nMeekness and majesty.\nBow down and worship\nFor this is your God,\nThis is your God.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "34bcb81606831bd7f7c14d6eb9af530b687b20b0e12df4babd611d4ee3d7a052",
+  "created_at": "2026-12-04T02:29:15.428316+00:00",
+  "updated_at": "2026-12-04T02:29:15.428316+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Meekness and Majesty,\nManhood and Deity,\nIn perfect harmony,\nThe Man who is God.\nLord of eternity\nDwells in humanity,\nKneels in humility\nAnd washes our feet.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "O what a mystery,\nMeekness and majesty.\nBow down and worship\nFor this is your God,\nThis is your God.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Father’s pure radiance,\nPerfect in innocence,\nYet learns obedience\nTo death on a cross.\nSuffering to give us life,\nConquering through sacrifice,\nAnd as they crucify\nPrays: ‘Father forgive.’",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "O what a mystery,\nMeekness and majesty.\nBow down and worship\nFor this is your God,\nThis is your God.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Wisdom unsearchable,\nGod the invisible,\nLove indestructible\nIn frailty appears.\nLord of infinity,\nStooping so tenderly,\nLifts our humanity\nTo the heights of His throne.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "O what a mystery,\nMeekness and majesty.\nBow down and worship\nFor this is your God,\nThis is your God.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 390,
+        "guid": "10911e11-cb04-4fd1-becf-a03d911629a0",
+        "attribution": null,
+        "copyright": "Copyright © 1986 Thankyou Music"
+      },
+      "song_index": 389
+    }
+  }
+}

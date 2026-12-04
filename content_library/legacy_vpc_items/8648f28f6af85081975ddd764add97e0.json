@@ -1,0 +1,54 @@
+{
+  "id": "8648f28f6af85081975ddd764add97e0",
+  "title": "We are a people of power",
+  "content_type": "vpc",
+  "text": "We are a people of power,\nWe are a people of praise;\nWe are a people of promise,\nJesus has risen, He’s conquered the grave!\nRisen, yes, born again,\nWe walk in the power of His name;\nPower to be the sons of God,\nThe sons of God! The sons of God!\nWe are the sons, sons of God!",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "5acbe94e3c33b57b057a8a850b491eff835185ad7e185c1b05b920aa7d02d20d",
+  "created_at": "2026-12-04T02:29:15.428491+00:00",
+  "updated_at": "2026-12-04T02:29:15.428491+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "We are a people of power,\nWe are a people of praise;\nWe are a people of promise,\nJesus has risen, He’s conquered the grave!\nRisen, yes, born again,\nWe walk in the power of His name;\nPower to be the sons of God,\nThe sons of God! The sons of God!\nWe are the sons, sons of God!",
+      "level": 0,
+      "line_count": 9,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 565,
+        "guid": "2250cb45-46e8-4d81-9ae9-bd9f21440323",
+        "attribution": null,
+        "copyright": "Copyright © 1986 Thankyou Music"
+      },
+      "song_index": 564
+    }
+  }
+}

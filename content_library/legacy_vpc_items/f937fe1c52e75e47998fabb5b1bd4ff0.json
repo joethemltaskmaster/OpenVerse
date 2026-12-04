@@ -1,0 +1,71 @@
+{
+  "id": "f937fe1c52e75e47998fabb5b1bd4ff0",
+  "title": "Great is the Lord",
+  "content_type": "vpc",
+  "text": "Great is the Lord and greatly to be praised,\nIn the city of our God,\nIn the mountain of His holiness.\nBeautiful for situation, the joy of the whole earth\nIs Mount Zion on the sides of the north,\nThe city of the great King,\nIs Mount Zion on the sides of the north,\nThe city of the great King.\n\nOne body, one Spirit, one faith, one Lord,\nOne people, one nation, praise ye the Lord.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "c11b98736b3876232fc4071e0b6fd1feb2e6af3b9001c7af1cb8ec1d30d3aaae",
+  "created_at": "2026-12-04T02:29:15.428070+00:00",
+  "updated_at": "2026-12-04T02:29:15.428070+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Great is the Lord and greatly to be praised,\nIn the city of our God,\nIn the mountain of His holiness.\nBeautiful for situation, the joy of the whole earth\nIs Mount Zion on the sides of the north,\nThe city of the great King,\nIs Mount Zion on the sides of the north,\nThe city of the great King.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "One body, one Spirit, one faith, one Lord,\nOne people, one nation, praise ye the Lord.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 144,
+        "guid": "e3489385-40c1-40b5-991d-dd006c98a333",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 143
+    }
+  }
+}

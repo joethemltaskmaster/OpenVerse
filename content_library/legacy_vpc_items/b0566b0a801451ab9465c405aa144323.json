@@ -1,0 +1,122 @@
+{
+  "id": "b0566b0a801451ab9465c405aa144323",
+  "title": "He became sin",
+  "content_type": "vpc",
+  "text": "He became sin, who knew no sin,\nThat we might become His righteousness;\nHe humbled Himself and carried the cross.\nLove so amazing, love so amazing.\n\nJesus, Messiah;\nName above all names;\nBlessèd Redeemer;\nEmmanuel.\nThe rescue for sinners,\nThe ransom from heaven;\nJesus, Messiah;\nLord of all.\n\nHis body – the bread, His blood – the wine,\nBroken and poured out all for love.\nThe whole earth trembled and the veil was torn.\nLove so amazing, love so amazing, yeah.\n\nAll our hope is in You,\nAll our hope is in You,\nAll the glory to You, God,\nThe Light of the World.\n\nJesus, Messiah;\nLord of all.\nThe Lord of all.\nThe Lord of all.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "3fb9df21ba81a7bcdcfd205742b9ff864a63322a2a83ea21b3e8d6bccf665ba6",
+  "created_at": "2026-12-04T02:25:03.061174+00:00",
+  "updated_at": "2026-12-04T02:25:03.061174+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "He became sin, who knew no sin,\nThat we might become His righteousness;\nHe humbled Himself and carried the cross.\nLove so amazing, love so amazing.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Jesus, Messiah;\nName above all names;\nBlessèd Redeemer;\nEmmanuel.\nThe rescue for sinners,\nThe ransom from heaven;\nJesus, Messiah;\nLord of all.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "His body – the bread, His blood – the wine,\nBroken and poured out all for love.\nThe whole earth trembled and the veil was torn.\nLove so amazing, love so amazing, yeah.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "All our hope is in You,\nAll our hope is in You,\nAll the glory to You, God,\nThe Light of the World.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Jesus, Messiah;\nLord of all.\nThe Lord of all.\nThe Lord of all.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 69,
+        "guid": "ac823422-2085-45be-bd65-6dbdd6eb94b7",
+        "attribution": "Chris Tomlin, Daniel Carson, Ed Cash & Jesse Reeves",
+        "copyright": "© 2008 worshiptogether.com Songs/sixsteps Music/Vamos Publishing/Adm. by kingswaysongs.com for the UK & Europe & Alletrop Music/Adm. by Song Solutions CopyCare"
+      },
+      "song_index": 68
+    }
+  }
+}

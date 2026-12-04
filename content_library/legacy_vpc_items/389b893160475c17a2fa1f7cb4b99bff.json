@@ -1,0 +1,71 @@
+{
+  "id": "389b893160475c17a2fa1f7cb4b99bff",
+  "title": "Let us break bread together, we are one",
+  "content_type": "vpc",
+  "text": "Let us break bread together, we are one.\nLet us break bread together, we are one.\nWe are one as we stand\nWith our face to the risen Son.\nO Lord, have mercy on us.\nLet us drink wine together, we are one … (etc.)\n\nLet us praise God together, we are one … (etc.)",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "0e21f603b4474ac60d61fb5cd99f9917c7913298b230dce05ed5f601acfd5a7f",
+  "created_at": "2026-12-04T02:29:15.428256+00:00",
+  "updated_at": "2026-12-04T02:29:15.428256+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Let us break bread together, we are one.\nLet us break bread together, we are one.\nWe are one as we stand\nWith our face to the risen Son.\nO Lord, have mercy on us.\nLet us drink wine together, we are one … (etc.)",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Let us praise God together, we are one … (etc.)",
+      "level": 0,
+      "line_count": 1,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 330,
+        "guid": "d8a3be9f-aeac-457a-a505-46dc95bba202",
+        "attribution": null,
+        "copyright": "Author unknown. Copyright control"
+      },
+      "song_index": 329
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id": "a206f9f577bf5e1e8724f1f82afda6d9",
+  "title": "We have come into this place",
+  "content_type": "vpc",
+  "text": "We have come into this place\nAnd gathered in His name to worship Him,\nWe have come into this place\nAnd gathered in His name to worship Him,\nWe have come into this place\nAnd gathered in His name\nTo worship Christ the Lord,\nWorship Him, Christ the Lord.\n\nSo forget about yourself\nAnd concentrate on Him and worship Him,\nSo forget about yourself\nAnd concentrate on Him and worship Him,\nSo forget about yourself\nAnd concentrate on Him\nAnd worship Christ the Lord,\nWorship Him, Christ the Lord.\n\nHe is all my righteousness,\nI stand complete in Him and worship Him,\nHe is all my righteousness,\nI stand complete in Him and worship Him,\nHe is all my righteousness,\nI stand complete in Him\nAnd worship Christ the Lord,\nWorship Him, Christ the Lord.\n\nLet us lift up holy hands\nAnd magnify His name and worship Him,\nLet us lift up holy hands\nAnd magnify His name and worship Him,\nLet us lift up holy hands\nAnd magnify His name\nAnd worship Christ the Lord,\nWorship Him, Christ the Lord.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "9872b804c66c0e6b61c0d48151093a498aaec5a9ff2b87cc689930bbb4d2ac78",
+  "created_at": "2026-12-04T02:29:15.428505+00:00",
+  "updated_at": "2026-12-04T02:29:15.428505+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "We have come into this place\nAnd gathered in His name to worship Him,\nWe have come into this place\nAnd gathered in His name to worship Him,\nWe have come into this place\nAnd gathered in His name\nTo worship Christ the Lord,\nWorship Him, Christ the Lord.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "So forget about yourself\nAnd concentrate on Him and worship Him,\nSo forget about yourself\nAnd concentrate on Him and worship Him,\nSo forget about yourself\nAnd concentrate on Him\nAnd worship Christ the Lord,\nWorship Him, Christ the Lord.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He is all my righteousness,\nI stand complete in Him and worship Him,\nHe is all my righteousness,\nI stand complete in Him and worship Him,\nHe is all my righteousness,\nI stand complete in Him\nAnd worship Christ the Lord,\nWorship Him, Christ the Lord.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Let us lift up holy hands\nAnd magnify His name and worship Him,\nLet us lift up holy hands\nAnd magnify His name and worship Him,\nLet us lift up holy hands\nAnd magnify His name\nAnd worship Christ the Lord,\nWorship Him, Christ the Lord.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 579,
+        "guid": "155aa6ca-92c5-4cad-9cc3-a92ce88440dc",
+        "attribution": null,
+        "copyright": "Copyright © 1976 Sound III, Inc./MCA Music Publishing"
+      },
+      "song_index": 578
+    }
+  }
+}

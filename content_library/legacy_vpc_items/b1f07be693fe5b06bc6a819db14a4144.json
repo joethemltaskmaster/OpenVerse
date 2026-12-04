@@ -1,0 +1,105 @@
+{
+  "id": "b1f07be693fe5b06bc6a819db14a4144",
+  "title": "Hallelujah! sing to Jesus",
+  "content_type": "vpc",
+  "text": "Hallelujah! sing to Jesus;\nHis the sceptre, His the throne;\nHallelujah! His the triumph,\nHis the victory alone.\nHark, the songs of holy Zion\nThunder like a mighty flood:\n‘Jesus out of every nation\nHath redeemed us by His blood.’\n\nHallelujah! not as orphans\nAre we left in sorrow now;\nHallelujah! He is near us,\nFaith believes, nor questions how.\nThough the clouds from sight receivedHim\nWhen the forty days were o’er,\nShall our hearts forget His promise,\n‘I am with you ever more’?\n\nHallelujah! Bread of heaven,\nThou on earth our food, our stay;\nHallelujah! here the sinful\nFlee to Thee from day to day.\nIntercessor, Friend of sinners,\nEarth’s Redeemer, plead for me\nWhere the songs of all the sinless\nSweep across the crystal sea.\n\nHallelujah! sing to Jesus;\nHis the sceptre, His the throne;\nHallelujah! His the triumph,\nHis the victory alone.\nHark, the songs of holy Zion\nThunder like a mighty flood:\n‘Jesus out of every nation\nHath redeemed us by His blood.’",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "1dde27075209e784fc8763555ecceac92b30a6590b88e851381d829bd8667919",
+  "created_at": "2026-12-04T02:29:15.428079+00:00",
+  "updated_at": "2026-12-04T02:29:15.428079+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Hallelujah! sing to Jesus;\nHis the sceptre, His the throne;\nHallelujah! His the triumph,\nHis the victory alone.\nHark, the songs of holy Zion\nThunder like a mighty flood:\n‘Jesus out of every nation\nHath redeemed us by His blood.’",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Hallelujah! not as orphans\nAre we left in sorrow now;\nHallelujah! He is near us,\nFaith believes, nor questions how.\nThough the clouds from sight receivedHim\nWhen the forty days were o’er,\nShall our hearts forget His promise,\n‘I am with you ever more’?",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Hallelujah! Bread of heaven,\nThou on earth our food, our stay;\nHallelujah! here the sinful\nFlee to Thee from day to day.\nIntercessor, Friend of sinners,\nEarth’s Redeemer, plead for me\nWhere the songs of all the sinless\nSweep across the crystal sea.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Hallelujah! sing to Jesus;\nHis the sceptre, His the throne;\nHallelujah! His the triumph,\nHis the victory alone.\nHark, the songs of holy Zion\nThunder like a mighty flood:\n‘Jesus out of every nation\nHath redeemed us by His blood.’",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 153,
+        "guid": "4d1f840a-6f0d-4843-b1ee-3646581b5326",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 152
+    }
+  }
+}

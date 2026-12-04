@@ -1,0 +1,122 @@
+{
+  "id": "6a8adbe8086e56d49782bb34d42ee4d0",
+  "title": "Hail to the Lord’s anointed",
+  "content_type": "vpc",
+  "text": "Hail to the Lord’s anointed,\nGreat David’s greater Son!\nHail, in the time appointed,\nHis reign on earth begun!\nHe comes to break oppression,\nTo set the captive free,\nTo take away transgression,\nAnd rule in equity.\n\nHe comes, with succour speedy,\nTo those who suffer wrong;\nTo help the poor and needy,\nAnd bid the weak be strong;\nTo give them songs for sighing,\nTheir darkness turn to light,\nWhose souls, condemned and dying,\nWere precious in His sight.\n\nHe shall come down like showers\nUpon the fruitful earth;\nLove, joy and hope, like flowers,\nSpring in His path to birth;\nBefore Him, on the mountains,\nShall peace, the herald, go;\nAnd righteousness, in fountains,\nFrom hill to valley flow.\n\nKings shall fall down before Him,\nAnd gold and incense bring;\nAll nations shall adore Him,\nHis praise all people sing;\nTo Him shall prayer unceasing\nAnd daily vows ascend,\nHis kingdom still increasing,\nA kingdom without end.\n\nO’er every foe victorious,\nHe on His throne shall rest;\nFrom age to age more glorious,\nAll-blessing and all-blessed.\nThe tide of time shall never\nHis covenant remove;\nHis name shall stand forever,\nHis changeless name of Love.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "492ac2aa8b1ad36c7ff806ded881c8244652852f684adbc781b8d73e74f65dab",
+  "created_at": "2026-12-04T02:29:15.428076+00:00",
+  "updated_at": "2026-12-04T02:29:15.428076+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Hail to the Lord’s anointed,\nGreat David’s greater Son!\nHail, in the time appointed,\nHis reign on earth begun!\nHe comes to break oppression,\nTo set the captive free,\nTo take away transgression,\nAnd rule in equity.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He comes, with succour speedy,\nTo those who suffer wrong;\nTo help the poor and needy,\nAnd bid the weak be strong;\nTo give them songs for sighing,\nTheir darkness turn to light,\nWhose souls, condemned and dying,\nWere precious in His sight.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He shall come down like showers\nUpon the fruitful earth;\nLove, joy and hope, like flowers,\nSpring in His path to birth;\nBefore Him, on the mountains,\nShall peace, the herald, go;\nAnd righteousness, in fountains,\nFrom hill to valley flow.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Kings shall fall down before Him,\nAnd gold and incense bring;\nAll nations shall adore Him,\nHis praise all people sing;\nTo Him shall prayer unceasing\nAnd daily vows ascend,\nHis kingdom still increasing,\nA kingdom without end.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "O’er every foe victorious,\nHe on His throne shall rest;\nFrom age to age more glorious,\nAll-blessing and all-blessed.\nThe tide of time shall never\nHis covenant remove;\nHis name shall stand forever,\nHis changeless name of Love.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 150,
+        "guid": "83e4dab0-6407-457a-a07e-9812472a8513",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 149
+    }
+  }
+}

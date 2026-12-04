@@ -1,0 +1,122 @@
+{
+  "id": "0a26e1eb170a5737bc1c4971f5d5db38",
+  "title": "Come, see the Lord",
+  "content_type": "vpc",
+  "text": "Come, see the Lord in His breathtaking splendour:\nGaze at His majesty – bow and adore!\nEnter His presence with wonder and worship –\nHe is the King and enthroned evermore.\n\nHe is the Word who was sent by the Father,\nBorn as a baby, a child of our race:\nGod here among us, revealed as a servant,\nWalking the pathway of truth and of grace.\n\nHe is the Lamb who was slain to redeem us –\nThere at the cross His appearance was marred;\nThough He emerged from the grave as the victor,\nStill from the nails and the spear He is scarred.\n\nHe is the Lord who ascended in triumph –\nEver the sound of His praises shall ring!\nHail Him the First and the Last, the Almighty:\nJesus, our Prophet, our Priest and our King.\n\nCome, see the Lord in His breathtaking splendour:\nGaze at His majesty – bow and adore!\nCome and acknowledge Him Saviour and Sovereign:\nJesus our King is enthroned evermore.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "c2e3cdf53c5a49e1ab52d924d3504b12add2068257eecf9e2e27e86d8a8a6c51",
+  "created_at": "2026-12-04T02:25:03.061132+00:00",
+  "updated_at": "2026-12-04T02:25:03.061132+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Come, see the Lord in His breathtaking splendour:\nGaze at His majesty – bow and adore!\nEnter His presence with wonder and worship –\nHe is the King and enthroned evermore.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He is the Word who was sent by the Father,\nBorn as a baby, a child of our race:\nGod here among us, revealed as a servant,\nWalking the pathway of truth and of grace.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He is the Lamb who was slain to redeem us –\nThere at the cross His appearance was marred;\nThough He emerged from the grave as the victor,\nStill from the nails and the spear He is scarred.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He is the Lord who ascended in triumph –\nEver the sound of His praises shall ring!\nHail Him the First and the Last, the Almighty:\nJesus, our Prophet, our Priest and our King.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Come, see the Lord in His breathtaking splendour:\nGaze at His majesty – bow and adore!\nCome and acknowledge Him Saviour and Sovereign:\nJesus our King is enthroned evermore.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 27,
+        "guid": "02ed323b-23e0-46c9-a4df-9ef7e4f3671c",
+        "attribution": "Martin E. Leckebusch",
+        "copyright": "© 2000 Kevin Mayhew Ltd"
+      },
+      "song_index": 26
+    }
+  }
+}

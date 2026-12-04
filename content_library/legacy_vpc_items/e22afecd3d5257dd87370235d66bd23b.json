@@ -1,0 +1,139 @@
+{
+  "id": "e22afecd3d5257dd87370235d66bd23b",
+  "title": "Father in heaven",
+  "content_type": "vpc",
+  "text": "Father in heaven,\nOur voices we raise;\nReceive our devotion,\nReceive now our praise,\nAs we sing of the glory\nOf all that You’ve done,\nThe greatest love story\nThat’s ever been sung.\n\nAnd we will crown You Lord of all,\nYes, we will crown You Lord of all,\nFor You have won the victory,\nYes, we will crown You Lord of all.\n\nFather in heaven,\nOur lives are Your own;\nWe’ve been caught by a vision\nOf Jesus alone,\nWho came as a servant\nTo free us from sin.\nFather in heaven,\nOur worship we bring:\n\nAnd we will crown You Lord of all,\nYes, we will crown You Lord of all,\nFor You have won the victory,\nYes, we will crown You Lord of all.\n\nWe will sing ‘Hallelujah,’\nWe will sing to the King,\nTo our Mighty Deliverer\nOur hallelujahs will ring.\nYes, our praise is resounding\nTo the Lamb on the throne;\nHe alone is exalted\nThrough the love He has shown.\n\nAnd we will crown You Lord of all,\nYes, we will crown You Lord of all,\nFor You have won the victory,\nYes, we will crown You Lord of all.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "f19a5bc522701edbc17f923ff5b89ca4b7426e43f5cbe09de25926f35cb3cc97",
+  "created_at": "2026-12-04T02:29:15.428021+00:00",
+  "updated_at": "2026-12-04T02:29:15.428021+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Father in heaven,\nOur voices we raise;\nReceive our devotion,\nReceive now our praise,\nAs we sing of the glory\nOf all that You’ve done,\nThe greatest love story\nThat’s ever been sung.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "And we will crown You Lord of all,\nYes, we will crown You Lord of all,\nFor You have won the victory,\nYes, we will crown You Lord of all.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Father in heaven,\nOur lives are Your own;\nWe’ve been caught by a vision\nOf Jesus alone,\nWho came as a servant\nTo free us from sin.\nFather in heaven,\nOur worship we bring:",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "And we will crown You Lord of all,\nYes, we will crown You Lord of all,\nFor You have won the victory,\nYes, we will crown You Lord of all.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We will sing ‘Hallelujah,’\nWe will sing to the King,\nTo our Mighty Deliverer\nOur hallelujahs will ring.\nYes, our praise is resounding\nTo the Lamb on the throne;\nHe alone is exalted\nThrough the love He has shown.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "And we will crown You Lord of all,\nYes, we will crown You Lord of all,\nFor You have won the victory,\nYes, we will crown You Lord of all.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 95,
+        "guid": "d6d6e6a4-3d87-4673-9aa5-a81dfadcb537",
+        "attribution": null,
+        "copyright": "Copyright © 1985 Thankyou Music"
+      },
+      "song_index": 94
+    }
+  }
+}

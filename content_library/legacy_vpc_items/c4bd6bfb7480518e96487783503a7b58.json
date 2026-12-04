@@ -1,0 +1,88 @@
+{
+  "id": "c4bd6bfb7480518e96487783503a7b58",
+  "title": "Jesus, Your name",
+  "content_type": "vpc",
+  "text": "Jesus, Your name, Prince of Peace,\nQuiets my soul, treasures the least.\nIn perfect rest You will keep\nAll whose hope is in You.\nJesus, Your name can silence the storms,\nThe strivings that trouble our world.\nJesus, Your name reveals You as Lord;\nO powerful name!\n\nJesus, Your name, Counsellor,\nWonderful Way, Life’s Comforter.\nSpirit of truth defending me,\nThough in me was the blame.\nJesus, Your name has stood in my place\nAnd freed me from hopeless shame;\nJesus, Your name now fathers me:\nWith joy I bear His name.\n\nJesus, Your name, Mighty God,\nAll-powerful One ruling in love.\nThere is a King upon the throne\nEarth cannot overthrow.\nJesus, Your name, great banner of hope\nSteadies the knees of the weak.\nJesus, the name all nations will praise:\nO glorious name!",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "ec531ad54fb4dbbe4fb5450a40df5db8a6a92c8a716d716d9cbd635c4c0697dd",
+  "created_at": "2026-12-04T02:25:03.061202+00:00",
+  "updated_at": "2026-12-04T02:25:03.061202+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Jesus, Your name, Prince of Peace,\nQuiets my soul, treasures the least.\nIn perfect rest You will keep\nAll whose hope is in You.\nJesus, Your name can silence the storms,\nThe strivings that trouble our world.\nJesus, Your name reveals You as Lord;\nO powerful name!",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Jesus, Your name, Counsellor,\nWonderful Way, Life’s Comforter.\nSpirit of truth defending me,\nThough in me was the blame.\nJesus, Your name has stood in my place\nAnd freed me from hopeless shame;\nJesus, Your name now fathers me:\nWith joy I bear His name.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Jesus, Your name, Mighty God,\nAll-powerful One ruling in love.\nThere is a King upon the throne\nEarth cannot overthrow.\nJesus, Your name, great banner of hope\nSteadies the knees of the weak.\nJesus, the name all nations will praise:\nO glorious name!",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 97,
+        "guid": "b4ad8f47-0368-45d0-998d-40e30b22c72c",
+        "attribution": "Keith & Kristyn Getty & Ian Hannah",
+        "copyright": "© 2004 Thankyou Music"
+      },
+      "song_index": 96
+    }
+  }
+}

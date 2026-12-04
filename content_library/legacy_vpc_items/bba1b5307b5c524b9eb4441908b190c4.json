@@ -1,0 +1,139 @@
+{
+  "id": "bba1b5307b5c524b9eb4441908b190c4",
+  "title": "Colours of day",
+  "content_type": "vpc",
+  "text": "Colours of day dawn into the mind,\nThe sun has come up, the night is behind.\nGo down in the city, into the street,\nAnd let’s give the message to the people we meet.\n\nSo light up the fire and let the flame burn,\nOpen the door, let Jesus return.\nTake seeds of His Spirit, let the fruit grow,\nTell the people of Jesus, let His love show.\n\nGo through the park, on into the town;\nThe sun still shines on, it never goes down.\nThe light of the world is risen again;\nThe people of darkness are needing a friend.\n\nSo light up the fire and let the flame burn,\nOpen the door, let Jesus return.\nTake seeds of His Spirit, let the fruit grow,\nTell the people of Jesus, let His love show.\n\nOpen your eyes, look into the sky,\nThe darkness has come, the sun came todie.\nThe evening draws on, the sun disappears,\nBut Jesus is living, His Spirit is near.\n\nSo light up the fire and let the flame burn,\nOpen the door, let Jesus return.\nTake seeds of His Spirit, let the fruit grow,\nTell the people of Jesus, let His love show.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "601e385111366047c5f484b666c174e6881a4f10d44c934a7e4dc61b331f3308",
+  "created_at": "2026-12-04T02:29:15.427990+00:00",
+  "updated_at": "2026-12-04T02:29:15.427990+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Colours of day dawn into the mind,\nThe sun has come up, the night is behind.\nGo down in the city, into the street,\nAnd let’s give the message to the people we meet.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "So light up the fire and let the flame burn,\nOpen the door, let Jesus return.\nTake seeds of His Spirit, let the fruit grow,\nTell the people of Jesus, let His love show.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Go through the park, on into the town;\nThe sun still shines on, it never goes down.\nThe light of the world is risen again;\nThe people of darkness are needing a friend.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "So light up the fire and let the flame burn,\nOpen the door, let Jesus return.\nTake seeds of His Spirit, let the fruit grow,\nTell the people of Jesus, let His love show.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Open your eyes, look into the sky,\nThe darkness has come, the sun came todie.\nThe evening draws on, the sun disappears,\nBut Jesus is living, His Spirit is near.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "So light up the fire and let the flame burn,\nOpen the door, let Jesus return.\nTake seeds of His Spirit, let the fruit grow,\nTell the people of Jesus, let His love show.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 64,
+        "guid": "33318aae-c496-472a-838c-22e35adb1f93",
+        "attribution": null,
+        "copyright": "Copyright © 1974 Thankyou Music"
+      },
+      "song_index": 63
+    }
+  }
+}

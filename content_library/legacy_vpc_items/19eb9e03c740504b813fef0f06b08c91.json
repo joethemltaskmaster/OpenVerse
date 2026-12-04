@@ -1,0 +1,105 @@
+{
+  "id": "19eb9e03c740504b813fef0f06b08c91",
+  "title": "Who is on the Lord’s side?",
+  "content_type": "vpc",
+  "text": "Who is on the Lord’s side?\nWho will serve the King?\nWho will be His helpers\nOther lives to bring?\nWho will leave the world’s side?\nWho will face the foe?\nWho is on the Lord’s side?\nWho for Him will go?\nBy Thy call of mercy,\nBy Thy grace divine,\nWe are on the Lord’s side;\nSaviour, we are Thine.\n\nJesus, Thou hast bought us\nNot with gold or gem,\nBut with Thine own life-blood,\nFor Thy diadem.\nWith Thy blessing filling\nEach who comes to Thee\nThou hast made us willing,\nThou hast made us free.\nBy Thy grand redemption,\nBy Thy grace divine,\nWe are on the Lord’s side;\nSaviour, we are Thine.\n\nFierce may be the conflict,\nStrong may be the foe,\nBut the King’s own army\nNone can overthrow;\nRound His standard ranging\nVictory is secure;\nFor His truth unchanging\nMakes the triumph sure.\nJoyfully enlisting,\nBy Thy grace divine,\nWe are on the Lord’s side;\nSaviour, we are Thine.\n\nChosen to be soldiers\nIn an alien land,\nChosen, called, and faithful,\nFor our Captain’s band;\nIn the service royal\nLet us not grow cold,\nLet us be right loyal,\nNoble, true, and bold.\nMaster, Thou wilt keep us,\nBy Thy grace divine,\nAlways on the Lord’s side,\nSaviour, always Thine.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "abafbf1c22ac2c3c95a9037bf49d3ac1840d8146ca92db3f9c6274558e96fa2b",
+  "created_at": "2026-12-04T02:29:15.428533+00:00",
+  "updated_at": "2026-12-04T02:29:15.428533+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Who is on the Lord’s side?\nWho will serve the King?\nWho will be His helpers\nOther lives to bring?\nWho will leave the world’s side?\nWho will face the foe?\nWho is on the Lord’s side?\nWho for Him will go?\nBy Thy call of mercy,\nBy Thy grace divine,\nWe are on the Lord’s side;\nSaviour, we are Thine.",
+      "level": 0,
+      "line_count": 12,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Jesus, Thou hast bought us\nNot with gold or gem,\nBut with Thine own life-blood,\nFor Thy diadem.\nWith Thy blessing filling\nEach who comes to Thee\nThou hast made us willing,\nThou hast made us free.\nBy Thy grand redemption,\nBy Thy grace divine,\nWe are on the Lord’s side;\nSaviour, we are Thine.",
+      "level": 0,
+      "line_count": 12,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Fierce may be the conflict,\nStrong may be the foe,\nBut the King’s own army\nNone can overthrow;\nRound His standard ranging\nVictory is secure;\nFor His truth unchanging\nMakes the triumph sure.\nJoyfully enlisting,\nBy Thy grace divine,\nWe are on the Lord’s side;\nSaviour, we are Thine.",
+      "level": 0,
+      "line_count": 12,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Chosen to be soldiers\nIn an alien land,\nChosen, called, and faithful,\nFor our Captain’s band;\nIn the service royal\nLet us not grow cold,\nLet us be right loyal,\nNoble, true, and bold.\nMaster, Thou wilt keep us,\nBy Thy grace divine,\nAlways on the Lord’s side,\nSaviour, always Thine.",
+      "level": 0,
+      "line_count": 12,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 607,
+        "guid": "b0c24204-ac44-479c-a17b-94d6060ff849",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 606
+    }
+  }
+}

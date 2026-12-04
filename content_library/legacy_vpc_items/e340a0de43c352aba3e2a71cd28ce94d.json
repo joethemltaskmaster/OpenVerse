@@ -1,0 +1,88 @@
+{
+  "id": "e340a0de43c352aba3e2a71cd28ce94d",
+  "title": "O Lord, You are my light",
+  "content_type": "vpc",
+  "text": "O Lord, You are my light,\nO Lord, You are my salvation.\nYou have delivered me from all my fear,\nFor You are the defence of my life.\n\nFor my life is hidden with Christ in God,\nYou have concealed me in Your love,\nYou’ve lifted me up, placed my feet on a rock;\nI will shout for joy in the house of God.\n\nO Lord, You are my light,\nO Lord, You are my salvation.\nYou have delivered me from all my fear,\nFor You are the defence of my life.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "7ae91759991f0ff6221cf36e1994bee54d76d27d33d576d5b7c603ec34b32bc3",
+  "created_at": "2026-12-04T02:29:15.428357+00:00",
+  "updated_at": "2026-12-04T02:29:15.428357+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "O Lord, You are my light,\nO Lord, You are my salvation.\nYou have delivered me from all my fear,\nFor You are the defence of my life.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "For my life is hidden with Christ in God,\nYou have concealed me in Your love,\nYou’ve lifted me up, placed my feet on a rock;\nI will shout for joy in the house of God.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "O Lord, You are my light,\nO Lord, You are my salvation.\nYou have delivered me from all my fear,\nFor You are the defence of my life.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 431,
+        "guid": "d9af8c57-fd1d-4c0b-a100-d9b2b46a525e",
+        "attribution": null,
+        "copyright": "Copyright © 1983 Thankyou Music"
+      },
+      "song_index": 430
+    }
+  }
+}

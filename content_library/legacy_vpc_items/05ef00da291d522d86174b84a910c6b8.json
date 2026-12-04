@@ -1,0 +1,173 @@
+{
+  "id": "05ef00da291d522d86174b84a910c6b8",
+  "title": "O Lord, the clouds are gathering",
+  "content_type": "vpc",
+  "text": "O Lord, the clouds are gathering,\nThe fire of judgement burns,\nHow we have fallen!\nO Lord, You stand appalled to see\nYour laws of love so scorned,\nAnd lives so broken.\n\nHave mercy, Lord, (Men)\nHave mercy, Lord, (Women)\nForgive us, Lord, (Men)\nForgive us, Lord, (Women)\nRestore us, Lord, (All)\nRevive Your church again.\nLet justice flow (Men)\nLet justice flow (Women)\nLike rivers, (Men)\nLike rivers, (Women)\nAnd righteousness like a\nNever failing stream. (All)\n\nO Lord, over the nations now\nWhere is the dove of peace?\nHer wings are broken.\nO Lord, while precious children starve\nThe tools of war increase;\nTheir bread is stolen.\n\nHave mercy, Lord, (Men)\nHave mercy, Lord, (Women)\nForgive us, Lord, (Men)\nForgive us, Lord, (Women)\nRestore us, Lord, (All)\nRevive Your church again.\nLet justice flow (Men)\nLet justice flow (Women)\nLike rivers, (Men)\nLike rivers, (Women)\nAnd righteousness like a\nNever failing stream. (All)\n\nO Lord, dark powers are poised to flood\nOur streets with hate and fear;\nWe must awaken!\nO Lord, let love reclaim the lives\nThat sin would sweep away\nAnd let Your kingdom come.\n\nHave mercy, Lord, (Men)\nHave mercy, Lord, (Women)\nForgive us, Lord, (Men)\nForgive us, Lord, (Women)\nRestore us, Lord, (All)\nRevive Your church again.\nLet justice flow (Men)\nLet justice flow (Women)\nLike rivers, (Men)\nLike rivers, (Women)\nAnd righteousness like a\nNever failing stream. (All)\n\nYet, O Lord, Your glorious cross shall tower\nTriumphant in this land,\nEvil confounding.\nThrough the fire Your suffering church display\nThe glories of her Christ:\nPraises resounding!\n\nHave mercy, Lord, (Men)\nHave mercy, Lord, (Women)\nForgive us, Lord, (Men)\nForgive us, Lord, (Women)\nRestore us, Lord, (All)\nRevive Your church again.\nLet justice flow (Men)\nLet justice flow (Women)\nLike rivers, (Men)\nLike rivers, (Women)\nAnd righteousness like a\nNever failing stream. (All)",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "453ad51f8e81a4ffee605eac29fef0c21ff54160e2b1b6c15ecc245f8910a888",
+  "created_at": "2026-12-04T02:29:15.428355+00:00",
+  "updated_at": "2026-12-04T02:29:15.428355+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "O Lord, the clouds are gathering,\nThe fire of judgement burns,\nHow we have fallen!\nO Lord, You stand appalled to see\nYour laws of love so scorned,\nAnd lives so broken.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Have mercy, Lord, (Men)\nHave mercy, Lord, (Women)\nForgive us, Lord, (Men)\nForgive us, Lord, (Women)\nRestore us, Lord, (All)\nRevive Your church again.\nLet justice flow (Men)\nLet justice flow (Women)\nLike rivers, (Men)\nLike rivers, (Women)\nAnd righteousness like a\nNever failing stream. (All)",
+      "level": 0,
+      "line_count": 12,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "O Lord, over the nations now\nWhere is the dove of peace?\nHer wings are broken.\nO Lord, while precious children starve\nThe tools of war increase;\nTheir bread is stolen.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Have mercy, Lord, (Men)\nHave mercy, Lord, (Women)\nForgive us, Lord, (Men)\nForgive us, Lord, (Women)\nRestore us, Lord, (All)\nRevive Your church again.\nLet justice flow (Men)\nLet justice flow (Women)\nLike rivers, (Men)\nLike rivers, (Women)\nAnd righteousness like a\nNever failing stream. (All)",
+      "level": 0,
+      "line_count": 12,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "O Lord, dark powers are poised to flood\nOur streets with hate and fear;\nWe must awaken!\nO Lord, let love reclaim the lives\nThat sin would sweep away\nAnd let Your kingdom come.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Have mercy, Lord, (Men)\nHave mercy, Lord, (Women)\nForgive us, Lord, (Men)\nForgive us, Lord, (Women)\nRestore us, Lord, (All)\nRevive Your church again.\nLet justice flow (Men)\nLet justice flow (Women)\nLike rivers, (Men)\nLike rivers, (Women)\nAnd righteousness like a\nNever failing stream. (All)",
+      "level": 0,
+      "line_count": 12,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Yet, O Lord, Your glorious cross shall tower\nTriumphant in this land,\nEvil confounding.\nThrough the fire Your suffering church display\nThe glories of her Christ:\nPraises resounding!",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Have mercy, Lord, (Men)\nHave mercy, Lord, (Women)\nForgive us, Lord, (Men)\nForgive us, Lord, (Women)\nRestore us, Lord, (All)\nRevive Your church again.\nLet justice flow (Men)\nLet justice flow (Women)\nLike rivers, (Men)\nLike rivers, (Women)\nAnd righteousness like a\nNever failing stream. (All)",
+      "level": 0,
+      "line_count": 12,
+      "source_index": 7,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 7,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 429,
+        "guid": "fe5d0e79-c311-4f28-909f-4e9852b0eb8f",
+        "attribution": null,
+        "copyright": "Copyright © 1987 Make Way Music"
+      },
+      "song_index": 428
+    }
+  }
+}

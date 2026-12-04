@@ -1,0 +1,105 @@
+{
+  "id": "ac6f0d770fb851db8c5efd0bae2067e1",
+  "title": "What hope we hold",
+  "content_type": "vpc",
+  "text": "What hope we hold this starlit night:\nA King is born in Bethlehem.\nOur journey long, we seek the light\nThat leads to the hallowed manger ground.\n\nWhat fear we felt in the silent age –\nFour hundred years – can He be found?\nBut broken by a baby's cry,\nRejoice in the hallowed manger ground.\n\nEmmanuel, Emmanuel,\nGod incarnate, here to dwell.\nEmmanuel, Emmanuel,\nPraise His name – Emmanuel.\n\nThe Son of God, here, born to bleed;\nA crown of thorns would pierce His brow.\nAnd we beheld this offering,\nExalted now, the King of kings,\nPraise God for the hallowed manger ground.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "e6239008aad665bd1b25507a45166a81a471765aef3baff5647b21227282ce38",
+  "created_at": "2026-12-04T02:25:03.061311+00:00",
+  "updated_at": "2026-12-04T02:25:03.061311+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "What hope we hold this starlit night:\nA King is born in Bethlehem.\nOur journey long, we seek the light\nThat leads to the hallowed manger ground.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "What fear we felt in the silent age –\nFour hundred years – can He be found?\nBut broken by a baby's cry,\nRejoice in the hallowed manger ground.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Emmanuel, Emmanuel,\nGod incarnate, here to dwell.\nEmmanuel, Emmanuel,\nPraise His name – Emmanuel.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "The Son of God, here, born to bleed;\nA crown of thorns would pierce His brow.\nAnd we beheld this offering,\nExalted now, the King of kings,\nPraise God for the hallowed manger ground.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 204,
+        "guid": "8f92bf7b-3381-4919-8864-d54cdf636527",
+        "attribution": "Ed Cash & Chris Tomlin",
+        "copyright": "© 2009 worshiptogether.com Songs/sixsteps Music/Vamos Publishing/kingswaysongs.com/Alletrop Music/Music Services/Adm. by Song Solutions CopyCare"
+      },
+      "song_index": 205
+    }
+  }
+}

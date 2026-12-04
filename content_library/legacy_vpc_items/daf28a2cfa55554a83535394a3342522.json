@@ -1,0 +1,71 @@
+{
+  "id": "daf28a2cfa55554a83535394a3342522",
+  "title": "Let our praise to You be as incense",
+  "content_type": "vpc",
+  "text": "Let our praise to You be as incense,\nLet our praise to You be as pillars of Your throne.\nLet our praise to You be as incense,\nAs we come before You and worship You alone.\nAs we see You in Your splendour,\nAs we gaze upon Your majesty,\nAs we join the hosts of angels\nAnd proclaim together Your holiness.\n\nHoly, holy, holy,\nHoly is the Lord.\nHoly, holy, holy,\nHoly is the Lord.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "33ba472eac7cf2d55a04ab58ab11528b22352f7f46eeb57c8310debd173cca97",
+  "created_at": "2026-12-04T02:29:15.428252+00:00",
+  "updated_at": "2026-12-04T02:29:15.428252+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Let our praise to You be as incense,\nLet our praise to You be as pillars of Your throne.\nLet our praise to You be as incense,\nAs we come before You and worship You alone.\nAs we see You in Your splendour,\nAs we gaze upon Your majesty,\nAs we join the hosts of angels\nAnd proclaim together Your holiness.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Holy, holy, holy,\nHoly is the Lord.\nHoly, holy, holy,\nHoly is the Lord.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 326,
+        "guid": "80c7998c-9934-4719-bb99-462c6b4ef48f",
+        "attribution": null,
+        "copyright": "Copyright © 1979 Scripture in Song/Adm. Maranatha Music/Unisong"
+      },
+      "song_index": 325
+    }
+  }
+}

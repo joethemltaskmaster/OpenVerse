@@ -1,0 +1,71 @@
+{
+  "id": "e824e4cee7eb52769024cb17fe56495d",
+  "title": "All heaven declares",
+  "content_type": "vpc",
+  "text": "All heaven declares\nThe glory of the risen Lord.\nWho can compare\nWith the beauty of the Lord?\nForever He will be\nThe Lamb upon the throne.\nI gladly bow the knee\nAnd worship Him alone.\n\nI will proclaim\nThe glory of the risen Lord,\nWho once was slain\nTo reconcile man to God.\nForever You will be\nThe Lamb upon the throne.\nI gladly bow the knee\nAnd worship You alone.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "7be375ce6651cb9c72f3ba1fc3cba775a41b720efdbff530bfbbdca022407d33",
+  "created_at": "2026-12-04T02:29:15.427936+00:00",
+  "updated_at": "2026-12-04T02:29:15.427936+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "All heaven declares\nThe glory of the risen Lord.\nWho can compare\nWith the beauty of the Lord?\nForever He will be\nThe Lamb upon the throne.\nI gladly bow the knee\nAnd worship Him alone.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I will proclaim\nThe glory of the risen Lord,\nWho once was slain\nTo reconcile man to God.\nForever You will be\nThe Lamb upon the throne.\nI gladly bow the knee\nAnd worship You alone.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 10,
+        "guid": "00848cff-b4b0-4206-ace8-1c3daa61ad3a",
+        "attribution": null,
+        "copyright": "Copyright © 1987 Thankyou Music"
+      },
+      "song_index": 9
+    }
+  }
+}

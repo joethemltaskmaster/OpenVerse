@@ -1,0 +1,105 @@
+{
+  "id": "624731942d855ecca67ac07e3ea69bf6",
+  "title": "Keep a flame burning bright",
+  "content_type": "vpc",
+  "text": "Keep a flame burning bright,\nKeep a watch through the night.\nWhen knocks the Saviour, open the door;\nDon’t be a stranger, welcome the Lord.\n\nAt the inn,\nHave you room in your heart for Him?\nAt the inn,\nHave you room in your heart for Him?\n\nPour some wine, break some bread,\nLight a fire in readiness.\nWhen comes the Saviour, His cup adorn;\nDon’t be a stranger, welcome the Lord.\n\nLord, make me a keeper who keeps Your word;\nA servant who serves Christ the One, God’s only Son.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "ca85e2b4fc27955d8864e4a41e4657bd4feb360f69191fbf8a76f13b69f0ce9a",
+  "created_at": "2026-12-04T02:25:03.061208+00:00",
+  "updated_at": "2026-12-04T02:25:03.061208+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Keep a flame burning bright,\nKeep a watch through the night.\nWhen knocks the Saviour, open the door;\nDon’t be a stranger, welcome the Lord.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "At the inn,\nHave you room in your heart for Him?\nAt the inn,\nHave you room in your heart for Him?",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Pour some wine, break some bread,\nLight a fire in readiness.\nWhen comes the Saviour, His cup adorn;\nDon’t be a stranger, welcome the Lord.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Lord, make me a keeper who keeps Your word;\nA servant who serves Christ the One, God’s only Son.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 103,
+        "guid": "60dc00fe-952d-4073-8a0c-9d4b816d9ebe",
+        "attribution": "Mark Niedwiedz",
+        "copyright": "© 2010 Thankyou Music"
+      },
+      "song_index": 102
+    }
+  }
+}

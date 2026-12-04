@@ -1,0 +1,54 @@
+{
+  "id": "a494b55500d3560b955ff64c3f18e81b",
+  "title": "Mighty God",
+  "content_type": "vpc",
+  "text": "Mighty God, gracious King, strong Deliverer;\nYou have heard all our prayers, and You’ve answered;\nSo we give to You our deep appreciation,\nYou’re the living God, You are Lord;\nYou’re the living God, You are Lord.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "02b450be42bec4df4ff2cb6ab1150e04b00737ae06278742d997f9d883597457",
+  "created_at": "2026-12-04T02:29:15.428317+00:00",
+  "updated_at": "2026-12-04T02:29:15.428317+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Mighty God, gracious King, strong Deliverer;\nYou have heard all our prayers, and You’ve answered;\nSo we give to You our deep appreciation,\nYou’re the living God, You are Lord;\nYou’re the living God, You are Lord.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 391,
+        "guid": "2f0115b1-8547-4749-98c9-60b178b528dd",
+        "attribution": null,
+        "copyright": "Copyright © 1987 Thankyou Music"
+      },
+      "song_index": 390
+    }
+  }
+}

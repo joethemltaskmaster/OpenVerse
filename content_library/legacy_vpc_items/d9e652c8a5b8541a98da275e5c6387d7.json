@@ -1,0 +1,54 @@
+{
+  "id": "d9e652c8a5b8541a98da275e5c6387d7",
+  "title": "He is Lord",
+  "content_type": "vpc",
+  "text": "He is Lord, He is Lord,\nHe is risen from the dead\nAnd He is Lord.\nEvery knee shall bow,\nEvery tongue confess\nThat Jesus Christ is Lord.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "03068b5790f8b8012cff4c320fcfd03c4df8c24a558a12e14bf395794707f0ff",
+  "created_at": "2026-12-04T02:29:15.428091+00:00",
+  "updated_at": "2026-12-04T02:29:15.428091+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "He is Lord, He is Lord,\nHe is risen from the dead\nAnd He is Lord.\nEvery knee shall bow,\nEvery tongue confess\nThat Jesus Christ is Lord.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 165,
+        "guid": "5d09a58e-c515-4674-b6e8-f0b8bd9b4ef4",
+        "attribution": null,
+        "copyright": "Author unknown. Copyright control"
+      },
+      "song_index": 164
+    }
+  }
+}

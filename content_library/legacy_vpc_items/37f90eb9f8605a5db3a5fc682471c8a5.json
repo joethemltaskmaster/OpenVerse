@@ -1,0 +1,105 @@
+{
+  "id": "37f90eb9f8605a5db3a5fc682471c8a5",
+  "title": "Hear, O Shepherd",
+  "content_type": "vpc",
+  "text": "Hear, O Shepherd of Your people,\nLet Your face shine and we will be saved.\nShine forth, O God, in this pagan darkness.\nAwaken Your power, and come to restore.\n\nO Lord of hosts, turn again now,\nMake Your church strong to speak out Your word.\nWe’ll not turn back from our great commission\nTo reach the lost and save this land.\n\nLet Your power fall upon us,\nGive strength unto the sons of Your right hand.\nWe now hear the call to seek You,\nAwaken Your power, and come to restore.\n\nO Lord of hosts, turn again now,\nMake Your church strong to speak out Your word.\nWe’ll not turn back from our great commission\nTo reach the lost and save this land.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "55e458fa8ef5a2583fd344aa5c56935c17203b7aa8afdd75828fa19afe44ffd5",
+  "created_at": "2026-12-04T02:29:15.428085+00:00",
+  "updated_at": "2026-12-04T02:29:15.428085+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Hear, O Shepherd of Your people,\nLet Your face shine and we will be saved.\nShine forth, O God, in this pagan darkness.\nAwaken Your power, and come to restore.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "O Lord of hosts, turn again now,\nMake Your church strong to speak out Your word.\nWe’ll not turn back from our great commission\nTo reach the lost and save this land.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Let Your power fall upon us,\nGive strength unto the sons of Your right hand.\nWe now hear the call to seek You,\nAwaken Your power, and come to restore.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "O Lord of hosts, turn again now,\nMake Your church strong to speak out Your word.\nWe’ll not turn back from our great commission\nTo reach the lost and save this land.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 159,
+        "guid": "d48fa7a5-35ee-40ab-bc7c-8b849ca3b914",
+        "attribution": null,
+        "copyright": "Copyright © 1988 Thankyou Music"
+      },
+      "song_index": 158
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "06bf6e1e10ff5ea5a679c38ec9fc96cb",
+  "title": "How precious, O Lord",
+  "content_type": "vpc",
+  "text": "How precious, O Lord,\nIs Your unfailing love,\nWe find refuge in the shadow of Your wings.\nWe feast, Lord Jesus, on the abundance of Your house\nAnd drink from Your river of delights.\nWith You is the fountain of life,\nIn Your light we see light.\nWith You is the fountain of life,\nIn Your light we see light.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "0cd81206475559a13ffc2a8c706340d16d302088d425fe9ac71a20db6012b5f9",
+  "created_at": "2026-12-04T02:29:15.428119+00:00",
+  "updated_at": "2026-12-04T02:29:15.428119+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "How precious, O Lord,\nIs Your unfailing love,\nWe find refuge in the shadow of Your wings.\nWe feast, Lord Jesus, on the abundance of Your house\nAnd drink from Your river of delights.\nWith You is the fountain of life,\nIn Your light we see light.\nWith You is the fountain of life,\nIn Your light we see light.",
+      "level": 0,
+      "line_count": 9,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 193,
+        "guid": "fe79fb51-1e13-4307-abb5-59124ce1ffb4",
+        "attribution": null,
+        "copyright": "Copyright © 1982 Thankyou Music"
+      },
+      "song_index": 192
+    }
+  }
+}

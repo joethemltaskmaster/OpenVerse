@@ -1,0 +1,71 @@
+{
+  "id": "fff2536629585d92813a061ef68be2f7",
+  "title": "O Lord, most Holy God",
+  "content_type": "vpc",
+  "text": "O Lord, most Holy God,\nGreat are Your purposes,\nGreat is Your will for us,\nGreat is Your love.\nAnd we rejoice in You,\nAnd we will sing to You,\nO Father, have Your way,\nYour will be done.\n\nFor You are building\nA temple without hands,\nA city without walls\nEnclosed by fire.\nA place for You to dwell,\nBuilt out of living stones,\nShaped by a Father’s hand\nAnd joined in love.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "f95d15e39bc63596d747c974fe6537598ac67f98421eef296f35993a8dae1974",
+  "created_at": "2026-12-04T02:29:15.428350+00:00",
+  "updated_at": "2026-12-04T02:29:15.428350+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "O Lord, most Holy God,\nGreat are Your purposes,\nGreat is Your will for us,\nGreat is Your love.\nAnd we rejoice in You,\nAnd we will sing to You,\nO Father, have Your way,\nYour will be done.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "For You are building\nA temple without hands,\nA city without walls\nEnclosed by fire.\nA place for You to dwell,\nBuilt out of living stones,\nShaped by a Father’s hand\nAnd joined in love.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 424,
+        "guid": "c8214c91-8c7f-42db-8f97-eb9473a81a66",
+        "attribution": null,
+        "copyright": "Copyright © 1980 Authentic Publishing/Adm. by Kingswaysongs"
+      },
+      "song_index": 423
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "id": "685e0c883d9b5912a4a963328e21cbb9",
+  "title": "At the name of Jesus",
+  "content_type": "vpc",
+  "text": "At the name of Jesus\nEvery knee shall bow,\nEvery tongue confess Him\nKing of glory now;\n’Tis the Father’s pleasure\nWe should call Him Lord,\nWho from the beginning\nWas the mighty Word.\n\nHumbled for a season,\nTo receive a name\nFrom the lips of sinners\nUnto whom He came;\nFaithfully He bore it\nSpotless to the last,\nBrought it back victorious,\nWhen from death He passed.\n\nBore it up triumphant\nWith its human light,\nThrough all ranks of creatures\nTo the central height,\nTo the throne of Godhead,\nTo the Father’s breast,\nFilled it with the glory\nOf that perfect rest.\n\nIn your hearts enthrone Him;\nThere let Him subdue\nAll that is not holy,\nAll that is not true;\nCrown Him as your Captain\nIn temptation’s hour,\nLet His will enfold you\nIn its light and power.\n\nBrothers, this Lord Jesus\nShall return again,\nWith His Father’s glory,\nWith His angel-train;\nFor all wreaths of empire\nMeet upon His brow,\nAnd our hearts confess Him\nKing of glory now.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "442323c1172bf180ff0845b87b86f65db3fd8db5e6b0f5b2821ac1a6ea107209",
+  "created_at": "2026-12-04T02:29:15.427958+00:00",
+  "updated_at": "2026-12-04T02:29:15.427958+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "At the name of Jesus\nEvery knee shall bow,\nEvery tongue confess Him\nKing of glory now;\n’Tis the Father’s pleasure\nWe should call Him Lord,\nWho from the beginning\nWas the mighty Word.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Humbled for a season,\nTo receive a name\nFrom the lips of sinners\nUnto whom He came;\nFaithfully He bore it\nSpotless to the last,\nBrought it back victorious,\nWhen from death He passed.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Bore it up triumphant\nWith its human light,\nThrough all ranks of creatures\nTo the central height,\nTo the throne of Godhead,\nTo the Father’s breast,\nFilled it with the glory\nOf that perfect rest.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "In your hearts enthrone Him;\nThere let Him subdue\nAll that is not holy,\nAll that is not true;\nCrown Him as your Captain\nIn temptation’s hour,\nLet His will enfold you\nIn its light and power.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Brothers, this Lord Jesus\nShall return again,\nWith His Father’s glory,\nWith His angel-train;\nFor all wreaths of empire\nMeet upon His brow,\nAnd our hearts confess Him\nKing of glory now.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 32,
+        "guid": "aef9d4ac-fa0b-480d-9e4a-8a7d1e1ef872",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 31
+    }
+  }
+}

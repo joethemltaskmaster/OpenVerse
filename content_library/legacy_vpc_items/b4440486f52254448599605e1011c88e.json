@@ -1,0 +1,122 @@
+{
+  "id": "b4440486f52254448599605e1011c88e",
+  "title": "We have sung our songs of victory",
+  "content_type": "vpc",
+  "text": "We have sung our songs of victory,\nWe have prayed to You for rain;\nWe have cried for Your compassion\nTo renew the land again.\nNow we’re standing in Your presence,\nMore hungry than before;\nNow we’re on Your steps of mercy,\nAnd we’re knocking at Your door.\n\nHow long before You drench the barren land?\nHow long before we see Your righteous hand?\nHow long before Your name is lifted high?\nHow long before the weeping turns to songs of joy?\n\nLord, we know Your heart is broken\nBy the evil that You see,\nAnd You’ve stayed Your hand of judgement,\nFor You plan to set men free.\nBut the land is still in darkness\nAnd we’ve fled from what is right;\nWe have failed the silent children\nWho will never see the light.\n\nBut I know a day is coming\nWhen the deaf will hear His voice,\nWhen the blind will see their Saviour,\nAnd the lame will leap for joy;\nWhen the widow finds a Husband\nWho will always love His bride,\nAnd the orphan finds a Father\nWho will never leave her side.\n\n(Final chorus)\nHow long before Your glory lights the skies?\nHow long before Your radiance lifts our eyes?\nHow long before Your fragrance fills the air?\nHow long before the earth resounds with songs of joy?",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "45d60db920d35748a2e0ac3063a02f001ea330952103641b0825c8cea68fe38e",
+  "created_at": "2026-12-04T02:25:03.061305+00:00",
+  "updated_at": "2026-12-04T02:25:03.061305+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "We have sung our songs of victory,\nWe have prayed to You for rain;\nWe have cried for Your compassion\nTo renew the land again.\nNow we’re standing in Your presence,\nMore hungry than before;\nNow we’re on Your steps of mercy,\nAnd we’re knocking at Your door.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "How long before You drench the barren land?\nHow long before we see Your righteous hand?\nHow long before Your name is lifted high?\nHow long before the weeping turns to songs of joy?",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Lord, we know Your heart is broken\nBy the evil that You see,\nAnd You’ve stayed Your hand of judgement,\nFor You plan to set men free.\nBut the land is still in darkness\nAnd we’ve fled from what is right;\nWe have failed the silent children\nWho will never see the light.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "But I know a day is coming\nWhen the deaf will hear His voice,\nWhen the blind will see their Saviour,\nAnd the lame will leap for joy;\nWhen the widow finds a Husband\nWho will always love His bride,\nAnd the orphan finds a Father\nWho will never leave her side.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "(Final chorus)\nHow long before Your glory lights the skies?\nHow long before Your radiance lifts our eyes?\nHow long before Your fragrance fills the air?\nHow long before the earth resounds with songs of joy?",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 198,
+        "guid": "a2673710-1629-47b2-9c72-8167ef2849f6",
+        "attribution": "Stuart Townend",
+        "copyright": "© 1997 Thankyou Music"
+      },
+      "song_index": 199
+    }
+  }
+}

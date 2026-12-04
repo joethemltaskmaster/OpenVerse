@@ -1,0 +1,88 @@
+{
+  "id": "439bc4fd6dc05095850439219eaa67ba",
+  "title": "Father, we adore You",
+  "content_type": "vpc",
+  "text": "Father, we adore You,\nWe are Your children gathered here;\nTo be with You is our delight,\nA feast beyond compare.\n\nFather, in Your presence\nThere is such freedom to enjoy.\nWe find in You a lasting peace\nThat nothing can destroy.\n\nYou are the Fountain of life,\nYou are the Fountain of life,\nAnd as we drink, we are more than satisfied\nBy You, O Fountain of life.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "4d06cf401a8ad1dfc421537e0dc74bc20f100797b1affbe941968430f067125d",
+  "created_at": "2026-12-04T02:29:15.428026+00:00",
+  "updated_at": "2026-12-04T02:29:15.428026+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Father, we adore You,\nWe are Your children gathered here;\nTo be with You is our delight,\nA feast beyond compare.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Father, in Your presence\nThere is such freedom to enjoy.\nWe find in You a lasting peace\nThat nothing can destroy.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "You are the Fountain of life,\nYou are the Fountain of life,\nAnd as we drink, we are more than satisfied\nBy You, O Fountain of life.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 100,
+        "guid": "6e160a89-c7bc-4c1c-bdd4-84dfe2148f36",
+        "attribution": null,
+        "copyright": "Copyright © 1989 Thankyou Music"
+      },
+      "song_index": 99
+    }
+  }
+}

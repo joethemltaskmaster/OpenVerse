@@ -1,0 +1,122 @@
+{
+  "id": "70c24be94ac4543c9fce6cb6e280d2db",
+  "title": "I believe in Jesus",
+  "content_type": "vpc",
+  "text": "I believe in Jesus:\nI believe He is the Son of God.\nI believe He died and rose again,\nI believe He paid for us all.\n\n(Men) And I believe He’s here now,\n(Women) I believe that He is here,\n(All) Standing in our midst.\n(Men) Here with the power to heal now,\n(Women) With the power to heal,\n(All) And the grace to forgive.\n\nI believe in You, Lord;\nI believe You are the Son of God.\nI believe You died and rose again,\nI believe You paid for us all.\n\n(Men) And I believe You’re here now,\n(Women) I believe that You’re here,\n(All) Standing in our midst.\n(Men) Here with the power to heal now,\n(Women) With the power to heal,\n(All) And the grace to forgive.\n\nI believe in You, Lord;\nI believe You are the Son of God.\nI believe You died and rose again,\nI believe You paid for us all.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "68a0afd142dbe278832922ad2e159a28c4ed412c3a36184440750215aa077094",
+  "created_at": "2026-12-04T02:29:15.428129+00:00",
+  "updated_at": "2026-12-04T02:29:15.428129+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "I believe in Jesus:\nI believe He is the Son of God.\nI believe He died and rose again,\nI believe He paid for us all.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "(Men) And I believe He’s here now,\n(Women) I believe that He is here,\n(All) Standing in our midst.\n(Men) Here with the power to heal now,\n(Women) With the power to heal,\n(All) And the grace to forgive.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I believe in You, Lord;\nI believe You are the Son of God.\nI believe You died and rose again,\nI believe You paid for us all.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "(Men) And I believe You’re here now,\n(Women) I believe that You’re here,\n(All) Standing in our midst.\n(Men) Here with the power to heal now,\n(Women) With the power to heal,\n(All) And the grace to forgive.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I believe in You, Lord;\nI believe You are the Son of God.\nI believe You died and rose again,\nI believe You paid for us all.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 203,
+        "guid": "d94bc012-ef5d-44a5-afd3-c6018b0b6ced",
+        "attribution": null,
+        "copyright": "Copyright © 1987 Mercy/Vineyard Publishing/Adm. Song Solutions CopyCare"
+      },
+      "song_index": 202
+    }
+  }
+}

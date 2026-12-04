@@ -1,0 +1,173 @@
+{
+  "id": "994462b0d2175abda85e7f2a870afe81",
+  "title": "To You we bring our hymn of praise",
+  "content_type": "vpc",
+  "text": "To You we bring our hymn of praise;\nGlory be to God.\nHearts and hands together raised;\nGlory be to God.\n\nWho spoke before the dawn of time;\nGlory be to God.\nVeil of darkness torn by light;\nGlory be to God.\n\nAnd with unceasing voice all heaven sings,\n‘Glory be to God.’\nThe anthem of the Lord's redeemed:\nGlory be to God.\n\nYou purchased captives for Your saints;\nGlory be to God.\nAnd opened wide the kingdom gates;\nGlory be to God.\n\nYou overcame the sting of death;\nGlory be to God,\nAnd clothed us in Christ’s righteousness;\nGlory be to God.\n\nAnd all Your children cry with loud acclaim,\n‘Glory be to God.’\nSing, O church, Your sweet refrain:\nGlory be to God.\n\nGlory, glory, glory,\nGlory forever and ever.\nGlory, glory, glory,\nGlory forever and ever.\n\nFather, Spirit, risen Son;\nGlory be to God.\nWho was and is and is to come;\nGlory be to God.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "aff5c44a4381aa18e6e2c579b3411c2d4123d2f10aaecc7207809330311f5109",
+  "created_at": "2026-12-04T02:25:03.061299+00:00",
+  "updated_at": "2026-12-04T02:25:03.061299+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "To You we bring our hymn of praise;\nGlory be to God.\nHearts and hands together raised;\nGlory be to God.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Who spoke before the dawn of time;\nGlory be to God.\nVeil of darkness torn by light;\nGlory be to God.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "And with unceasing voice all heaven sings,\n‘Glory be to God.’\nThe anthem of the Lord's redeemed:\nGlory be to God.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "You purchased captives for Your saints;\nGlory be to God.\nAnd opened wide the kingdom gates;\nGlory be to God.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "You overcame the sting of death;\nGlory be to God,\nAnd clothed us in Christ’s righteousness;\nGlory be to God.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "And all Your children cry with loud acclaim,\n‘Glory be to God.’\nSing, O church, Your sweet refrain:\nGlory be to God.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 6,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Glory, glory, glory,\nGlory forever and ever.\nGlory, glory, glory,\nGlory forever and ever.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Father, Spirit, risen Son;\nGlory be to God.\nWho was and is and is to come;\nGlory be to God.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 7,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 7,
+        "videopsalm_section": {
+          "ID": 7,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 192,
+        "guid": "64b3e7ad-846b-41cd-880f-177ef9166fa8",
+        "attribution": "Stuart Townend, Matt Maher & Kelly Minter",
+        "copyright": "© 2007 Thankyou Music"
+      },
+      "song_index": 193
+    }
+  }
+}

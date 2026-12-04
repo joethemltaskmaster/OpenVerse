@@ -1,0 +1,122 @@
+{
+  "id": "05e7faac62605ed4bb69fefd8af57e09",
+  "title": "O for a heart to praise my God",
+  "content_type": "vpc",
+  "text": "O for a heart to praise my God,\nA heart from sin set free;\nA heart that always feels Thy blood\nSo freely shed for me;\n\nA heart resigned, submissive, meek,\nMy great Redeemer’s throne,\nWhere only Christ is heard to speak,\nWhere Jesus reigns alone;\n\nA humble, lowly, contrite heart,\nBelieving, true, and clean;\nWhich neither life nor death can part\nFrom Him who dwells within;\n\nA heart in every thought renewed,\nAnd full of love divine;\nPerfect and right, and pure, and good:\nA copy, Lord, of Thine.\n\nThy nature, gracious Lord, impart;\nCome quickly from above;\nWrite Thy new name upon my heart,\nThy new best name of love.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "89a9866dc9a5002db2ead2f2be98d1ad3658993171f0732be95a2019eed7c86d",
+  "created_at": "2026-12-04T02:29:15.428337+00:00",
+  "updated_at": "2026-12-04T02:29:15.428337+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "O for a heart to praise my God,\nA heart from sin set free;\nA heart that always feels Thy blood\nSo freely shed for me;",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "A heart resigned, submissive, meek,\nMy great Redeemer’s throne,\nWhere only Christ is heard to speak,\nWhere Jesus reigns alone;",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "A humble, lowly, contrite heart,\nBelieving, true, and clean;\nWhich neither life nor death can part\nFrom Him who dwells within;",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "A heart in every thought renewed,\nAnd full of love divine;\nPerfect and right, and pure, and good:\nA copy, Lord, of Thine.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Thy nature, gracious Lord, impart;\nCome quickly from above;\nWrite Thy new name upon my heart,\nThy new best name of love.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 411,
+        "guid": "501f7dbb-3d83-4929-8649-41c30ca53f39",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 410
+    }
+  }
+}

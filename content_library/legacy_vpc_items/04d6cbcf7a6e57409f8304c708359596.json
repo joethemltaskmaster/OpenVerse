@@ -1,0 +1,105 @@
+{
+  "id": "04d6cbcf7a6e57409f8304c708359596",
+  "title": "Name of all majesty",
+  "content_type": "vpc",
+  "text": "Name of all majesty,\nFathomless mystery,\nKing of the ages\nBy angels adored;\nPower and authority,\nSplendour and dignity,\nBow to His mastery –\nJesus is Lord!\n\nChild of our destiny,\nGod from eternity,\nLove of the Father\nOn sinners outpoured;\nSee now what God has done,\nSending His only Son,\nChrist the belovèd One –\nJesus is Lord!\n\nSaviour of Calvary,\nCostliest victory,\nDarkness defeated\nAnd Eden restored;\nBorn as a man to die,\nNailed to a cross on high,\nCold in the grave to lie –\nJesus is Lord!\n\nSource of all sovereignty,\nLight, immortality,\nLife everlasting\nAnd heaven assured;\nSo with the ransomed, we\nPraise Him eternally,\nChrist in His majesty –\nJesus is Lord!",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "01dbd8bf0481386128616bf78d9200881f1d9d8e5d8b097aa07eb89003107c3e",
+  "created_at": "2026-12-04T02:25:03.061238+00:00",
+  "updated_at": "2026-12-04T02:25:03.061238+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Name of all majesty,\nFathomless mystery,\nKing of the ages\nBy angels adored;\nPower and authority,\nSplendour and dignity,\nBow to His mastery –\nJesus is Lord!",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Child of our destiny,\nGod from eternity,\nLove of the Father\nOn sinners outpoured;\nSee now what God has done,\nSending His only Son,\nChrist the belovèd One –\nJesus is Lord!",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Saviour of Calvary,\nCostliest victory,\nDarkness defeated\nAnd Eden restored;\nBorn as a man to die,\nNailed to a cross on high,\nCold in the grave to lie –\nJesus is Lord!",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Source of all sovereignty,\nLight, immortality,\nLife everlasting\nAnd heaven assured;\nSo with the ransomed, we\nPraise Him eternally,\nChrist in His majesty –\nJesus is Lord!",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 133,
+        "guid": "148f2a07-5016-4fc1-964a-e1aecb0f6f8e",
+        "attribution": "Timothy Dudley-Smith",
+        "copyright": "© Timothy Dudley-Smith, Reproduced by permission of Oxford University Press"
+      },
+      "song_index": 132
+    }
+  }
+}

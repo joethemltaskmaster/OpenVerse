@@ -1,0 +1,173 @@
+{
+  "id": "36f89c215b2c5d179aa3e10c7a8cda84",
+  "title": "O Lord my God!",
+  "content_type": "vpc",
+  "text": "O Lord my God! when I in awesome wonder\nConsider all the works Thy hand hath made,\nI see the stars, I hear the mighty thunder,\nThy power throughout the universe displayed:\n\nThen sings my soul, my Saviour God to Thee,\nHow great Thou art! How great Thou art!\nThen sings my soul, my Saviour God, to Thee,\nHow great Thou art! How great Thou art!\n\nWhen through the woods and forest glades I wander\nAnd hear the birds sing sweetly in the trees;\nWhen I look down from lofty mountain grandeur,\nAnd hear the brook, and feel the gentle breeze;\n\nThen sings my soul, my Saviour God to Thee,\nHow great Thou art! How great Thou art!\nThen sings my soul, my Saviour God, to Thee,\nHow great Thou art! How great Thou art!\n\nAnd when I think that God His Son not sparing,\nSent Him to die—I scarce can take it in.\nThat on the cross my burden gladly bearing,\nHe bled and died to take away my sin:\n\nThen sings my soul, my Saviour God to Thee,\nHow great Thou art! How great Thou art!\nThen sings my soul, my Saviour God, to Thee,\nHow great Thou art! How great Thou art!\n\nWhen Christ shall come with shout of acclamation\nAnd take me home—what joy shall fill my heart!\nThen shall I bow in humble adoration\nAnd there proclaim, my God, how great Thou art!\n\nThen sings my soul, my Saviour God to Thee,\nHow great Thou art! How great Thou art!\nThen sings my soul, my Saviour God, to Thee,\nHow great Thou art! How great Thou art!",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "52de1c30c2a68025d3e22d6c3dd4827de953d1742e1b72aaee75b152b04dbe32",
+  "created_at": "2026-12-04T02:29:15.428351+00:00",
+  "updated_at": "2026-12-04T02:29:15.428351+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "O Lord my God! when I in awesome wonder\nConsider all the works Thy hand hath made,\nI see the stars, I hear the mighty thunder,\nThy power throughout the universe displayed:",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Then sings my soul, my Saviour God to Thee,\nHow great Thou art! How great Thou art!\nThen sings my soul, my Saviour God, to Thee,\nHow great Thou art! How great Thou art!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "When through the woods and forest glades I wander\nAnd hear the birds sing sweetly in the trees;\nWhen I look down from lofty mountain grandeur,\nAnd hear the brook, and feel the gentle breeze;",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Then sings my soul, my Saviour God to Thee,\nHow great Thou art! How great Thou art!\nThen sings my soul, my Saviour God, to Thee,\nHow great Thou art! How great Thou art!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "And when I think that God His Son not sparing,\nSent Him to die—I scarce can take it in.\nThat on the cross my burden gladly bearing,\nHe bled and died to take away my sin:",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Then sings my soul, my Saviour God to Thee,\nHow great Thou art! How great Thou art!\nThen sings my soul, my Saviour God, to Thee,\nHow great Thou art! How great Thou art!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "When Christ shall come with shout of acclamation\nAnd take me home—what joy shall fill my heart!\nThen shall I bow in humble adoration\nAnd there proclaim, my God, how great Thou art!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Then sings my soul, my Saviour God to Thee,\nHow great Thou art! How great Thou art!\nThen sings my soul, my Saviour God, to Thee,\nHow great Thou art! How great Thou art!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 7,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 7,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 425,
+        "guid": "8120a6a9-b7c8-4e86-afee-25586f042c0e",
+        "attribution": null,
+        "copyright": "Copyright © 1953 The Stuart Hine Trust/Kingsway Communications Ltd"
+      },
+      "song_index": 424
+    }
+  }
+}

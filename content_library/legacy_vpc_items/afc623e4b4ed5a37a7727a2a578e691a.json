@@ -1,0 +1,54 @@
+{
+  "id": "afc623e4b4ed5a37a7727a2a578e691a",
+  "title": "Faithful one",
+  "content_type": "vpc",
+  "text": "Faithful one, so unchanging,\nAgeless One, You’re my Rock of peace.\nLord of all, I depend on You,\nI call out to You again and again.\nI call out to You again and again.\nYou are my rock in times of trouble.\nYou lift me up when I fall down.\nAll through the storm Your love is the anchor,\nMy hope is in You alone.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "58f355f54a359a267de226a4578de59dd5db2ad80a700f4b79bc943d6520d73f",
+  "created_at": "2026-12-04T02:29:15.428015+00:00",
+  "updated_at": "2026-12-04T02:29:15.428015+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Faithful one, so unchanging,\nAgeless One, You’re my Rock of peace.\nLord of all, I depend on You,\nI call out to You again and again.\nI call out to You again and again.\nYou are my rock in times of trouble.\nYou lift me up when I fall down.\nAll through the storm Your love is the anchor,\nMy hope is in You alone.",
+      "level": 0,
+      "line_count": 9,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 89,
+        "guid": "82fdcdf0-814a-490a-9626-b505a6aa80f8",
+        "attribution": null,
+        "copyright": "Copyright © 1989 Mercy/Vineyard Publishing/ Adm. Song Solutions CopyCare"
+      },
+      "song_index": 88
+    }
+  }
+}

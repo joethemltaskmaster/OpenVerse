@@ -1,0 +1,122 @@
+{
+  "id": "a03e6ebeaeef56a188d99a4ec5436769",
+  "title": "Angel voices ever singing",
+  "content_type": "vpc",
+  "text": "Angel voices ever singing\nRound Thy throne of light,\nAngel harps forever ringing,\nRest not day nor night;\nThousands only live to bless Thee,\nAnd confess Thee\nLord of might.\n\nThou who art beyond the farthest\nMortal eye can scan,\nCan it be that Thou regardest\nSongs of sinful man?\nCan we know that Thou art near us\nAnd wilt hear us?\nYes, we can.\n\nYes, we know that Thou rejoicest\nO’er each work of Thine;\nThou didst ears and hands and voices\nFor Thy praise design;\nCraftsman’s art and music’s measure\nFor Thy pleasure\nAll combine.\n\nIn Thy house, great God, we offer\nOf Thine own to Thee,\nAnd for Thine acceptance proffer,\nAll unworthily,\nHearts and minds and hands and voices\nIn our choicest\nPsalmody.\n\nHonour, glory, might, and merit\nThine shall ever be,\nFather, Son, and Holy Spirit,\nBlessèd Trinity.\nOf the best that Thou hast given\nEarth and heaven\nRender Thee.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "f96f7ed9f4a1655303949f2745c2879298dc3ac9dd5820de915879bd76b6ecb3",
+  "created_at": "2026-12-04T02:29:15.427950+00:00",
+  "updated_at": "2026-12-04T02:29:15.427950+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Angel voices ever singing\nRound Thy throne of light,\nAngel harps forever ringing,\nRest not day nor night;\nThousands only live to bless Thee,\nAnd confess Thee\nLord of might.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Thou who art beyond the farthest\nMortal eye can scan,\nCan it be that Thou regardest\nSongs of sinful man?\nCan we know that Thou art near us\nAnd wilt hear us?\nYes, we can.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Yes, we know that Thou rejoicest\nO’er each work of Thine;\nThou didst ears and hands and voices\nFor Thy praise design;\nCraftsman’s art and music’s measure\nFor Thy pleasure\nAll combine.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "In Thy house, great God, we offer\nOf Thine own to Thee,\nAnd for Thine acceptance proffer,\nAll unworthily,\nHearts and minds and hands and voices\nIn our choicest\nPsalmody.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Honour, glory, might, and merit\nThine shall ever be,\nFather, Son, and Holy Spirit,\nBlessèd Trinity.\nOf the best that Thou hast given\nEarth and heaven\nRender Thee.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 24,
+        "guid": "66792e29-ca3f-4f89-a223-c8b9cc2b570e",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 23
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "id": "130d9c5f0a7951259515bfe39748b104",
+  "title": "The angel Gabriel from heaven came",
+  "content_type": "vpc",
+  "text": "The angel Gabriel from heaven came,\nHis wings as drifted snow, his eyes as flame.\n‘From God, all hail,’ the angel said to Mary,\n‘Most highly favoured lady!’ Gloria!\n\n‘Fear not, for you shall bear a holy child,\nBy Him shall we to God be reconciled;\nHis name shall be Emmanuel, the long-foretold:\nMost highly favoured lady!’ Gloria!\n\nThen gentle Mary humbly bowed her head:\n‘To me be as it pleases God,’ she said,\n‘My soul shall praise and magnify His holy name.’\nMost highly favoured lady! Gloria!\n\n‘And so,’ she said, ‘how happy I shall be!\nAll generations will remember me;\nFor God has kept His promises to Israel.’\nMost highly favoured lady! Gloria!\n\nOf her, Emmanuel – the Christ – was born\nIn Bethlehem, upon that Christmas morn.\nAnd Christian folk throughout the world will ever say,\n‘Most highly favoured lady! Gloria!’",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "caeff706b221745726ec15f3be1c5cad4308b45c1fc9a8dc0d27d72b80dde68f",
+  "created_at": "2026-12-04T02:25:03.061282+00:00",
+  "updated_at": "2026-12-04T02:25:03.061282+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "The angel Gabriel from heaven came,\nHis wings as drifted snow, his eyes as flame.\n‘From God, all hail,’ the angel said to Mary,\n‘Most highly favoured lady!’ Gloria!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "‘Fear not, for you shall bear a holy child,\nBy Him shall we to God be reconciled;\nHis name shall be Emmanuel, the long-foretold:\nMost highly favoured lady!’ Gloria!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Then gentle Mary humbly bowed her head:\n‘To me be as it pleases God,’ she said,\n‘My soul shall praise and magnify His holy name.’\nMost highly favoured lady! Gloria!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "‘And so,’ she said, ‘how happy I shall be!\nAll generations will remember me;\nFor God has kept His promises to Israel.’\nMost highly favoured lady! Gloria!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Of her, Emmanuel – the Christ – was born\nIn Bethlehem, upon that Christmas morn.\nAnd Christian folk throughout the world will ever say,\n‘Most highly favoured lady! Gloria!’",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 176,
+        "guid": "63e10574-57ab-4492-900f-e000f41e8222",
+        "attribution": "S. Baring Gould (1834–1924)",
+        "copyright": "© in this version Word & Music/Adm. by The Jubilate Group"
+      },
+      "song_index": 176
+    }
+  }
+}

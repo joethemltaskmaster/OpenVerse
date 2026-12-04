@@ -1,0 +1,71 @@
+{
+  "id": "cc3f8900ba0050a2b395748aa6545c1c",
+  "title": "There is power in the name of Jesus",
+  "content_type": "vpc",
+  "text": "There is power in the name of Jesus;\nWe believe in His name.\nWe have called on the name of Jesus;\nWe are saved! We are saved!\nAt His name the demons flee.\nAt His name captives are freed.\nFor there is no other name that is higher\nThan Jesus!\n\nThere is power in the name of Jesus,\nLike a sword in our hands.\nWe declare in the name of Jesus,\nWe shall stand! We shall stand!\nAt His name God’s enemies\nShall be crushed beneath our feet.\nFor there is no other name that is higher\nThan Jesus!",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "da1ff3bd3c8edb701e0c1049211b87318c48b719228242cb33c4a2e7301f9b70",
+  "created_at": "2026-12-04T02:29:15.428471+00:00",
+  "updated_at": "2026-12-04T02:29:15.428471+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "There is power in the name of Jesus;\nWe believe in His name.\nWe have called on the name of Jesus;\nWe are saved! We are saved!\nAt His name the demons flee.\nAt His name captives are freed.\nFor there is no other name that is higher\nThan Jesus!",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "There is power in the name of Jesus,\nLike a sword in our hands.\nWe declare in the name of Jesus,\nWe shall stand! We shall stand!\nAt His name God’s enemies\nShall be crushed beneath our feet.\nFor there is no other name that is higher\nThan Jesus!",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 545,
+        "guid": "a9970e9a-0cc9-4274-8d5e-1d0e7c2e7a64",
+        "attribution": null,
+        "copyright": "Copyright © 1989 Thankyou Music"
+      },
+      "song_index": 544
+    }
+  }
+}

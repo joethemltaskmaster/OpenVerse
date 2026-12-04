@@ -1,0 +1,156 @@
+{
+  "id": "3a470ab6f67e59c19acbee49b91543fb",
+  "title": "Love came down at christmas time",
+  "content_type": "vpc",
+  "text": "Love came down at christmas time,\nLove all lovely, Love divine.\nStar and angels gave the sign:\nLove came down for us.\n\nBorn into a time of war,\nChoosing to be with the poor,\nOur Saviour on a bed of straw,\nLove came down for us.\n\n‘Glory in the highest,’\nHear the angels sing.\n‘Peace on earth to all mankind,\nOn whom His favour rests.’\n\nClothed in frail humanity,\nTo this world that we might see\nThe greatest gift in history:\nLove came down for us.\n\n‘Glory in the highest,’\nHear the angels sing.\n‘Peace on earth to all mankind,\nOn whom His favour rests,\nHis favour rests,\nHis favour rests,\nHis favour rests.’\n\nIn the darkness light still shines,\nBringing hope to all mankind.\nLove be yours and love be mine;\nLove came down for us.\n\nLove came down for us.\nJesus, Saviour,\nName above all names.\nWonderful Counsellor,\nPrince of Peace,\nMighty God.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "d487d568b66ee5ef3bd7f07891a58e06902d266b5735b911335745e8d6d715ff",
+  "created_at": "2026-12-04T02:25:03.061228+00:00",
+  "updated_at": "2026-12-04T02:25:03.061228+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Love came down at christmas time,\nLove all lovely, Love divine.\nStar and angels gave the sign:\nLove came down for us.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Born into a time of war,\nChoosing to be with the poor,\nOur Saviour on a bed of straw,\nLove came down for us.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "‘Glory in the highest,’\nHear the angels sing.\n‘Peace on earth to all mankind,\nOn whom His favour rests.’",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Clothed in frail humanity,\nTo this world that we might see\nThe greatest gift in history:\nLove came down for us.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "‘Glory in the highest,’\nHear the angels sing.\n‘Peace on earth to all mankind,\nOn whom His favour rests,\nHis favour rests,\nHis favour rests,\nHis favour rests.’",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "In the darkness light still shines,\nBringing hope to all mankind.\nLove be yours and love be mine;\nLove came down for us.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Love came down for us.\nJesus, Saviour,\nName above all names.\nWonderful Counsellor,\nPrince of Peace,\nMighty God.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 123,
+        "guid": "8be6bd63-0d81-4bda-81da-27ad943362d6",
+        "attribution": "Bryn Haworth, Verse 1 words: Christina Rossetti (1830–94)",
+        "copyright": "© 2002 Thankyou Music"
+      },
+      "song_index": 122
+    }
+  }
+}

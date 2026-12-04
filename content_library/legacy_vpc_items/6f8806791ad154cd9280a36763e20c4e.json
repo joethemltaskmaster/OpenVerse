@@ -1,0 +1,88 @@
+{
+  "id": "6f8806791ad154cd9280a36763e20c4e",
+  "title": "You, O Lord",
+  "content_type": "vpc",
+  "text": "You, O Lord, rich in mercy,\nBecause of Your great love.\nYou, O Lord, so loved us,\nEven when we were dead in our sins.\n\n(Men)\nYou made us alive together with Christ,\nAnd raised us up together with Him,\nAnd seated us with Him in heavenly places,\nAnd raised us up together with Him,\nAnd seated us with Him in heavenly places in Christ.\n\n(Women)\nYou made us alive together with Christ,\nAnd raised us up,\nAnd seated us,\nAnd raised us up,\nAnd seated us in Christ.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "2dd600f61bd0b2489b36e9888a9109bf0ec6958f17876c3a70ab276ea8d41e21",
+  "created_at": "2026-12-04T02:29:15.428561+00:00",
+  "updated_at": "2026-12-04T02:29:15.428561+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "You, O Lord, rich in mercy,\nBecause of Your great love.\nYou, O Lord, so loved us,\nEven when we were dead in our sins.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "(Men)\nYou made us alive together with Christ,\nAnd raised us up together with Him,\nAnd seated us with Him in heavenly places,\nAnd raised us up together with Him,\nAnd seated us with Him in heavenly places in Christ.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "(Women)\nYou made us alive together with Christ,\nAnd raised us up,\nAnd seated us,\nAnd raised us up,\nAnd seated us in Christ.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 635,
+        "guid": "0fcb9885-bf1a-42c6-9369-01f614f4f2d6",
+        "attribution": null,
+        "copyright": "Copyright © 1986 Thankyou Music"
+      },
+      "song_index": 634
+    }
+  }
+}

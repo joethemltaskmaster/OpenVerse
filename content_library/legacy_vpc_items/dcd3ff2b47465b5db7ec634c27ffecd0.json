@@ -1,0 +1,207 @@
+{
+  "id": "dcd3ff2b47465b5db7ec634c27ffecd0",
+  "title": "I want to walk with Jesus Christ",
+  "content_type": "vpc",
+  "text": "I want to walk with Jesus Christ\nAll the days I live of this life on earth;\nTo give to Him complete control\nOf body and of soul.\n\nFollow Him, follow Him, yield your life to Him,\nHe has conquered death, He is King of kings;\nAccept the joy which He gives to those\nWho yield their lives to Him.\n\nI want to learn to speak to Him,\nTo pray to Him, confess my sin;\nTo open my life and let Him in,\nFor joy will then be mine:\n\nFollow Him, follow Him, yield your life to Him,\nHe has conquered death, He is King of kings;\nAccept the joy which He gives to those\nWho yield their lives to Him.\n\nI want to learn to speak of Him,\nMy life must show that He lives in me;\nMy deeds, my thoughts, my words must speak\nAll of His love for me:\n\nFollow Him, follow Him, yield your life to Him,\nHe has conquered death, He is King of kings;\nAccept the joy which He gives to those\nWho yield their lives to Him.\n\nI want to learn to read His word,\nFor this is how I know the way\nTo live my life as pleases Him,\nIn holiness and joy:\n\nFollow Him, follow Him, yield your life to Him,\nHe has conquered death, He is King of kings;\nAccept the joy which He gives to those\nWho yield their lives to Him.\n\nO Holy Spirit of the Lord,\nEnter now into this heart of mine;\nTake full control of my selfish will,\nAnd make me wholly Thine:\n\nFollow Him, follow Him, yield your life to Him,\nHe has conquered death, He is King of kings;\nAccept the joy which He gives to those\nWho yield their lives to Him.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "1f17acc37d26af68f59aecd4b2950a6750a615571c3632eab96ef023d93ab5d5",
+  "created_at": "2026-12-04T02:29:15.428187+00:00",
+  "updated_at": "2026-12-04T02:29:15.428187+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "I want to walk with Jesus Christ\nAll the days I live of this life on earth;\nTo give to Him complete control\nOf body and of soul.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Follow Him, follow Him, yield your life to Him,\nHe has conquered death, He is King of kings;\nAccept the joy which He gives to those\nWho yield their lives to Him.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I want to learn to speak to Him,\nTo pray to Him, confess my sin;\nTo open my life and let Him in,\nFor joy will then be mine:",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Follow Him, follow Him, yield your life to Him,\nHe has conquered death, He is King of kings;\nAccept the joy which He gives to those\nWho yield their lives to Him.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I want to learn to speak of Him,\nMy life must show that He lives in me;\nMy deeds, my thoughts, my words must speak\nAll of His love for me:",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Follow Him, follow Him, yield your life to Him,\nHe has conquered death, He is King of kings;\nAccept the joy which He gives to those\nWho yield their lives to Him.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I want to learn to read His word,\nFor this is how I know the way\nTo live my life as pleases Him,\nIn holiness and joy:",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Follow Him, follow Him, yield your life to Him,\nHe has conquered death, He is King of kings;\nAccept the joy which He gives to those\nWho yield their lives to Him.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 7,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 7,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "O Holy Spirit of the Lord,\nEnter now into this heart of mine;\nTake full control of my selfish will,\nAnd make me wholly Thine:",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 8,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 8,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Follow Him, follow Him, yield your life to Him,\nHe has conquered death, He is King of kings;\nAccept the joy which He gives to those\nWho yield their lives to Him.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 9,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 9,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 261,
+        "guid": "b8b5fbfa-80ed-4d67-a18d-0fd36e76d2ea",
+        "attribution": null,
+        "copyright": "Copyright © 1964 Clive Simmonds"
+      },
+      "song_index": 260
+    }
+  }
+}

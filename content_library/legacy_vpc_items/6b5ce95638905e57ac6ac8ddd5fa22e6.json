@@ -1,0 +1,88 @@
+{
+  "id": "6b5ce95638905e57ac6ac8ddd5fa22e6",
+  "title": "He walked where i walk",
+  "content_type": "vpc",
+  "text": "He walked where i walk, (echo)\nHe stood where I stand, (echo)\nHe felt what I feel, (echo)\nHe understands. (echo)\nHe knows my frailty, (echo)\nShared my humanity, (echo)\nTempted in every way, (echo)\nYet without sin. (echo)\n\nGod with us, so close to us.\nGod with us, Immanuel!\nGod with us, so close to us.\nGod with us, Immanuel!\n\nOne of a hated race, (echo)\nStung by the prejudice, (echo)\nSuffering injustice, (echo)\nYet He forgives. (echo)\nWept for my wasted years, (echo)\nPaid for my wickedness, (echo)\nHe died in my place (echo)\nThat I might live. (echo)",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "5e23608ce405d741f604a4cadddb3cf6981e73190d8f9715bad1c172bc28c22e",
+  "created_at": "2026-12-04T02:25:03.061177+00:00",
+  "updated_at": "2026-12-04T02:25:03.061177+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "He walked where i walk, (echo)\nHe stood where I stand, (echo)\nHe felt what I feel, (echo)\nHe understands. (echo)\nHe knows my frailty, (echo)\nShared my humanity, (echo)\nTempted in every way, (echo)\nYet without sin. (echo)",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "God with us, so close to us.\nGod with us, Immanuel!\nGod with us, so close to us.\nGod with us, Immanuel!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "One of a hated race, (echo)\nStung by the prejudice, (echo)\nSuffering injustice, (echo)\nYet He forgives. (echo)\nWept for my wasted years, (echo)\nPaid for my wickedness, (echo)\nHe died in my place (echo)\nThat I might live. (echo)",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 72,
+        "guid": "0d1ac881-1543-49ff-97c8-8adef935e7bb",
+        "attribution": "Graham Kendrick",
+        "copyright": "© 1988 Make Way Music"
+      },
+      "song_index": 71
+    }
+  }
+}

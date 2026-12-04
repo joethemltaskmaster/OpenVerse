@@ -1,0 +1,54 @@
+{
+  "id": "644e0f40d486541e9dbcd6e0cc789637",
+  "title": "Almighty God",
+  "content_type": "vpc",
+  "text": "Almighty God, we bring You praise\nFor Your Son, the Word of God,\nBy whose power the world was made,\nBy whose blood we are redeemed.\nMorning Star, the Father’s glory,\nWe now worship and adore You.\nIn our hearts Your light has risen;\nJesus, Lord, we worship You.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "bd8a6e6f824c0b089366bdc964215c8a61a93f28671673e3cbf3ed71cbc951d9",
+  "created_at": "2026-12-04T02:29:15.427942+00:00",
+  "updated_at": "2026-12-04T02:29:15.427942+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Almighty God, we bring You praise\nFor Your Son, the Word of God,\nBy whose power the world was made,\nBy whose blood we are redeemed.\nMorning Star, the Father’s glory,\nWe now worship and adore You.\nIn our hearts Your light has risen;\nJesus, Lord, we worship You.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 16,
+        "guid": "bf6ba778-38ce-40e3-bad6-ab3543a7ca8a",
+        "attribution": null,
+        "copyright": "Copyright © 1983 Thankyou Music"
+      },
+      "song_index": 15
+    }
+  }
+}

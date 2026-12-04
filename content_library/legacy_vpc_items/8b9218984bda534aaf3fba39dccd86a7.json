@@ -1,0 +1,122 @@
+{
+  "id": "8b9218984bda534aaf3fba39dccd86a7",
+  "title": "You are the First",
+  "content_type": "vpc",
+  "text": "You are the First, You go before;\nYou are the Last, Lord, You’re the encore.\nYour name’s in lights for all to see;\nThe starry host declare Your glory.\n\nGlory in the highest,\nGlory in the highest,\nGlory in the highest.\n\nApart from You there is no God,\nLight of the World, the bright and morning star.\nYour name will shine for all to see;\nYou are the One, You are my glory.\n\nAnd no one else could ever compare\nTo You, Lord.\nAll the earth together declare:\nGlory in the highest,\nGlory in the highest,\nGlory in the highest\nTo You, Lord,\nTo You, Lord.\n\nAll the earth will sing Your praise –\nThe moon and stars, the sun and rain.\nEvery nation will proclaim\nThat You are God and You will reign.\nSo glory, glory, hallelujah.\nGlory, glory to You, Lord.\nGlory, glory, hallelujah.\nHallelujah.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "d885f52157d8fa83e8d649744a85b5370813fd8900d8216e56ea1a906b03453c",
+  "created_at": "2026-12-04T02:25:03.061322+00:00",
+  "updated_at": "2026-12-04T02:25:03.061322+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "You are the First, You go before;\nYou are the Last, Lord, You’re the encore.\nYour name’s in lights for all to see;\nThe starry host declare Your glory.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Glory in the highest,\nGlory in the highest,\nGlory in the highest.",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Apart from You there is no God,\nLight of the World, the bright and morning star.\nYour name will shine for all to see;\nYou are the One, You are my glory.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "And no one else could ever compare\nTo You, Lord.\nAll the earth together declare:\nGlory in the highest,\nGlory in the highest,\nGlory in the highest\nTo You, Lord,\nTo You, Lord.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "All the earth will sing Your praise –\nThe moon and stars, the sun and rain.\nEvery nation will proclaim\nThat You are God and You will reign.\nSo glory, glory, hallelujah.\nGlory, glory to You, Lord.\nGlory, glory, hallelujah.\nHallelujah.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 215,
+        "guid": "12bc9fbd-163a-41c0-8cbd-87d5ea7ceccd",
+        "attribution": "Matt Redman, Jesse Reeves, Daniel Carson, Ed Cash & Chris Tomlin",
+        "copyright": "© 2006 Thankyou Music/worshiptogether.com Songs/sixsteps Music/Adm. by kingswaysongs.com/Alletrop Music/Adm. by Song Solutions CopyCare"
+      },
+      "song_index": 216
+    }
+  }
+}

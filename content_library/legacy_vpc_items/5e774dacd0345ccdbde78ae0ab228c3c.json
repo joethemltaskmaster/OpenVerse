@@ -1,0 +1,88 @@
+{
+  "id": "5e774dacd0345ccdbde78ae0ab228c3c",
+  "title": "I lift my voice",
+  "content_type": "vpc",
+  "text": "I lift my voice to praise Your name,\nThat through my life I might proclaim\nThe praises of the One who reigns:\nJesus, my Lord.\n\nLike a mighty flame that burns so bright,\nI am a bearer of His light.\nNo longer I, for He is my life:\nJesus, my Lord.\n\nJesus, Jesus, alive in me.\nJesus, Jesus, setting me free.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "4cac49996ab12737e75aa5926b0dea302d20ecf2131e8e1ab34e78f7e8fdaf4b",
+  "created_at": "2026-12-04T02:29:15.428150+00:00",
+  "updated_at": "2026-12-04T02:29:15.428150+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "I lift my voice to praise Your name,\nThat through my life I might proclaim\nThe praises of the One who reigns:\nJesus, my Lord.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Like a mighty flame that burns so bright,\nI am a bearer of His light.\nNo longer I, for He is my life:\nJesus, my Lord.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Jesus, Jesus, alive in me.\nJesus, Jesus, setting me free.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 224,
+        "guid": "ffeb69ff-d756-4625-9b57-e5abf69ec716",
+        "attribution": null,
+        "copyright": "Copyright © 1985 Thankyou Music"
+      },
+      "song_index": 223
+    }
+  }
+}

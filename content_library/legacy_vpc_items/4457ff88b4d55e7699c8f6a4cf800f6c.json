@@ -1,0 +1,71 @@
+{
+  "id": "4457ff88b4d55e7699c8f6a4cf800f6c",
+  "title": "Give me life, Holy Spirit",
+  "content_type": "vpc",
+  "text": "Give me life, Holy Spirit,\nGuide my steps in Your sight;\nHelp me always give You pleasure,\nKeep me walking in Your light.\nGive me life, Holy Spirit,\nFill me now, make us one;\nI will dwell with You forever,\nIn the Father and the Son.\n\nI will dwell with You,\nI will dwell with You.\nI will dwell with You\nIn the Father and the Son.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "4aa576a7e46a2b02eeb49eb7b1e8a32f94d37e65015548aa287fccf723d7356f",
+  "created_at": "2026-12-04T02:29:15.428049+00:00",
+  "updated_at": "2026-12-04T02:29:15.428049+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Give me life, Holy Spirit,\nGuide my steps in Your sight;\nHelp me always give You pleasure,\nKeep me walking in Your light.\nGive me life, Holy Spirit,\nFill me now, make us one;\nI will dwell with You forever,\nIn the Father and the Son.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I will dwell with You,\nI will dwell with You.\nI will dwell with You\nIn the Father and the Son.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 123,
+        "guid": "b87ae85a-2414-4d9f-9072-b44cdb76b6ba",
+        "attribution": null,
+        "copyright": "Copyright © 1987 Mercy/Vineyard Publishing/Adm. Song Solutions CopyCare"
+      },
+      "song_index": 122
+    }
+  }
+}

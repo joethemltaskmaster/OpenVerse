@@ -1,0 +1,54 @@
+{
+  "id": "133a2166884f50a880f060b31478a560",
+  "title": "We place You on the highest place",
+  "content_type": "vpc",
+  "text": "We place You on the highest place,\nFor You are the great High Priest,\nWe place You high above all else;\nAnd we come to You and worship at Your feet.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "6c166866618ffefac3ba9ec5f67a9057f1548fafab736a0a26e3c4348572fb54",
+  "created_at": "2026-12-04T02:29:15.428510+00:00",
+  "updated_at": "2026-12-04T02:29:15.428510+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "We place You on the highest place,\nFor You are the great High Priest,\nWe place You high above all else;\nAnd we come to You and worship at Your feet.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 584,
+        "guid": "f9ab1402-6a65-463b-b40a-4dbc2c63fd46",
+        "attribution": null,
+        "copyright": "Copyright © 1983 Scripture in Song/Adm. Maranatha Music/Unisong"
+      },
+      "song_index": 583
+    }
+  }
+}

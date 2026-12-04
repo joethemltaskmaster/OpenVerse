@@ -1,0 +1,122 @@
+{
+  "id": "e2a3286edd0f50efa4e9862023677663",
+  "title": "The day Thou gavest, Lord, is ended",
+  "content_type": "vpc",
+  "text": "The day Thou gavest, Lord, is ended,\nThe darkness falls at Thy behest;\nTo Thee our morning hymns ascended,\nThy praise shall sanctify our rest.\n\nWe thank Thee that Thy church unsleeping,\nWhile earth rolls onward into light,\nThrough all the world her watch is keeping,\nAnd rests not now by day or night.\n\nAs o’er each continent and island\nThe dawn leads on another day,\nThe voice of prayer is never silent,\nNor dies the strain of praise away.\n\nThe sun that bids us rest is waking\nOur brethren ’neath the western sky,\nAnd hour by hour fresh lips are making\nThy wondrous doings heard on high.\n\nSo be it, Lord! Thy throne shall never,\nLike earth’s proud empires, pass away;\nThy kingdom stands, and grows for ever,\nTill all Thy creatures own Thy sway.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "c848ee6a81e1c2989a4855708a2a9d8b21b28aaa355614ea3da296c5df10afc0",
+  "created_at": "2026-12-04T02:29:15.428453+00:00",
+  "updated_at": "2026-12-04T02:29:15.428453+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "The day Thou gavest, Lord, is ended,\nThe darkness falls at Thy behest;\nTo Thee our morning hymns ascended,\nThy praise shall sanctify our rest.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We thank Thee that Thy church unsleeping,\nWhile earth rolls onward into light,\nThrough all the world her watch is keeping,\nAnd rests not now by day or night.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "As o’er each continent and island\nThe dawn leads on another day,\nThe voice of prayer is never silent,\nNor dies the strain of praise away.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "The sun that bids us rest is waking\nOur brethren ’neath the western sky,\nAnd hour by hour fresh lips are making\nThy wondrous doings heard on high.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "So be it, Lord! Thy throne shall never,\nLike earth’s proud empires, pass away;\nThy kingdom stands, and grows for ever,\nTill all Thy creatures own Thy sway.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 527,
+        "guid": "397383fe-1a91-4bad-8474-6044f0938247",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 526
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "58e62d8d34f15547870d4aea4389dc9e",
+  "title": "Let God speak",
+  "content_type": "vpc",
+  "text": "Let God speak and I will listen,\nLet God speak, there’s things I’m needing to put right.\nLet God speak and I will obey what He says,\nPlease God, I want to hear Your voice tonight.\n\nLord I want to hear Your voice,\nLord I want to hear Your voice,\nLord I want to hear Your voice\nTonight, tonight.\n\nLet God speak and I will listen,\nLet God speak, there’s things I’m needing to put right.\nLet God speak and I will obey what He says,\nPlease God, I want to hear Your voice tonight.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "21a3c1bc4679ffe003545772ec15323f0646ee95f88ae78999a24f2b8efe6e3a",
+  "created_at": "2026-12-04T02:29:15.428250+00:00",
+  "updated_at": "2026-12-04T02:29:15.428250+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Let God speak and I will listen,\nLet God speak, there’s things I’m needing to put right.\nLet God speak and I will obey what He says,\nPlease God, I want to hear Your voice tonight.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Lord I want to hear Your voice,\nLord I want to hear Your voice,\nLord I want to hear Your voice\nTonight, tonight.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Let God speak and I will listen,\nLet God speak, there’s things I’m needing to put right.\nLet God speak and I will obey what He says,\nPlease God, I want to hear Your voice tonight.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 324,
+        "guid": "331fc26c-bbe1-4eb8-96e5-720ed3143134",
+        "attribution": null,
+        "copyright": "Copyright © 1982 Thankyou Music"
+      },
+      "song_index": 323
+    }
+  }
+}

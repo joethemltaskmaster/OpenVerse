@@ -1,0 +1,105 @@
+{
+  "id": "787c4e38692a5bcb973551d10f50aeca",
+  "title": "No-one but You, Lord",
+  "content_type": "vpc",
+  "text": "No-one but You, Lord,\nCan satisfy the longing in my heart.\nNothing I do, Lord,\nCan take the place of drawing near to You.\n\nOnly You can fill my deepest longing,\nOnly You can breathe in me new life;\nOnly You can fill my heart with laughter,\nOnly You can answer my heart’s cry.\n\nFather, I love You,\nCome satisfy the longing in my heart.\nFill me, overwhelm me,\nUntil I know Your love deep in my heart.\n\nOnly You can fill my deepest longing,\nOnly You can breathe in me new life;\nOnly You can fill my heart with laughter,\nOnly You can answer my heart’s cry.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "57c5b709896e224cca44f1fb71c0f347a77cd6b59a0c560bac7f4509f1ae60ad",
+  "created_at": "2026-12-04T02:29:15.428328+00:00",
+  "updated_at": "2026-12-04T02:29:15.428328+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "No-one but You, Lord,\nCan satisfy the longing in my heart.\nNothing I do, Lord,\nCan take the place of drawing near to You.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Only You can fill my deepest longing,\nOnly You can breathe in me new life;\nOnly You can fill my heart with laughter,\nOnly You can answer my heart’s cry.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Father, I love You,\nCome satisfy the longing in my heart.\nFill me, overwhelm me,\nUntil I know Your love deep in my heart.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Only You can fill my deepest longing,\nOnly You can breathe in me new life;\nOnly You can fill my heart with laughter,\nOnly You can answer my heart’s cry.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 402,
+        "guid": "227eddae-fa17-4049-aac1-be93d4fcc300",
+        "attribution": null,
+        "copyright": "Copyright © 1988 Mercy/Vineyard Publishing/Adm. Song Solutions CopyCare"
+      },
+      "song_index": 401
+    }
+  }
+}

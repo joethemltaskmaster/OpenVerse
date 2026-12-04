@@ -1,0 +1,105 @@
+{
+  "id": "4af8a2f001d15aaaa28a0067d1da3619",
+  "title": "We believe",
+  "content_type": "vpc",
+  "text": "We believe in God the Father,\nMaker of the universe,\nAnd in Christ His Son our Saviour,\nCome to us by virgin birth.\nWe believe He died to save us,\nBore our sins, was crucified.\nThen from death He rose victorious,\nAscended to the Father’s side.\n\nJesus, Lord of all, Lord of all,\nJesus, Lord of all, Lord of all,\nJesus, Lord of all, Lord of all,\nJesus, Lord of all, Lord of all.\nName above all names,\nName above all names.\n(Last time only)\nName above all names.\n\nWe believe He sends His Spirit,\nOn His church with gifts of power.\nGod His word of truth affirming,\nSends us to the nations now.\nHe will come again in glory,\nJudge the living and the dead.\nEvery knee shall bow before Him,\nThen must every tongue confess.\n\nJesus, Lord of all, Lord of all,\nJesus, Lord of all, Lord of all,\nJesus, Lord of all, Lord of all,\nJesus, Lord of all, Lord of all.\nName above all names,\nName above all names.\n(Last time only)\nName above all names.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "cf77b4c9b4a686690769b7d0c22699045f0aaff794dfa15f3cd31442cb2ba2d7",
+  "created_at": "2026-12-04T02:29:15.428498+00:00",
+  "updated_at": "2026-12-04T02:29:15.428498+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "We believe in God the Father,\nMaker of the universe,\nAnd in Christ His Son our Saviour,\nCome to us by virgin birth.\nWe believe He died to save us,\nBore our sins, was crucified.\nThen from death He rose victorious,\nAscended to the Father’s side.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Jesus, Lord of all, Lord of all,\nJesus, Lord of all, Lord of all,\nJesus, Lord of all, Lord of all,\nJesus, Lord of all, Lord of all.\nName above all names,\nName above all names.\n(Last time only)\nName above all names.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We believe He sends His Spirit,\nOn His church with gifts of power.\nGod His word of truth affirming,\nSends us to the nations now.\nHe will come again in glory,\nJudge the living and the dead.\nEvery knee shall bow before Him,\nThen must every tongue confess.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Jesus, Lord of all, Lord of all,\nJesus, Lord of all, Lord of all,\nJesus, Lord of all, Lord of all,\nJesus, Lord of all, Lord of all.\nName above all names,\nName above all names.\n(Last time only)\nName above all names.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 572,
+        "guid": "540adf74-782c-4bbe-8585-226aac6c8bdd",
+        "attribution": null,
+        "copyright": "Copyright © 1986 Thankyou Music"
+      },
+      "song_index": 571
+    }
+  }
+}

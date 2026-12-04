@@ -1,0 +1,105 @@
+{
+  "id": "ba0a5bedc88a5756b5355f914bc59db3",
+  "title": "We greet the dawn with celebrations",
+  "content_type": "vpc",
+  "text": "We greet the dawn with celebrations,\nAll we’ve lived in expectation,\nFor the One who brings salvation:\nAt last, He’s come!\nLet us worship Him this morning,\nBow our grateful hearts before Him,\nFor the virgin’s child who’s born is\nThe promised One.\nWelcome heaven’s King.\nMen and angels sing:\n\nGlory to God,\nGlory to God,\nGlory to God in the highest!\nGlory to God,\nGlory to God,\nOn earth, peace, goodwill to men!\n\nLift your voice in adoration,\nLet your praise ring through the nations.\nThe deep desire of all the ages is with us now.\nGood news for the least and lowly:\nChrist the Lord, the Father’s only Son,\nHas come to make a holy joyful sound.\nLet our anthems rise,\nFill the earthly skies.\n\nThe Prince of Peace is here today!\nOh, the Prince of Peace is here today!\nOh, can’t you hear creation say:",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "101c3166db201f2993fbd63a07d6eb2d1abc624c95cd8427be8e1314a9e98f88",
+  "created_at": "2026-12-04T02:25:03.061303+00:00",
+  "updated_at": "2026-12-04T02:25:03.061303+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "We greet the dawn with celebrations,\nAll we’ve lived in expectation,\nFor the One who brings salvation:\nAt last, He’s come!\nLet us worship Him this morning,\nBow our grateful hearts before Him,\nFor the virgin’s child who’s born is\nThe promised One.\nWelcome heaven’s King.\nMen and angels sing:",
+      "level": 0,
+      "line_count": 10,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Glory to God,\nGlory to God,\nGlory to God in the highest!\nGlory to God,\nGlory to God,\nOn earth, peace, goodwill to men!",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Lift your voice in adoration,\nLet your praise ring through the nations.\nThe deep desire of all the ages is with us now.\nGood news for the least and lowly:\nChrist the Lord, the Father’s only Son,\nHas come to make a holy joyful sound.\nLet our anthems rise,\nFill the earthly skies.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "The Prince of Peace is here today!\nOh, the Prince of Peace is here today!\nOh, can’t you hear creation say:",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 196,
+        "guid": "9cfe162d-e087-4567-9f04-b95a4e76ae22",
+        "attribution": "Don Poythress & Tony Wood",
+        "copyright": "© 2009 Integrity's Hosanna! Music/Cedar Sides/Pure Poythress/Songs of Extreme/Admin. by Integrity Music Europe/New Spring/Row J Seat 9 Songs/Adm. by Song Solutions CopyCare"
+      },
+      "song_index": 197
+    }
+  }
+}

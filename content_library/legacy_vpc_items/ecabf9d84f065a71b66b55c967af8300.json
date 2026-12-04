@@ -1,0 +1,190 @@
+{
+  "id": "ecabf9d84f065a71b66b55c967af8300",
+  "title": "There’s a sound on the wind",
+  "content_type": "vpc",
+  "text": "There’s a sound on the wind like a victory song,\nListen now, let it rest on your soul.\nIt’s a song that I learned from a heavenly King,\nIt’s the song of a battle royal.\n\nThere’s a loud shout of victory that leaps from our hearts\nAs we wait for our conquering King.\nThere’s a triumph resounding from dark ages past\nTo the victory song we now sing.\n\nCome on heaven’s children,\nThe city is in sight.\nThere will be no sadness\nOn the other side.\n\nThere’ll be crowns for the conquerors and white robes to wear,\nThere will be no more sorrow or pain.\nAnd the battles of earth shall be lost in the sight\nOf the glorious Lamb that was slain.\n\nCome on heaven’s children,\nThe city is in sight.\nThere will be no sadness\nOn the other side.\n\nNow the King of the ages approaches the earth,\nHe will burst through the gates of the sky,\nAnd all men shall bow down to His beautiful name,\nWe shall rise with a shout, we shall fly!\n\nCome on, heaven’s children,\nThe city is in sight.\nThere will be no sadness\nOn the other side.\n\nNow the King of the ages approaches the earth,\nHe will burst through the gates of the sky,\nAnd all men shall bow down to His beautiful name\nWe shall rise with a shout, we shall fly!\n\nCome on, heaven’s children,\nThe city is in sight.\nThere will be no sadness\nOn the other side.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "fe4da8c6181a7494944c50cf4d147831c7b164c871cc7be60578a72a919ee367",
+  "created_at": "2026-12-04T02:29:15.428473+00:00",
+  "updated_at": "2026-12-04T02:29:15.428473+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "There’s a sound on the wind like a victory song,\nListen now, let it rest on your soul.\nIt’s a song that I learned from a heavenly King,\nIt’s the song of a battle royal.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "There’s a loud shout of victory that leaps from our hearts\nAs we wait for our conquering King.\nThere’s a triumph resounding from dark ages past\nTo the victory song we now sing.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Come on heaven’s children,\nThe city is in sight.\nThere will be no sadness\nOn the other side.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "There’ll be crowns for the conquerors and white robes to wear,\nThere will be no more sorrow or pain.\nAnd the battles of earth shall be lost in the sight\nOf the glorious Lamb that was slain.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Come on heaven’s children,\nThe city is in sight.\nThere will be no sadness\nOn the other side.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Now the King of the ages approaches the earth,\nHe will burst through the gates of the sky,\nAnd all men shall bow down to His beautiful name,\nWe shall rise with a shout, we shall fly!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Come on, heaven’s children,\nThe city is in sight.\nThere will be no sadness\nOn the other side.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Now the King of the ages approaches the earth,\nHe will burst through the gates of the sky,\nAnd all men shall bow down to His beautiful name\nWe shall rise with a shout, we shall fly!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 7,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 7,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Come on, heaven’s children,\nThe city is in sight.\nThere will be no sadness\nOn the other side.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 8,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 8,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 547,
+        "guid": "9f133c03-46b4-4ba2-8885-6d59093ba0af",
+        "attribution": null,
+        "copyright": "Copyright © 1978 Thankyou Music"
+      },
+      "song_index": 546
+    }
+  }
+}

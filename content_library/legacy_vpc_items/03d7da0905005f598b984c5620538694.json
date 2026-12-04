@@ -1,0 +1,122 @@
+{
+  "id": "03d7da0905005f598b984c5620538694",
+  "title": "A child is born tonight",
+  "content_type": "vpc",
+  "text": "A child is born tonight in Bethlehem,\nHis mother holds Him close and sings a sweet lullaby.\nAll the world lays sleeping,\nUnaware that God Himself has come in the night.\n\nThe shepherds tremble as the angels sing,\nAnd in their song the voice of God speaks peace to the world.\nA miracle has happened,\nGod has come and God has spoken,\nBut the miracle has only just begun.\n\nAnd the God who spoke is speaking still,\nAnd the God who came still comes;\nAnd the miracle that happened\nStill happens in the heart that will believe\nAnd receive the miracle of Christmas.\n\nSo come to Bethlehem again and see\nThe One who’s come to rescue us, our Saviour and King.\nBring your past, the joy, the sorrow,\nAll your hope to find tomorrow,\nAnd hear the words again:\n‘Fear not and know that God is near.’\n\nBelieve the miracle of Christmas,\nWill you believe?",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "c4c535a76d834a1665d0eb78fb5f31cd6a878ea7e2c6e84a5bd69bf944570f61",
+  "created_at": "2026-12-04T02:25:03.061106+00:00",
+  "updated_at": "2026-12-04T02:25:03.061106+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "A child is born tonight in Bethlehem,\nHis mother holds Him close and sings a sweet lullaby.\nAll the world lays sleeping,\nUnaware that God Himself has come in the night.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "The shepherds tremble as the angels sing,\nAnd in their song the voice of God speaks peace to the world.\nA miracle has happened,\nGod has come and God has spoken,\nBut the miracle has only just begun.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "And the God who spoke is speaking still,\nAnd the God who came still comes;\nAnd the miracle that happened\nStill happens in the heart that will believe\nAnd receive the miracle of Christmas.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "So come to Bethlehem again and see\nThe One who’s come to rescue us, our Saviour and King.\nBring your past, the joy, the sorrow,\nAll your hope to find tomorrow,\nAnd hear the words again:\n‘Fear not and know that God is near.’",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Believe the miracle of Christmas,\nWill you believe?",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 1,
+        "guid": "c1302239-fba8-49c2-98e4-d4b74aeddbe0",
+        "attribution": "Steven Curtis Chapman",
+        "copyright": "© 2005 Peach Hill Songs/Sparrow Song/EMICMP/Small Stone Media BV Holland/Adm. by Song Solutions Daybreak"
+      },
+      "song_index": 0
+    }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "id": "6d6efea724e55a98a001ac01fe6793de",
+  "title": "Led like a Lamb",
+  "content_type": "vpc",
+  "text": "Led like a Lamb to the slaughter\nIn silence and shame,\nThere on Your back You carried a world\nOf violence and pain.\nBleeding, dying, bleeding, dying.\n\nYou’re alive, You’re alive,\nYou have risen, Alleluia!\nAnd the power and the glory is given,\nAlleluia, Jesus, to You.\n\nAt break of dawn, poor Mary,\nStill weeping she came,\nWhen through her grief she heard Yourvoice\nNow speaking her name.\nMary, Master, Mary, Master!\n\nYou’re alive, You’re alive,\nYou have risen, Alleluia!\nAnd the power and the glory is given,\nAlleluia, Jesus, to You.\n\nAt the right hand of the Father\nNow seated on high\nYou have begun Your eternal reign\nOf justice and joy.\nGlory, glory, glory, glory.\n\nYou’re alive, You’re alive,\nYou have risen, Alleluia!\nAnd the power and the glory is given,\nAlleluia, Jesus, to You.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "52803abe28e88ec002fdd023f7ed5b324c9051ca67ff7e2acdad2e3532501a66",
+  "created_at": "2026-12-04T02:29:15.428248+00:00",
+  "updated_at": "2026-12-04T02:29:15.428248+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Led like a Lamb to the slaughter\nIn silence and shame,\nThere on Your back You carried a world\nOf violence and pain.\nBleeding, dying, bleeding, dying.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "You’re alive, You’re alive,\nYou have risen, Alleluia!\nAnd the power and the glory is given,\nAlleluia, Jesus, to You.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "At break of dawn, poor Mary,\nStill weeping she came,\nWhen through her grief she heard Yourvoice\nNow speaking her name.\nMary, Master, Mary, Master!",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "You’re alive, You’re alive,\nYou have risen, Alleluia!\nAnd the power and the glory is given,\nAlleluia, Jesus, to You.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "At the right hand of the Father\nNow seated on high\nYou have begun Your eternal reign\nOf justice and joy.\nGlory, glory, glory, glory.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "You’re alive, You’re alive,\nYou have risen, Alleluia!\nAnd the power and the glory is given,\nAlleluia, Jesus, to You.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 322,
+        "guid": "a1de07b6-e379-4b9c-8686-925fc7e3041a",
+        "attribution": null,
+        "copyright": "Copyright © 1983 Thankyou Music"
+      },
+      "song_index": 321
+    }
+  }
+}

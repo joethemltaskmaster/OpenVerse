@@ -1,0 +1,139 @@
+{
+  "id": "50fc87afc19c5123a1435dccf110c4a0",
+  "title": "The head that once was crowned with thorns",
+  "content_type": "vpc",
+  "text": "The head that once was crowned with thorns\nIs crowned with glory now;\nA royal diadem adorns\nThe mighty Victor’s brow.\n\nThe highest place that heaven affords\nIs His by sovereign right,\nThe King of kings, the Lord of lords,\nAnd heaven’s eternal light.\n\nThe joy of all who dwell above,\nThe joy of all below,\nTo whom He manifests His love,\nAnd grants His name to know.\n\nTo them the cross, with all its shame,\nWith all its grace, is given;\nTheir name an everlasting name,\nTheir joy the joy of heaven.\n\nThey suffer with their Lord below,\nThey reign with Him above;\nTheir profit and their joy to know\nThe mystery of His love.\n\nThe cross He bore is life and health,\nThough shame and death to Him;\nHis people’s hope, His people’s wealth,\nTheir everlasting theme.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "c5f8fea5287d9ff2955141770abbf6ff264d771f414652080c85f341a0b39fdb",
+  "created_at": "2026-12-04T02:29:15.428457+00:00",
+  "updated_at": "2026-12-04T02:29:15.428457+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "The head that once was crowned with thorns\nIs crowned with glory now;\nA royal diadem adorns\nThe mighty Victor’s brow.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "The highest place that heaven affords\nIs His by sovereign right,\nThe King of kings, the Lord of lords,\nAnd heaven’s eternal light.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "The joy of all who dwell above,\nThe joy of all below,\nTo whom He manifests His love,\nAnd grants His name to know.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "To them the cross, with all its shame,\nWith all its grace, is given;\nTheir name an everlasting name,\nTheir joy the joy of heaven.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "They suffer with their Lord below,\nThey reign with Him above;\nTheir profit and their joy to know\nThe mystery of His love.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "The cross He bore is life and health,\nThough shame and death to Him;\nHis people’s hope, His people’s wealth,\nTheir everlasting theme.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 6,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 531,
+        "guid": "6fb23832-8744-41f8-ad35-1c1761501ce4",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 530
+    }
+  }
+}

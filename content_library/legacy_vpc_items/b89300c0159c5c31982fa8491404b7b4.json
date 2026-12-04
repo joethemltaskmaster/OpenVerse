@@ -1,0 +1,139 @@
+{
+  "id": "b89300c0159c5c31982fa8491404b7b4",
+  "title": "We have a gospel to proclaim",
+  "content_type": "vpc",
+  "text": "We have a gospel to proclaim,\nGood news for all throughout the earth;\nThe gospel of a Saviour’s name:\nWe sing His glory, tell His worth.\n\nTell of His birth at Bethlehem,\nNot in a royal house or hall\nBut in a stable dark and dim:\nThe Word made flesh, a light for all.\n\nTell of His death at Calvary,\nHated by those He came to save;\nIn lonely suffering on the cross\nFor all He loved, His life He gave.\n\nTell of that glorious Easter morn:\nEmpty the tomb, for He was free.\nHe broke the power of death and hell\nThat we might share His victory.\n\nTell of His reign at God’s right hand,\nBy all creation glorified;\nHe sends His Spirit on His church\nTo live for Him, the Lamb who died.\n\nNow we rejoice to name Him King:\nJesus is Lord of all the earth;\nThis gospel message we proclaim:\nWe sing His glory, tell His worth.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "9482d8c5ab20aed338b003c7c4761d7990f5ec0d93da0c4839492f2afc922c8d",
+  "created_at": "2026-12-04T02:25:03.061304+00:00",
+  "updated_at": "2026-12-04T02:25:03.061304+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "We have a gospel to proclaim,\nGood news for all throughout the earth;\nThe gospel of a Saviour’s name:\nWe sing His glory, tell His worth.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Tell of His birth at Bethlehem,\nNot in a royal house or hall\nBut in a stable dark and dim:\nThe Word made flesh, a light for all.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Tell of His death at Calvary,\nHated by those He came to save;\nIn lonely suffering on the cross\nFor all He loved, His life He gave.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Tell of that glorious Easter morn:\nEmpty the tomb, for He was free.\nHe broke the power of death and hell\nThat we might share His victory.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Tell of His reign at God’s right hand,\nBy all creation glorified;\nHe sends His Spirit on His church\nTo live for Him, the Lamb who died.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Now we rejoice to name Him King:\nJesus is Lord of all the earth;\nThis gospel message we proclaim:\nWe sing His glory, tell His worth.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 6,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 197,
+        "guid": "e825f6e4-012f-478e-aca6-00fbbaf1c67c",
+        "attribution": "Edward J. Burns",
+        "copyright": "© 1968 Edward J. Burns"
+      },
+      "song_index": 198
+    }
+  }
+}

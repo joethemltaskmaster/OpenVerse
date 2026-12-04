@@ -1,0 +1,105 @@
+{
+  "id": "883ad6628e1b52b683b80c2911404af7",
+  "title": "Every bit of history",
+  "content_type": "vpc",
+  "text": "Every bit of history,\nAnd every single breath we breathe\nHas led us here, and brought us to our knees.\nFrom carrying the curse we bear,\nAnd praying that He’s heard our prayers\nTo set us free, oh, set us free.\n’Cause we could never get back home with broken hearts;\nSo home has come to meet us where we are.\n\nSo sing, for God is with us,\nSing, He has come to serve us,\nSing, He will never leave us;\nGlory in the highest!\nEverybody sing to the One who is our King,\nHe has come to bring redemption to us,\nGod is with us;\nGlory in the highest!\nEverybody sing.\n\nFor we have found our hope again\nIn the Son of God and Son of Man,\nThis Saviour King is changing all we know.\nBy carrying the curse we bear,\nFor everybody everywhere,\nHe lived and died and brought us life,\nAnd we will rise to meet Him in the sky.\n\nJesus, Jesus,\nOur Emmanuel,\nGod is with us now.\nJesus, Jesus,\nOur Emmanuel,\nGod is with us now.\n’Cause we could never get back home with broken hearts;\nSo home has come to us.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "0a69c1c32e7d69c8895cd80bf689bc1035199dbb8cc37e620ab99cb2b7410816",
+  "created_at": "2026-12-04T02:25:03.061141+00:00",
+  "updated_at": "2026-12-04T02:25:03.061141+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Every bit of history,\nAnd every single breath we breathe\nHas led us here, and brought us to our knees.\nFrom carrying the curse we bear,\nAnd praying that He’s heard our prayers\nTo set us free, oh, set us free.\n’Cause we could never get back home with broken hearts;\nSo home has come to meet us where we are.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "So sing, for God is with us,\nSing, He has come to serve us,\nSing, He will never leave us;\nGlory in the highest!\nEverybody sing to the One who is our King,\nHe has come to bring redemption to us,\nGod is with us;\nGlory in the highest!\nEverybody sing.",
+      "level": 0,
+      "line_count": 9,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "For we have found our hope again\nIn the Son of God and Son of Man,\nThis Saviour King is changing all we know.\nBy carrying the curse we bear,\nFor everybody everywhere,\nHe lived and died and brought us life,\nAnd we will rise to meet Him in the sky.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Jesus, Jesus,\nOur Emmanuel,\nGod is with us now.\nJesus, Jesus,\nOur Emmanuel,\nGod is with us now.\n’Cause we could never get back home with broken hearts;\nSo home has come to us.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 36,
+        "guid": "e6d6e053-57bf-4c7d-892c-4f4d90e40c22",
+        "attribution": "Jeff Pardo & Josh Wilson",
+        "copyright": "© 2009 Meaux Hits/EMICMP/Simple Tense Songs/ Simpleville Music/ Small Stone Media BV Holland/Adm. by Song Solutions CopyCare"
+      },
+      "song_index": 35
+    }
+  }
+}

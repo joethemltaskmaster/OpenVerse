@@ -1,0 +1,139 @@
+{
+  "id": "3af6728759b156c5a081726bb8980e08",
+  "title": "One shall tell another",
+  "content_type": "vpc",
+  "text": "One shall tell another,\nAnd he shall tell his friend,\nHusbands, wives and children\nShall come following on.\nFrom house to house in families\nShall more be gathered in,\nAnd lights will shine in every street,\nSo warm and welcoming.\n\nCome on in and taste the new wine,\nThe wine of the kingdom,\nThe wine of the kingdom of God.\nHere is healing and forgiveness,\nThe wine of the kingdom,\nThe wine of the kingdom of God.\n\nCompassion of the Father\nIs ready now to flow,\nThrough acts of love and mercy\nWe must let it show.\nHe turns now from His anger\nTo show a smiling face,\nAnd longs that men should stand beneath\nThe fountain of His grace.\n\nCome on in and taste the new wine,\nThe wine of the kingdom,\nThe wine of the kingdom of God.\nHere is healing and forgiveness,\nThe wine of the kingdom,\nThe wine of the kingdom of God.\n\nHe longs to do much more than\nOur faith has yet allowed,\nTo thrill us and surprise us\nWith His sovereign power.\nWhere darkness has been darkest\nThe brightest light will shine,\nHis invitation comes to us,\nIt’s yours and it is mine.\n\nCome on in and taste the new wine,\nThe wine of the kingdom,\nThe wine of the kingdom of God.\nHere is healing and forgiveness,\nThe wine of the kingdom,\nThe wine of the kingdom of God.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "07661136be7649fab4b37f9c5c109ac316f63585e8f5091f449a14ef27982431",
+  "created_at": "2026-12-04T02:29:15.428365+00:00",
+  "updated_at": "2026-12-04T02:29:15.428365+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "One shall tell another,\nAnd he shall tell his friend,\nHusbands, wives and children\nShall come following on.\nFrom house to house in families\nShall more be gathered in,\nAnd lights will shine in every street,\nSo warm and welcoming.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Come on in and taste the new wine,\nThe wine of the kingdom,\nThe wine of the kingdom of God.\nHere is healing and forgiveness,\nThe wine of the kingdom,\nThe wine of the kingdom of God.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Compassion of the Father\nIs ready now to flow,\nThrough acts of love and mercy\nWe must let it show.\nHe turns now from His anger\nTo show a smiling face,\nAnd longs that men should stand beneath\nThe fountain of His grace.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Come on in and taste the new wine,\nThe wine of the kingdom,\nThe wine of the kingdom of God.\nHere is healing and forgiveness,\nThe wine of the kingdom,\nThe wine of the kingdom of God.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He longs to do much more than\nOur faith has yet allowed,\nTo thrill us and surprise us\nWith His sovereign power.\nWhere darkness has been darkest\nThe brightest light will shine,\nHis invitation comes to us,\nIt’s yours and it is mine.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Come on in and taste the new wine,\nThe wine of the kingdom,\nThe wine of the kingdom of God.\nHere is healing and forgiveness,\nThe wine of the kingdom,\nThe wine of the kingdom of God.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 439,
+        "guid": "a3dcc4ce-f904-4aee-bcd2-5e82006b5dc5",
+        "attribution": null,
+        "copyright": "Copyright © 1981Thankyou Music"
+      },
+      "song_index": 438
+    }
+  }
+}

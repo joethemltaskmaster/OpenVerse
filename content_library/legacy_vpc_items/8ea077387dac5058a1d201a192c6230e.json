@@ -1,0 +1,54 @@
+{
+  "id": "8ea077387dac5058a1d201a192c6230e",
+  "title": "Such love!",
+  "content_type": "vpc",
+  "text": "Such love! Such grace!\nMakes the pieces come falling into place,\nBreaks through the darkness,\nTurns on the light,\nMaking blindness give way to sight.\nYour love has conquered,\nHas set us free\nTo become all You’ve called us to be,\nHealing the wounded, making us stand,\nBringing peace and a sword in our hand.\nAnd no power in the universe\nCan separate us from the love of God.\nWe’re Yours forever\nWith nothing to fear,\nWilling slaves to the love that brought us here.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "df817b1f636b26a0e7768c023624f40e689c75f6314c7450299a7e8ad070a7c6",
+  "created_at": "2026-12-04T02:29:15.428441+00:00",
+  "updated_at": "2026-12-04T02:29:15.428441+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Such love! Such grace!\nMakes the pieces come falling into place,\nBreaks through the darkness,\nTurns on the light,\nMaking blindness give way to sight.\nYour love has conquered,\nHas set us free\nTo become all You’ve called us to be,\nHealing the wounded, making us stand,\nBringing peace and a sword in our hand.\nAnd no power in the universe\nCan separate us from the love of God.\nWe’re Yours forever\nWith nothing to fear,\nWilling slaves to the love that brought us here.",
+      "level": 0,
+      "line_count": 15,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 515,
+        "guid": "3c5d8134-9402-4433-ba7e-2fc738eddac9",
+        "attribution": null,
+        "copyright": "Copyright © 1982 Thankyou Music"
+      },
+      "song_index": 514
+    }
+  }
+}

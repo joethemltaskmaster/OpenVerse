@@ -1,0 +1,105 @@
+{
+  "id": "1d7496f019c35a6b950ed5b123fa39eb",
+  "title": "I have found",
+  "content_type": "vpc",
+  "text": "I have found such joy in my salvation\nSince I gave my heart to You,\nI have found the reason I’m living,\nSo in love, so near to You.\n\nI worship You, my Lord,\nWith all my life, praise Your name.\nI worship You, worship You, my Lord.\n\nOh my Lord, my life I’m giving,\nA living sacrifice to You.\nOh my Lord, the reason I’m living\nIs to serve and worship You.\n\nI worship You, my Lord,\nWith all my life, praise Your name.\nI worship You, worship You, my Lord.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "2f94a296d23adee4a14800cd595cfb463b2438efeb9a89937153500134257169",
+  "created_at": "2026-12-04T02:29:15.428139+00:00",
+  "updated_at": "2026-12-04T02:29:15.428139+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "I have found such joy in my salvation\nSince I gave my heart to You,\nI have found the reason I’m living,\nSo in love, so near to You.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I worship You, my Lord,\nWith all my life, praise Your name.\nI worship You, worship You, my Lord.",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Oh my Lord, my life I’m giving,\nA living sacrifice to You.\nOh my Lord, the reason I’m living\nIs to serve and worship You.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I worship You, my Lord,\nWith all my life, praise Your name.\nI worship You, worship You, my Lord.",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 213,
+        "guid": "6971c50d-897b-4b87-9b3a-a158cf6a1e1f",
+        "attribution": null,
+        "copyright": "Copyright © 1987 Mercy/Vineyard Publishing/Adm. Song Solutions CopyCare"
+      },
+      "song_index": 212
+    }
+  }
+}

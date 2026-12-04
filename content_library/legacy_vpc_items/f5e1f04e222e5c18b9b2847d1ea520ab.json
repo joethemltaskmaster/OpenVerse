@@ -1,0 +1,71 @@
+{
+  "id": "f5e1f04e222e5c18b9b2847d1ea520ab",
+  "title": "When I look into Your holiness",
+  "content_type": "vpc",
+  "text": "When I look into Your holiness,\nWhen I gaze into Your loveliness,\nWhen all things that surround\nBecome shadows in the light of You;\nWhen I’ve found the joy of reaching Your heart,\nWhen my will becomes enthralled in Your love,\nWhen all things that surround\nBecome shadows in the light of You:\n\nI worship You, I worship You,\nThe reason I live is to worship You.\nI worship You, I worship You,\nThe reason I live is to worship You.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "f09a4e94060f60c843f103a97aa64be7e72d5e5a87a5b991087c862cb103b4ab",
+  "created_at": "2026-12-04T02:29:15.428521+00:00",
+  "updated_at": "2026-12-04T02:29:15.428521+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "When I look into Your holiness,\nWhen I gaze into Your loveliness,\nWhen all things that surround\nBecome shadows in the light of You;\nWhen I’ve found the joy of reaching Your heart,\nWhen my will becomes enthralled in Your love,\nWhen all things that surround\nBecome shadows in the light of You:",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I worship You, I worship You,\nThe reason I live is to worship You.\nI worship You, I worship You,\nThe reason I live is to worship You.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 595,
+        "guid": "2cbd23a2-06d9-4aec-a4d1-f3ba62e1d449",
+        "attribution": null,
+        "copyright": "Copyright © 1980 Integrity’s Hosanna! Music./Adm. Integrity Music Europe"
+      },
+      "song_index": 594
+    }
+  }
+}

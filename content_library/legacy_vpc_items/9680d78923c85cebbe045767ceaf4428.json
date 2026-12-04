@@ -1,0 +1,71 @@
+{
+  "id": "9680d78923c85cebbe045767ceaf4428",
+  "title": "I will magnify",
+  "content_type": "vpc",
+  "text": "I will magnify Thy name\nAbove all the earth.\nI will magnify Thy name\nAbove all the earth.\n\nI will sing unto Thee\nThe praises in my heart.\nI will sing unto Thee\nThe praises in my heart.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "e6d6b9865d37aa6ee7e6b42a3ceb57e6324c941b7eb3300d1d90e72998704412",
+  "created_at": "2026-12-04T02:29:15.428197+00:00",
+  "updated_at": "2026-12-04T02:29:15.428197+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "I will magnify Thy name\nAbove all the earth.\nI will magnify Thy name\nAbove all the earth.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I will sing unto Thee\nThe praises in my heart.\nI will sing unto Thee\nThe praises in my heart.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 271,
+        "guid": "42842a1a-7b01-4c3e-a808-8abeb7aa0f9b",
+        "attribution": null,
+        "copyright": "Copyright © 1985 Mercy/Vineyard Publishing/Adm. Song Solutions CopyCare"
+      },
+      "song_index": 270
+    }
+  }
+}

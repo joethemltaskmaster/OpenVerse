@@ -1,0 +1,275 @@
+{
+  "id": "0b4973f290235900a1162ad47c3dc07d",
+  "title": "Who is He in yonder stall",
+  "content_type": "vpc",
+  "text": "Who is He in yonder stall,\nAt whose feet the shepherds fall?\n\n’Tis the Lord!\nO wondrous story!\n’Tis the Lord, the King of glory!\nAt His feet we humbly fall.\nCrown Him! Crown Him, Lord of all!\n\nWho is He to whom they bring\nAll the sick and sorrowing?\n\n’Tis the Lord!\nO wondrous story!\n’Tis the Lord, the King of glory!\nAt His feet we humbly fall.\nCrown Him! Crown Him, Lord of all!\n\nWho is He that stands and weeps\nAt the grave where Lazarus sleeps?\n\n’Tis the Lord!\nO wondrous story!\n’Tis the Lord, the King of glory!\nAt His feet we humbly fall.\nCrown Him! Crown Him, Lord of all!\n\nWho is He on yonder tree\nDies in pain and agony?\n\n’Tis the Lord!\nO wondrous story!\n’Tis the Lord, the King of glory!\nAt His feet we humbly fall.\nCrown Him! Crown Him, Lord of all!\n\nWho is He who from the grave\nComes to rescue, help, and save?\n\n’Tis the Lord!\nO wondrous story!\n’Tis the Lord, the King of glory!\nAt His feet we humbly fall.\nCrown Him! Crown Him, Lord of all!\n\nWho is He who from His throne\nSends the Spirit to His own?\n\n’Tis the Lord!\nO wondrous story!\n’Tis the Lord, the King of glory!\nAt His feet we humbly fall.\nCrown Him! Crown Him, Lord of all!\n\nWho is He who comes again,\nJudge of angels and of men?\n\n’Tis the Lord!\nO wondrous story!\n’Tis the Lord, the King of glory!\nAt His feet we humbly fall.\nCrown Him! Crown Him, Lord of all!",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "30b6019f8b3476a945de79b23094c4d2660f7817330973be43558079e7c339bc",
+  "created_at": "2026-12-04T02:29:15.428531+00:00",
+  "updated_at": "2026-12-04T02:29:15.428531+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Who is He in yonder stall,\nAt whose feet the shepherds fall?",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "’Tis the Lord!\nO wondrous story!\n’Tis the Lord, the King of glory!\nAt His feet we humbly fall.\nCrown Him! Crown Him, Lord of all!",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Who is He to whom they bring\nAll the sick and sorrowing?",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "’Tis the Lord!\nO wondrous story!\n’Tis the Lord, the King of glory!\nAt His feet we humbly fall.\nCrown Him! Crown Him, Lord of all!",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Who is He that stands and weeps\nAt the grave where Lazarus sleeps?",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "’Tis the Lord!\nO wondrous story!\n’Tis the Lord, the King of glory!\nAt His feet we humbly fall.\nCrown Him! Crown Him, Lord of all!",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Who is He on yonder tree\nDies in pain and agony?",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "’Tis the Lord!\nO wondrous story!\n’Tis the Lord, the King of glory!\nAt His feet we humbly fall.\nCrown Him! Crown Him, Lord of all!",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 7,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 7,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Who is He who from the grave\nComes to rescue, help, and save?",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 8,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 8,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "’Tis the Lord!\nO wondrous story!\n’Tis the Lord, the King of glory!\nAt His feet we humbly fall.\nCrown Him! Crown Him, Lord of all!",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 9,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 9,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Who is He who from His throne\nSends the Spirit to His own?",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 10,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 10,
+        "videopsalm_section": {
+          "ID": 6,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "’Tis the Lord!\nO wondrous story!\n’Tis the Lord, the King of glory!\nAt His feet we humbly fall.\nCrown Him! Crown Him, Lord of all!",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 11,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 11,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Who is He who comes again,\nJudge of angels and of men?",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 12,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 12,
+        "videopsalm_section": {
+          "ID": 7,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "’Tis the Lord!\nO wondrous story!\n’Tis the Lord, the King of glory!\nAt His feet we humbly fall.\nCrown Him! Crown Him, Lord of all!",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 13,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 13,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 605,
+        "guid": "dcb25c24-88e2-40eb-bd67-8b3b077a71af",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 604
+    }
+  }
+}

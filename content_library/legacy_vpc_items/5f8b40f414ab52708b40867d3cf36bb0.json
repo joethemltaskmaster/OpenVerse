@@ -1,0 +1,54 @@
+{
+  "id": "5f8b40f414ab52708b40867d3cf36bb0",
+  "title": "Open Your eyes",
+  "content_type": "vpc",
+  "text": "Open Your eyes, see the glory of the King.\nLift up your voice and His praises sing.\nI love You, Lord, I will proclaim:\nHallelujah, I bless Your name.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "c8d30ec0504c82c24db4eb0dcfbd3609189bc9dfb5ce3e315b785fdd33732d5e",
+  "created_at": "2026-12-04T02:29:15.428370+00:00",
+  "updated_at": "2026-12-04T02:29:15.428370+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Open Your eyes, see the glory of the King.\nLift up your voice and His praises sing.\nI love You, Lord, I will proclaim:\nHallelujah, I bless Your name.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 444,
+        "guid": "5e14432f-5809-4ac8-a3d4-b295c048de65",
+        "attribution": null,
+        "copyright": "Copyright © 1985 Mercy/Vineyard Publishing/Adm. Song Solutions CopyCare"
+      },
+      "song_index": 443
+    }
+  }
+}

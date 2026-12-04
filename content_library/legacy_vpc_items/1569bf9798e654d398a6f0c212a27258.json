@@ -1,0 +1,207 @@
+{
+  "id": "1569bf9798e654d398a6f0c212a27258",
+  "title": "When we walk with the Lord",
+  "content_type": "vpc",
+  "text": "When we walk with the Lord\nIn the light of His word,\nWhat a glory He sheds on our way!\nWhile we do His good will,\nHe abides with us still,\nAnd with all who will trust and obey!\n\nTrust and obey!\nFor there’s no other way\nTo be happy in Jesus,\nBut to trust and obey.\n\nNot a shadow can rise,\nNot a cloud in the skies,\nBut His smile quickly drives it away;\nNot a doubt nor a fear,\nNot a sigh nor a tear,\nCan abide while we trust and obey!\n\nTrust and obey!\nFor there’s no other way\nTo be happy in Jesus,\nBut to trust and obey.\n\nNot a burden we bear,\nNot a sorrow we share,\nBut our toil He doth richly repay:\nNot a grief nor a loss,\nNot a frown nor a cross,\nBut is blessed if we trust and obey!\n\nTrust and obey!\nFor there’s no other way\nTo be happy in Jesus,\nBut to trust and obey.\n\nBut we never can prove\nThe delights of His love\nUntil all on the altar we lay;\nFor the favour He shows,\nAnd the joy He bestows,\nAre for those who will trust and obey.\n\nTrust and obey!\nFor there’s no other way\nTo be happy in Jesus,\nBut to trust and obey.\n\nThen in fellowship sweet\nWe will sit at His feet,\nOr we’ll walk by His side in the way;\nWhat He says we will do,\nWhere He sends we will go;\nNever fear, only trust and obey!\n\nTrust and obey!\nFor there’s no other way\nTo be happy in Jesus,\nBut to trust and obey.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "438b16545818a9a400e82bb4afdbc82b165592a6a0a3feca4b73e2fa7dff62c0",
+  "created_at": "2026-12-04T02:29:15.428525+00:00",
+  "updated_at": "2026-12-04T02:29:15.428525+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "When we walk with the Lord\nIn the light of His word,\nWhat a glory He sheds on our way!\nWhile we do His good will,\nHe abides with us still,\nAnd with all who will trust and obey!",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Trust and obey!\nFor there’s no other way\nTo be happy in Jesus,\nBut to trust and obey.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Not a shadow can rise,\nNot a cloud in the skies,\nBut His smile quickly drives it away;\nNot a doubt nor a fear,\nNot a sigh nor a tear,\nCan abide while we trust and obey!",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Trust and obey!\nFor there’s no other way\nTo be happy in Jesus,\nBut to trust and obey.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Not a burden we bear,\nNot a sorrow we share,\nBut our toil He doth richly repay:\nNot a grief nor a loss,\nNot a frown nor a cross,\nBut is blessed if we trust and obey!",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Trust and obey!\nFor there’s no other way\nTo be happy in Jesus,\nBut to trust and obey.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "But we never can prove\nThe delights of His love\nUntil all on the altar we lay;\nFor the favour He shows,\nAnd the joy He bestows,\nAre for those who will trust and obey.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Trust and obey!\nFor there’s no other way\nTo be happy in Jesus,\nBut to trust and obey.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 7,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 7,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Then in fellowship sweet\nWe will sit at His feet,\nOr we’ll walk by His side in the way;\nWhat He says we will do,\nWhere He sends we will go;\nNever fear, only trust and obey!",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 8,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 8,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Trust and obey!\nFor there’s no other way\nTo be happy in Jesus,\nBut to trust and obey.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 9,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 9,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 599,
+        "guid": "9b5b1110-e3b5-4bfa-b431-4ae89e85b09b",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 598
+    }
+  }
+}

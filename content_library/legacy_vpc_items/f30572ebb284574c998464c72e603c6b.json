@@ -1,0 +1,54 @@
+{
+  "id": "f30572ebb284574c998464c72e603c6b",
+  "title": "Shout for joy and sing",
+  "content_type": "vpc",
+  "text": "Shout for joy and sing your praises to the King,\nLift your voice and let your hallelujahs ring;\nCome before His throne to worship and adore,\nEnter joyfully now the presence of the Lord.\nYou are my Creator, You are my Deliverer,\nYou are my Redeemer, You are Lord,\nAnd You are my Healer.\nYou are my Provider,\nYou are now my Shepherd and my Guide,\nJesus, Lord and King, I worship You.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "2d26f4b34dfd81e054c738c9e8f37f772167b6c6d293cdf54caeb57e4e7c4ec9",
+  "created_at": "2026-12-04T02:29:15.428422+00:00",
+  "updated_at": "2026-12-04T02:29:15.428422+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Shout for joy and sing your praises to the King,\nLift your voice and let your hallelujahs ring;\nCome before His throne to worship and adore,\nEnter joyfully now the presence of the Lord.\nYou are my Creator, You are my Deliverer,\nYou are my Redeemer, You are Lord,\nAnd You are my Healer.\nYou are my Provider,\nYou are now my Shepherd and my Guide,\nJesus, Lord and King, I worship You.",
+      "level": 0,
+      "line_count": 10,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 496,
+        "guid": "6402901e-b18f-4319-a235-13e2897913d7",
+        "attribution": null,
+        "copyright": "Copyright © 1988 Thankyou Music"
+      },
+      "song_index": 495
+    }
+  }
+}

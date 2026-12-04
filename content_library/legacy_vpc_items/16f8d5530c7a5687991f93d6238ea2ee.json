@@ -1,0 +1,207 @@
+{
+  "id": "16f8d5530c7a5687991f93d6238ea2ee",
+  "title": "Onward, Christian soldiers",
+  "content_type": "vpc",
+  "text": "Onward, Christian soldiers,\nMarching as to war,\nWith the cross of Jesus\nGoing on before!\nChrist, the royal Master,\nLeads against the foe;\nForward into battle,\nSee, His banners go!\n\nOnward, Christian soldiers,\nMarching as to war,\nWith the cross of Jesus\nGoing on before.\n\nAt the name of Jesus\nSatan’s host doth flee;\nOn then, Christian soldiers,\nOn to victory!\nHell’s foundations quiver\nAt the shout of praise;\nBrothers, lift your voices;\nLoud your anthems raise:\n\nOnward, Christian soldiers,\nMarching as to war,\nWith the cross of Jesus\nGoing on before.\n\nLike a mighty army\nMoves the church of God:\nBrothers we are treading\nWhere the saints have trod.\nWe are not divided,\nAll one body we,\nOne in hope and doctrine,\nOne in charity.\n\nOnward, Christian soldiers,\nMarching as to war,\nWith the cross of Jesus\nGoing on before.\n\nCrowns and thrones may perish,\nKingdoms rise and wane,\nBut the church of Jesus\nConstant will remain;\nGates of hell can never\n’Gainst that church prevail;\nWe have Christ’s own promise,\nAnd that cannot fail:\n\nOnward, Christian soldiers,\nMarching as to war,\nWith the cross of Jesus\nGoing on before.\n\nOnward, then, ye people!\nJoin our happy throng;\nBlend with ours your voices\nIn the triumph-song:\nGlory, laud, and honour\nUnto Christ the King!\nThis through countless ages\nMen and angels sing:\n\nOnward, Christian soldiers,\nMarching as to war,\nWith the cross of Jesus\nGoing on before.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "e2b3d883c36fbbab2ca5af9d2b4f7383b22400247be2f9f4f650c9163fcfc493",
+  "created_at": "2026-12-04T02:29:15.428368+00:00",
+  "updated_at": "2026-12-04T02:29:15.428368+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Onward, Christian soldiers,\nMarching as to war,\nWith the cross of Jesus\nGoing on before!\nChrist, the royal Master,\nLeads against the foe;\nForward into battle,\nSee, His banners go!",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Onward, Christian soldiers,\nMarching as to war,\nWith the cross of Jesus\nGoing on before.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "At the name of Jesus\nSatan’s host doth flee;\nOn then, Christian soldiers,\nOn to victory!\nHell’s foundations quiver\nAt the shout of praise;\nBrothers, lift your voices;\nLoud your anthems raise:",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Onward, Christian soldiers,\nMarching as to war,\nWith the cross of Jesus\nGoing on before.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Like a mighty army\nMoves the church of God:\nBrothers we are treading\nWhere the saints have trod.\nWe are not divided,\nAll one body we,\nOne in hope and doctrine,\nOne in charity.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Onward, Christian soldiers,\nMarching as to war,\nWith the cross of Jesus\nGoing on before.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Crowns and thrones may perish,\nKingdoms rise and wane,\nBut the church of Jesus\nConstant will remain;\nGates of hell can never\n’Gainst that church prevail;\nWe have Christ’s own promise,\nAnd that cannot fail:",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Onward, Christian soldiers,\nMarching as to war,\nWith the cross of Jesus\nGoing on before.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 7,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 7,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Onward, then, ye people!\nJoin our happy throng;\nBlend with ours your voices\nIn the triumph-song:\nGlory, laud, and honour\nUnto Christ the King!\nThis through countless ages\nMen and angels sing:",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 8,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 8,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Onward, Christian soldiers,\nMarching as to war,\nWith the cross of Jesus\nGoing on before.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 9,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 9,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 442,
+        "guid": "a005ba37-9862-4466-be79-a272aeb185c4",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 441
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id": "293001be4d8d535f9ee6052afbeac994",
+  "title": "Baby Jesus sleeps",
+  "content_type": "vpc",
+  "text": "Baby Jesus sleeps\nWhile mother Mary keeps\nHer blessed vigil by His manger bed.\nAs a star shines bright\nInto the deepest night,\nOur baby Jesus rests His sleepy head.\n\nEven as the cattle low so softly,\nEven as the angels sing their praise to God,\nWe know the joy He brings,\nHe is all good things;\nHe is the Saviour,\nOur precious baby King!\n\nIn this cattle stall\nWhere kings and shepherds call\nTo bow their heads before a baby boy,\nOn the stable floor\nWhere all who kneel adore\nThis blessed gift of Life and Truth and Joy.\n\nAs I see the scene\nIn my imagining,\nI wonder why a King so lowly born?\nThen in faith anew\nI know that God is true;\nIn every place His brand new day shall dawn.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "7bebf6e37d92b8b5f2b3da55b385893c7ec76cc210305f2a70a4a269ae89ac92",
+  "created_at": "2026-12-04T02:25:03.061122+00:00",
+  "updated_at": "2026-12-04T02:25:03.061122+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Baby Jesus sleeps\nWhile mother Mary keeps\nHer blessed vigil by His manger bed.\nAs a star shines bright\nInto the deepest night,\nOur baby Jesus rests His sleepy head.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Even as the cattle low so softly,\nEven as the angels sing their praise to God,\nWe know the joy He brings,\nHe is all good things;\nHe is the Saviour,\nOur precious baby King!",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "In this cattle stall\nWhere kings and shepherds call\nTo bow their heads before a baby boy,\nOn the stable floor\nWhere all who kneel adore\nThis blessed gift of Life and Truth and Joy.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "As I see the scene\nIn my imagining,\nI wonder why a King so lowly born?\nThen in faith anew\nI know that God is true;\nIn every place His brand new day shall dawn.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 17,
+        "guid": "c5f6beeb-b5f8-4695-9b89-fb562461db64",
+        "attribution": "Gavin Reid",
+        "copyright": "© 2008 Starshine Music"
+      },
+      "song_index": 16
+    }
+  }
+}

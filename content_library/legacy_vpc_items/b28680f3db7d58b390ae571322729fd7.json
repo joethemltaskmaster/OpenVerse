@@ -1,0 +1,173 @@
+{
+  "id": "b28680f3db7d58b390ae571322729fd7",
+  "title": "God rest you merry, gentlemen",
+  "content_type": "vpc",
+  "text": "God rest you merry, gentlemen,\nLet nothing you dismay,\nRemember Christ our Saviour\nWas born on Christmas Day,\nTo save us all from Satan’s power\nWhen we were gone astray:\n\nO tidings of comfort and joy,\nComfort and joy!\nO tidings of comfort and joy!\n\nIn Bethlehem, in Jewry,\nThis blessèd babe was born;\nAnd laid within a manger\nUpon this blessèd morn:\nThe which His mother Mary\nDid nothing take in scorn:\n\nFrom God, our heavenly Father,\nA blessèd angel came;\nAnd unto certain shepherds\nBrought tidings of the same,\nHow that in Bethlehem was born\nThe Son of God by name:\n\n‘Fear not,’ then said the angel,\n‘Let nothing you affright;\nThis day is born a Saviour\nOf a pure virgin bright,\nTo free all those who trust in Him\nFrom Satan’s power and might:’\n\nThe shepherds at those tidings\nRejoicèd much in mind,\nAnd left their flocks a-feeding,\nIn tempest, storm and wind:\nAnd went to Bethlehem straightaway,\nThe Son of God to find:\n\nBut when they came to Bethlehem\nWhere our dear Saviour lay,\nThey found Him in a manger\nWhere oxen feed on hay;\nHis mother Mary kneeling down\nUnto the Lord did pray:\n\nNow to the Lord sing praises,\nAll you within this place,\nAnd with true love and fellowship\nEach other now embrace;\nThis holy tide of Christmas\nAll bitterness displace:",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "acaec0eea13d81cb1205dace2fe5a20d553dc41f20560278d4cd86a34491d27d",
+  "created_at": "2026-12-04T02:25:03.061156+00:00",
+  "updated_at": "2026-12-04T02:25:03.061156+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "God rest you merry, gentlemen,\nLet nothing you dismay,\nRemember Christ our Saviour\nWas born on Christmas Day,\nTo save us all from Satan’s power\nWhen we were gone astray:",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "O tidings of comfort and joy,\nComfort and joy!\nO tidings of comfort and joy!",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "In Bethlehem, in Jewry,\nThis blessèd babe was born;\nAnd laid within a manger\nUpon this blessèd morn:\nThe which His mother Mary\nDid nothing take in scorn:",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "From God, our heavenly Father,\nA blessèd angel came;\nAnd unto certain shepherds\nBrought tidings of the same,\nHow that in Bethlehem was born\nThe Son of God by name:",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "‘Fear not,’ then said the angel,\n‘Let nothing you affright;\nThis day is born a Saviour\nOf a pure virgin bright,\nTo free all those who trust in Him\nFrom Satan’s power and might:’",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "The shepherds at those tidings\nRejoicèd much in mind,\nAnd left their flocks a-feeding,\nIn tempest, storm and wind:\nAnd went to Bethlehem straightaway,\nThe Son of God to find:",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "But when they came to Bethlehem\nWhere our dear Saviour lay,\nThey found Him in a manger\nWhere oxen feed on hay;\nHis mother Mary kneeling down\nUnto the Lord did pray:",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 6,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Now to the Lord sing praises,\nAll you within this place,\nAnd with true love and fellowship\nEach other now embrace;\nThis holy tide of Christmas\nAll bitterness displace:",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 7,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 7,
+        "videopsalm_section": {
+          "ID": 7,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 51,
+        "guid": "32d7bc4c-7b01-4283-bb7a-943df44df947",
+        "attribution": "Traditional (eighteenth century)",
+        "copyright": null
+      },
+      "song_index": 50
+    }
+  }
+}

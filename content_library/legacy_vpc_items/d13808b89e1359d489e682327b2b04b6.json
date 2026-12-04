@@ -1,0 +1,105 @@
+{
+  "id": "d13808b89e1359d489e682327b2b04b6",
+  "title": "God gave us His Son",
+  "content_type": "vpc",
+  "text": "God gave us His Son,\nThe sinless One, to be sin for us,\nThat we might be the righteousness of God.\nYour kingdom has come,\nWe’re being changed into Your likeness;\nChildren of light, it’s our time to arise.\n\nI am not ashamed,\nI know whom I’ve believed,\nFor God Himself has come to me,\nNow Jesus is my destiny.\nI know I am changed,\nAnd all You’ve given me,\nThis hope, this love, this life,\nI can’t deny Your power within me.\nSo here I am, send me.\n\nNow we are in You,\nAnd You have given us Your message\nTo tell the world: be reconciled to God.\nYour favour is here\nIn this day of salvation.\nNow is the time, let Your glory arise!\n\nPurify us, Lord,\nSo we’re spotless and pure\nAs we hold out Your word\nTo this generation.\nHow can they hear,\nAnd how can they believe,\nHow can they call on Your name\nUnless we tell them?\n(Repeat)",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "13f5da0e26953ca6a8bcdad00306ae1ce99acff037f941d294ee35a7636bd92b",
+  "created_at": "2026-12-04T02:25:03.061154+00:00",
+  "updated_at": "2026-12-04T02:25:03.061154+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "God gave us His Son,\nThe sinless One, to be sin for us,\nThat we might be the righteousness of God.\nYour kingdom has come,\nWe’re being changed into Your likeness;\nChildren of light, it’s our time to arise.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I am not ashamed,\nI know whom I’ve believed,\nFor God Himself has come to me,\nNow Jesus is my destiny.\nI know I am changed,\nAnd all You’ve given me,\nThis hope, this love, this life,\nI can’t deny Your power within me.\nSo here I am, send me.",
+      "level": 0,
+      "line_count": 9,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Now we are in You,\nAnd You have given us Your message\nTo tell the world: be reconciled to God.\nYour favour is here\nIn this day of salvation.\nNow is the time, let Your glory arise!",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Purify us, Lord,\nSo we’re spotless and pure\nAs we hold out Your word\nTo this generation.\nHow can they hear,\nAnd how can they believe,\nHow can they call on Your name\nUnless we tell them?\n(Repeat)",
+      "level": 0,
+      "line_count": 9,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 49,
+        "guid": "6657d11c-9483-47a0-8527-ed747232326c",
+        "attribution": "Kate & Miles Simmonds",
+        "copyright": "© 2002 Thankyou Music"
+      },
+      "song_index": 48
+    }
+  }
+}

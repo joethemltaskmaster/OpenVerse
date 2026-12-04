@@ -1,0 +1,88 @@
+{
+  "id": "8e7a63fc4c415ab0aef64a189a05bb21",
+  "title": "Go to sleep, my son",
+  "content_type": "vpc",
+  "text": "Go to sleep, my son;\nThis manger for Your bed.\nYou have a long road before you,\nRest Your little head.\nCan You feel the weight of Your glory?\nDo You understand the price?\nDoes the Father guard Your heart for now,\nSo You can sleep tonight?\n\nGo to sleep, my son;\nGo and chase Your dreams.\nThis world can wait for one more moment;\nGo and sleep in peace.\nI believe the glory of heaven\nIs lying in my arms tonight.\nLord, I ask that He, for just this moment,\nSimply be my child.\n\nGo to sleep, my son;\nAnd baby, close Your eyes.\nSoon enough You’ll save the day,\nBut for now, dear child of mine,\nOh, my Jesus, sleep tight.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "2c4fb7c1903bedd46f9f26de00e6961f39d43b50a08cd935ee7f1c262947947b",
+  "created_at": "2026-12-04T02:25:03.061164+00:00",
+  "updated_at": "2026-12-04T02:25:03.061164+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Go to sleep, my son;\nThis manger for Your bed.\nYou have a long road before you,\nRest Your little head.\nCan You feel the weight of Your glory?\nDo You understand the price?\nDoes the Father guard Your heart for now,\nSo You can sleep tonight?",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Go to sleep, my son;\nGo and chase Your dreams.\nThis world can wait for one more moment;\nGo and sleep in peace.\nI believe the glory of heaven\nIs lying in my arms tonight.\nLord, I ask that He, for just this moment,\nSimply be my child.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Go to sleep, my son;\nAnd baby, close Your eyes.\nSoon enough You’ll save the day,\nBut for now, dear child of mine,\nOh, my Jesus, sleep tight.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 59,
+        "guid": "6f9de2fb-d2a0-4622-931d-acbad8a78d5c",
+        "attribution": "Bart Millard & Brown Bannister",
+        "copyright": "© 2005 Simpleville Music/Small Stone Media BV/Banistuci Music/The Loving Company/Adm. by Song Solutions CopyCare"
+      },
+      "song_index": 58
+    }
+  }
+}

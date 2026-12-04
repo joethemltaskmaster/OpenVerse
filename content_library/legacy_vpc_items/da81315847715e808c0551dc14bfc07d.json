@@ -1,0 +1,54 @@
+{
+  "id": "da81315847715e808c0551dc14bfc07d",
+  "title": "Come and praise Him, royal priesthood",
+  "content_type": "vpc",
+  "text": "Come and praise Him, royal priesthood,\nCome and worship, holy nation.\nWorship Jesus, our Redeemer,\nHe is precious, King of glory.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "6af565b6fb20d241e5a79c68c544a6384162f657c1c9c510ae56be1ed34612c4",
+  "created_at": "2026-12-04T02:29:15.427991+00:00",
+  "updated_at": "2026-12-04T02:29:15.427991+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Come and praise Him, royal priesthood,\nCome and worship, holy nation.\nWorship Jesus, our Redeemer,\nHe is precious, King of glory.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 65,
+        "guid": "18745e91-9769-4fc7-a2fa-8197ed4fae86",
+        "attribution": null,
+        "copyright": "Copyright © 1977 Thankyou Music"
+      },
+      "song_index": 64
+    }
+  }
+}

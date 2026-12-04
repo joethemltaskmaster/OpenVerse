@@ -1,0 +1,54 @@
+{
+  "id": "a8fdcc7c30ec5b81b58739f23ec20253",
+  "title": "The Lord Your God is in Your midst",
+  "content_type": "vpc",
+  "text": "The Lord Your God is in Your midst,\nThe Lord of lords His name;\nHe will exult over you with joy,\nHe will renew you in His love,\nHe will rejoice over you\nWith shouts of joy, shouts of joy.\nShouts of joy, shouts of joy,\nShouts of joy.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "3cdd083c09398f1d539aa437a6d1bb0ea281f8d383506d135f96989977661522",
+  "created_at": "2026-12-04T02:29:15.428464+00:00",
+  "updated_at": "2026-12-04T02:29:15.428464+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "The Lord Your God is in Your midst,\nThe Lord of lords His name;\nHe will exult over you with joy,\nHe will renew you in His love,\nHe will rejoice over you\nWith shouts of joy, shouts of joy.\nShouts of joy, shouts of joy,\nShouts of joy.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 538,
+        "guid": "a70aa9fd-bbf3-480b-87e3-4df2a3a0dfb7",
+        "attribution": null,
+        "copyright": "Author unknown. Copyright control"
+      },
+      "song_index": 537
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "id": "11d75d688a83564fa6a39bd5219de53d",
+  "title": "Lord, enthroned in heavenly splendour",
+  "content_type": "vpc",
+  "text": "Lord, enthroned in heavenly splendour,\nFirst-begotten from the dead,\nThou alone, our strong Defender,\nLiftest up Thy people’s head.\nAlleluia! Alleluia!\nJesus, true and living Bread.\n\nHere our humblest homage pay we,\nHere in loving reverence bow;\nHere for faith’s discernment pray we,\nLest we fail to know Thee now.\nAlleluia! Alleluia!\nThou art here, we ask not how.\n\nThough the lowliest form doth veil Thee\nAs of old in Bethlehem,\nHere as there Thine angels hail Thee\nBranch and Flower of Jesse’s stem.\nAlleluia! Alleluia!\nWe in worship join with them.\n\nPaschal Lamb, Thine offering, finished\nOnce for all when Thou wast slain,\nIn its fulness undiminished\nShall forever more remain,\nAlleluia! Alleluia!\nCleansing souls from every stain.\n\nLife-imparting, heavenly Manna,\nStricken Rock with streaming side,\nHeaven and earth with loud hosanna\nWorship Thee, the Lamb who died,\nAlleluia! Alleluia!\nRisen, ascended, glorified!",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "44f037f720ae29602ebe0e75fd3846fe09172cf6081b4cbb985b58a889c1187f",
+  "created_at": "2026-12-04T02:29:15.428278+00:00",
+  "updated_at": "2026-12-04T02:29:15.428278+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Lord, enthroned in heavenly splendour,\nFirst-begotten from the dead,\nThou alone, our strong Defender,\nLiftest up Thy people’s head.\nAlleluia! Alleluia!\nJesus, true and living Bread.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Here our humblest homage pay we,\nHere in loving reverence bow;\nHere for faith’s discernment pray we,\nLest we fail to know Thee now.\nAlleluia! Alleluia!\nThou art here, we ask not how.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Though the lowliest form doth veil Thee\nAs of old in Bethlehem,\nHere as there Thine angels hail Thee\nBranch and Flower of Jesse’s stem.\nAlleluia! Alleluia!\nWe in worship join with them.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Paschal Lamb, Thine offering, finished\nOnce for all when Thou wast slain,\nIn its fulness undiminished\nShall forever more remain,\nAlleluia! Alleluia!\nCleansing souls from every stain.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Life-imparting, heavenly Manna,\nStricken Rock with streaming side,\nHeaven and earth with loud hosanna\nWorship Thee, the Lamb who died,\nAlleluia! Alleluia!\nRisen, ascended, glorified!",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 352,
+        "guid": "1bae9ca5-1bcb-435e-9b7c-059a7b0d9cdb",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 351
+    }
+  }
+}

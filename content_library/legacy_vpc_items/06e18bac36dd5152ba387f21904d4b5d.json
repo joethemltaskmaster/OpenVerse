@@ -1,0 +1,139 @@
+{
+  "id": "06e18bac36dd5152ba387f21904d4b5d",
+  "title": "Praise to the Lord, the Almighty",
+  "content_type": "vpc",
+  "text": "Praise to the Lord, the Almighty, the King of creation!\nO my soul, praise Him, for He is thy health and salvation!\nAll ye who hear,\nBrothers and sisters, draw near,\nPraise Him in glad adoration.\n\nPraise to the Lord, who doth prosper thy work and defend thee;\nSurely His goodness and mercy here daily attend thee:\nPonder anew\nWhat the Almighty can do,\nWho with His love doth befriend thee.\n\nPraise to the Lord, who doth nourish thy life and restore thee,\nFitting thee well for the tasks that are ever before thee,\nThen to thy need\nHe like a mother doth speed,\nSpreading the wings of grace o’er thee.\n\nPraise to the Lord, who when tempests their warfare are waging,\nWho, when the elements madly around thee are raging,\nBiddeth them cease,\nTurneth their fury to peace,\nWhirlwinds and waters assuaging.\n\nPraise to the Lord, who, when darkness of sin is abounding,\nWho, when the godless do triumph, all virtue confounding,\nSheddeth His light,\nChaseth the horrors of night,\nSaints with His mercy surrounding.\n\nPraise to the Lord! O let all that is in me adore Him!\nAll that hath life and breath, come now with praises before Him!\nLet the Amen\nSound from His people again:\nGladly for aye we adore Him.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "6eb89cb9686af23016af54a4f61922e0bc3ed2cf153ea0e6c1d277345826815c",
+  "created_at": "2026-12-04T02:29:15.428396+00:00",
+  "updated_at": "2026-12-04T02:29:15.428396+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Praise to the Lord, the Almighty, the King of creation!\nO my soul, praise Him, for He is thy health and salvation!\nAll ye who hear,\nBrothers and sisters, draw near,\nPraise Him in glad adoration.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Praise to the Lord, who doth prosper thy work and defend thee;\nSurely His goodness and mercy here daily attend thee:\nPonder anew\nWhat the Almighty can do,\nWho with His love doth befriend thee.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Praise to the Lord, who doth nourish thy life and restore thee,\nFitting thee well for the tasks that are ever before thee,\nThen to thy need\nHe like a mother doth speed,\nSpreading the wings of grace o’er thee.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Praise to the Lord, who when tempests their warfare are waging,\nWho, when the elements madly around thee are raging,\nBiddeth them cease,\nTurneth their fury to peace,\nWhirlwinds and waters assuaging.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Praise to the Lord, who, when darkness of sin is abounding,\nWho, when the godless do triumph, all virtue confounding,\nSheddeth His light,\nChaseth the horrors of night,\nSaints with His mercy surrounding.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Praise to the Lord! O let all that is in me adore Him!\nAll that hath life and breath, come now with praises before Him!\nLet the Amen\nSound from His people again:\nGladly for aye we adore Him.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 6,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 470,
+        "guid": "5d814e79-ac57-498b-85db-7e1c2b24a7c7",
+        "attribution": null,
+        "copyright": "Adpt. Percy Dearmer (1867–1936) after translation by Catherine Winkworth (1829–78)\r\nCopyright © Oxford University Press"
+      },
+      "song_index": 469
+    }
+  }
+}

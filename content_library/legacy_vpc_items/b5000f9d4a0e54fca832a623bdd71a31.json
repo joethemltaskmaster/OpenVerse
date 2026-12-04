@@ -1,0 +1,139 @@
+{
+  "id": "b5000f9d4a0e54fca832a623bdd71a31",
+  "title": "Blest be the tie",
+  "content_type": "vpc",
+  "text": "Blest be the tie that binds\nOur hearts in Christian love;\nThe fellowship of kindred minds\nIs like to that above.\n\nBefore our Father’s throne\nWe pour our ardent prayers;\nOur fears, our hopes, our aims are one,\nOur comforts and our cares.\n\nWe share our mutual woes,\nOur mutual burdens bear,\nAnd often for each other flows\nThe sympathising tear.\n\nWhen for a while we part,\nThis thought will soothe our pain,\nThat we shall still be joined in heart,\nAnd hope to meet again.\n\nThis glorious hope revives\nOur courage by the way,\nWhile each in expectation lives,\nAnd longs to see the day.\n\nFrom sorrow, toil and pain,\nAnd sin we shall be free;\nAnd perfect love and friendship reign\nThrough all eternity.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "6eeaed8297ed040663ea70279e750718b5409dddb44fec402c9b69177d30c1cb",
+  "created_at": "2026-12-04T02:29:15.427975+00:00",
+  "updated_at": "2026-12-04T02:29:15.427975+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Blest be the tie that binds\nOur hearts in Christian love;\nThe fellowship of kindred minds\nIs like to that above.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Before our Father’s throne\nWe pour our ardent prayers;\nOur fears, our hopes, our aims are one,\nOur comforts and our cares.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We share our mutual woes,\nOur mutual burdens bear,\nAnd often for each other flows\nThe sympathising tear.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "When for a while we part,\nThis thought will soothe our pain,\nThat we shall still be joined in heart,\nAnd hope to meet again.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "This glorious hope revives\nOur courage by the way,\nWhile each in expectation lives,\nAnd longs to see the day.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "From sorrow, toil and pain,\nAnd sin we shall be free;\nAnd perfect love and friendship reign\nThrough all eternity.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 6,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 49,
+        "guid": "40a71061-629a-424e-a5ec-8ce24850c182",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 48
+    }
+  }
+}

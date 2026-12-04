@@ -1,0 +1,105 @@
+{
+  "id": "193dc03689015f24a401617ca4fda714",
+  "title": "There is a day",
+  "content_type": "vpc",
+  "text": "There is a day\nThat all creation’s waiting for,\nA day of freedom\nAnd liberation for the earth.\nAnd on that day\nThe Lord will come to meet His bride,\nAnd when we see Him,\nIn an instant we’ll be changed.\n\nThe trumpet sounds\nAnd the dead will then be raised\nBy His power,\nNever to perish again.\nOnce only flesh,\nNow clothed with immortality;\nDeath has now been\nSwallowed up in victory.\n\nWe will meet Him in the air\nAnd then we will be like Him,\nFor we will see Him as He is,\nOh yeah!\nThen all hurt and pain will cease,\nAnd we’ll be with Him forever,\nAnd in His glory we will live,\nOh yeah, oh yeah!\n\nSo lift your eyes\nTo the things as yet unseen,\nThat will remain now\nFor all eternity.\nThough trouble’s hard\nIt’s only momentary,\nAnd it’s achieving\nOur future glory.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "cdfd604a94f3d2ce80819fb262bb1b668c0f1b0ed1f40a982d3389a58f9df9b3",
+  "created_at": "2026-12-04T02:25:03.061290+00:00",
+  "updated_at": "2026-12-04T02:25:03.061290+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "There is a day\nThat all creation’s waiting for,\nA day of freedom\nAnd liberation for the earth.\nAnd on that day\nThe Lord will come to meet His bride,\nAnd when we see Him,\nIn an instant we’ll be changed.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "The trumpet sounds\nAnd the dead will then be raised\nBy His power,\nNever to perish again.\nOnce only flesh,\nNow clothed with immortality;\nDeath has now been\nSwallowed up in victory.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We will meet Him in the air\nAnd then we will be like Him,\nFor we will see Him as He is,\nOh yeah!\nThen all hurt and pain will cease,\nAnd we’ll be with Him forever,\nAnd in His glory we will live,\nOh yeah, oh yeah!",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "So lift your eyes\nTo the things as yet unseen,\nThat will remain now\nFor all eternity.\nThough trouble’s hard\nIt’s only momentary,\nAnd it’s achieving\nOur future glory.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 183,
+        "guid": "477b8dd1-e552-4374-b4f9-e7d4e780c275",
+        "attribution": "Nathan Fellingham",
+        "copyright": "© 2001 Thankyou Music"
+      },
+      "song_index": 184
+    }
+  }
+}

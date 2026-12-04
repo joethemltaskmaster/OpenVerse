@@ -1,0 +1,122 @@
+{
+  "id": "a425b83267cc5a61822bfca584e9a1b4",
+  "title": "Oh what a precious promise",
+  "content_type": "vpc",
+  "text": "Oh what a precious promise,\nOh what a gift of love;\nAn angel tells a virgin that\nShe’s gonna have a son.\nAnd though it’s a precious promise,\nShe wonders how can this be;\nWhat will the people say\nAnd what if Joseph can’t believe?\n\nAnd her questions and her fears\nAre met with an overwhelming joy\nThat God has chosen her.\nOh what a precious promise;\nMary waits as heaven comes to earth.\n\nOh what a precious promise,\nOh what a gift of love;\nJoseph makes his choice to do\nWhat few men would have done:\nTo take Mary as his bride,\nWhen she’s already carrying\nA child that isn’t his own.\nOh what a precious promise;\nMary and the child will have a home.\n\nAnd shepherds stand on a hillside,\nTheir hearts racing with the news the angel told them;\nA star’s light fills up the dark sky,\nAs the night of precious promise is unfolding.\n\nOh what a precious promise,\nOh what a gift of love;\nThe waiting now is over\nAnd the time has finally come\nFor the God who made this world\nTo roll back the curtain and unveil\nHis passion for the heart of man.\nOh what a precious promise,\nLying in a manger in Bethlehem.\nOh what a precious promise,\nLying in a manger in Bethlehem.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "7124a71e3d92b1b35f9224d858ee3a05773de13f93393a6aed48b230bd9b676f",
+  "created_at": "2026-12-04T02:25:03.061251+00:00",
+  "updated_at": "2026-12-04T02:25:03.061251+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Oh what a precious promise,\nOh what a gift of love;\nAn angel tells a virgin that\nShe’s gonna have a son.\nAnd though it’s a precious promise,\nShe wonders how can this be;\nWhat will the people say\nAnd what if Joseph can’t believe?",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "And her questions and her fears\nAre met with an overwhelming joy\nThat God has chosen her.\nOh what a precious promise;\nMary waits as heaven comes to earth.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Oh what a precious promise,\nOh what a gift of love;\nJoseph makes his choice to do\nWhat few men would have done:\nTo take Mary as his bride,\nWhen she’s already carrying\nA child that isn’t his own.\nOh what a precious promise;\nMary and the child will have a home.",
+      "level": 0,
+      "line_count": 9,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "And shepherds stand on a hillside,\nTheir hearts racing with the news the angel told them;\nA star’s light fills up the dark sky,\nAs the night of precious promise is unfolding.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Oh what a precious promise,\nOh what a gift of love;\nThe waiting now is over\nAnd the time has finally come\nFor the God who made this world\nTo roll back the curtain and unveil\nHis passion for the heart of man.\nOh what a precious promise,\nLying in a manger in Bethlehem.\nOh what a precious promise,\nLying in a manger in Bethlehem.",
+      "level": 0,
+      "line_count": 11,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 146,
+        "guid": "137e28e0-ab22-4253-8038-f8542dde5cdb",
+        "attribution": "Steven Curtis Chapman",
+        "copyright": "© 1995 Peach Hill Songs/Sparrow Song/EMICMP/Small Stone Media BV Holland/Adm. by Song Solutions Daybreak"
+      },
+      "song_index": 145
+    }
+  }
+}

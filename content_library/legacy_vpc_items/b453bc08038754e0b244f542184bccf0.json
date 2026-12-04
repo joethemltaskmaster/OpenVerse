@@ -1,0 +1,122 @@
+{
+  "id": "b453bc08038754e0b244f542184bccf0",
+  "title": "Angels from the realms of glory",
+  "content_type": "vpc",
+  "text": "Angels from the realms of glory,\nWing your flight o’er all the earth;\nYe who sang creation’s story,\nNow proclaim Messiah’s birth:\n\nCome and worship\nChrist the newborn King.\nCome and worship,\nWorship Christ the newborn King.\n\nShepherds, in the field abiding,\nWatching o’er your flocks by night,\nGod with man is now residing,\nYonder shines the infant-light:\n\nSages, leave your contemplations,\nBrighter visions beam afar;\nSeek the great desire of nations,\nYe have seen His natal star:\n\nSaints, before the altar bending,\nWatching long in hope and fear,\nSuddenly the Lord descending\nIn His temple shall appear:",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "a76ee100bcbddca40af939a34fa43e4ae5bc410b5458d90d9f681edb68166ee9",
+  "created_at": "2026-12-04T02:25:03.061110+00:00",
+  "updated_at": "2026-12-04T02:25:03.061110+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Angels from the realms of glory,\nWing your flight o’er all the earth;\nYe who sang creation’s story,\nNow proclaim Messiah’s birth:",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Come and worship\nChrist the newborn King.\nCome and worship,\nWorship Christ the newborn King.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Shepherds, in the field abiding,\nWatching o’er your flocks by night,\nGod with man is now residing,\nYonder shines the infant-light:",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Sages, leave your contemplations,\nBrighter visions beam afar;\nSeek the great desire of nations,\nYe have seen His natal star:",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Saints, before the altar bending,\nWatching long in hope and fear,\nSuddenly the Lord descending\nIn His temple shall appear:",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 5,
+        "guid": "81f75ee4-b824-447e-8968-4371669fe71d",
+        "attribution": "James Montgomery (1771–1854)",
+        "copyright": null
+      },
+      "song_index": 4
+    }
+  }
+}

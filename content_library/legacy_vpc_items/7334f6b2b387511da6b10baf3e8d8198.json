@@ -1,0 +1,105 @@
+{
+  "id": "7334f6b2b387511da6b10baf3e8d8198",
+  "title": "What kind of greatness",
+  "content_type": "vpc",
+  "text": "What kind of greatness can this be,\nThat chose to be made small,\nExchanging untold majesty\nFor a world so pitiful?\nThat God should come as one of us\nI’ll never understand –\nThe more I hear the story told,\nThe more amazed I am.\n\nOh, what else can I do\nBut kneel and worship You,\nAnd come just as I am,\nMy whole life an offering?\n\nThe One in whom we live and move,\nIn swaddling cloths lies bound;\nThe voice that cried, ‘Let there be light!’\nAsleep without a sound.\nThe One who strode among the stars\nAnd called each one by name,\nLies helpless in a mother’s arms\nAnd must learn to walk again.\n\nWhat greater love could He have shown\nTo shamed humanity?\nYet human pride hates to believe\nIn such deep humility.\nBut nations now may see His grace\nAnd know that He is near,\nWhen His meek heart, His words, His works\nAre incarnate in us here.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "cf5a475d4dff84a31e1e8114b3b11aa353eb09ab5b5a280dd21811b1001c8a3f",
+  "created_at": "2026-12-04T02:25:03.061312+00:00",
+  "updated_at": "2026-12-04T02:25:03.061312+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "What kind of greatness can this be,\nThat chose to be made small,\nExchanging untold majesty\nFor a world so pitiful?\nThat God should come as one of us\nI’ll never understand –\nThe more I hear the story told,\nThe more amazed I am.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Oh, what else can I do\nBut kneel and worship You,\nAnd come just as I am,\nMy whole life an offering?",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "The One in whom we live and move,\nIn swaddling cloths lies bound;\nThe voice that cried, ‘Let there be light!’\nAsleep without a sound.\nThe One who strode among the stars\nAnd called each one by name,\nLies helpless in a mother’s arms\nAnd must learn to walk again.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "What greater love could He have shown\nTo shamed humanity?\nYet human pride hates to believe\nIn such deep humility.\nBut nations now may see His grace\nAnd know that He is near,\nWhen His meek heart, His words, His works\nAre incarnate in us here.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 205,
+        "guid": "e47af9ca-4b69-4257-b830-3990c5a40b00",
+        "attribution": "Graham Kendrick",
+        "copyright": "© 1994 Make Way Music"
+      },
+      "song_index": 206
+    }
+  }
+}

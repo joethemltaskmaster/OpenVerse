@@ -1,0 +1,105 @@
+{
+  "id": "df33ba99e9cb5fa5a074bfd9375e1bcf",
+  "title": "It came upon the midnight clear",
+  "content_type": "vpc",
+  "text": "It came upon the midnight clear,\nThat glorious song of old,\nFrom angels bending near the earth\nTo touch their harps of gold:\n‘Peace on the earth, goodwill to men\nFrom heaven’s all gracious King!’\nThe world in solemn stillness lay\nTo hear the angels sing.\n\nStill through the cloven skies they come,\nWith peaceful wings unfurled,\nAnd still their heavenly music floats\nO’er all the weary world:\nAbove its sad and lowly plains\nThey bend on hovering wing,\nAnd ever o’er its Babel sounds\nThe blessèd angels sing.\n\nYet with woes of sin and strife\nThe world has suffered long,\nBeneath the angel-strain have rolled\nTwo thousand years of wrong;\nAnd man, at war with man, hears not\nThe love song which they bring:\nO hush the noise, ye men of strife,\nAnd hear the angels sing.\n\nFor lo! the days are hastening on,\nBy prophet bards foretold,\nWhen with the ever-circling years\nComes round the age of gold;\nWhen peace shall over all the earth\nIts ancient splendours fling,\nAnd all the world send back the song\nWhich now the angels sing.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "d90e09cee022ddf2b641d7145ccb54c9c6eef6fc6f806be98fcedd01999cabf9",
+  "created_at": "2026-12-04T02:25:03.061198+00:00",
+  "updated_at": "2026-12-04T02:25:03.061198+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "It came upon the midnight clear,\nThat glorious song of old,\nFrom angels bending near the earth\nTo touch their harps of gold:\n‘Peace on the earth, goodwill to men\nFrom heaven’s all gracious King!’\nThe world in solemn stillness lay\nTo hear the angels sing.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Still through the cloven skies they come,\nWith peaceful wings unfurled,\nAnd still their heavenly music floats\nO’er all the weary world:\nAbove its sad and lowly plains\nThey bend on hovering wing,\nAnd ever o’er its Babel sounds\nThe blessèd angels sing.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Yet with woes of sin and strife\nThe world has suffered long,\nBeneath the angel-strain have rolled\nTwo thousand years of wrong;\nAnd man, at war with man, hears not\nThe love song which they bring:\nO hush the noise, ye men of strife,\nAnd hear the angels sing.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "For lo! the days are hastening on,\nBy prophet bards foretold,\nWhen with the ever-circling years\nComes round the age of gold;\nWhen peace shall over all the earth\nIts ancient splendours fling,\nAnd all the world send back the song\nWhich now the angels sing.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 93,
+        "guid": "94c7e2bd-1e24-42f3-b5f6-2a913fd82d6e",
+        "attribution": "Edmund H. Sears (1810–76)",
+        "copyright": null
+      },
+      "song_index": 92
+    }
+  }
+}

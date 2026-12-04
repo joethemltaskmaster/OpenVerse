@@ -1,0 +1,173 @@
+{
+  "id": "a1d85f673ec9581984cd3ae068f9524a",
+  "title": "He holds the key",
+  "content_type": "vpc",
+  "text": "He holds the key to salvation,\nJesus is over all.\nHe is the Lord of creation:\n\nAllelu, alleluia.\nAllelu, alleluia, Lord.\n\nHe is the Rock ever standing,\nNo man could break Him down.\nHe is the Truth everlasting:\n\nAllelu, alleluia.\nAllelu, alleluia, Lord.\n\nHe is a Light in the darkness,\nAll men shall see His face.\nHe breaks all chains to redeem us:\n\nAllelu, alleluia.\nAllelu, alleluia, Lord.\n\nAll power to Him who is mighty,\nAll praise to Him who is God.\nAll glory now and for ever:\n\nAllelu, alleluia.\nAllelu, alleluia, Lord.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "e67bc5eceb0a3e3d448b215f73de8c27876007f41391940430615c25615065d4",
+  "created_at": "2026-12-04T02:29:15.428089+00:00",
+  "updated_at": "2026-12-04T02:29:15.428089+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "He holds the key to salvation,\nJesus is over all.\nHe is the Lord of creation:",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Allelu, alleluia.\nAllelu, alleluia, Lord.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He is the Rock ever standing,\nNo man could break Him down.\nHe is the Truth everlasting:",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Allelu, alleluia.\nAllelu, alleluia, Lord.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He is a Light in the darkness,\nAll men shall see His face.\nHe breaks all chains to redeem us:",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Allelu, alleluia.\nAllelu, alleluia, Lord.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "All power to Him who is mighty,\nAll praise to Him who is God.\nAll glory now and for ever:",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Allelu, alleluia.\nAllelu, alleluia, Lord.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 7,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 7,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 163,
+        "guid": "43701efb-288b-4fe4-8b6b-ecd733268269",
+        "attribution": null,
+        "copyright": "Copyright © 1978 Thankyou Music"
+      },
+      "song_index": 162
+    }
+  }
+}

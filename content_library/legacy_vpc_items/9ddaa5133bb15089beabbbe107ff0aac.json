@@ -1,0 +1,139 @@
+{
+  "id": "9ddaa5133bb15089beabbbe107ff0aac",
+  "title": "Night of nights",
+  "content_type": "vpc",
+  "text": "Night of nights, holy night,\nStars and angels tremble at the sight\nOn this holy night,\nOn this holy night:\nWelcome.\n\nNight of nights, night divine,\nCaptivate this heart of mine\nOn this holy night,\nOn this holy night.\n\nWho would have imagined a moment like this?\nHeaven bending near like a tender kiss\nOn this holy night.\nWho would ever dream of a treasure like this?\nHeaven touching earth: an incredible gift\nOn this holy night.\n\nNight of nights, sacred hour,\nRarest bloom begins to flower\nOn this holy night,\nOn this holy night:\nWelcome.\n\nWelcome, welcome, all are welcome,\nShine here, O Infant Light.\nAll our hopes and all our longings\nAre met in You tonight,\nHere on this holy night.\n\nWelcome, welcome.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "0094aeb4b8c4f833f13545623809620d2266a5f076732f52131ed83f1ee5d502",
+  "created_at": "2026-12-04T02:25:03.061240+00:00",
+  "updated_at": "2026-12-04T02:25:03.061240+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Night of nights, holy night,\nStars and angels tremble at the sight\nOn this holy night,\nOn this holy night:\nWelcome.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Night of nights, night divine,\nCaptivate this heart of mine\nOn this holy night,\nOn this holy night.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Who would have imagined a moment like this?\nHeaven bending near like a tender kiss\nOn this holy night.\nWho would ever dream of a treasure like this?\nHeaven touching earth: an incredible gift\nOn this holy night.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Night of nights, sacred hour,\nRarest bloom begins to flower\nOn this holy night,\nOn this holy night:\nWelcome.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Welcome, welcome, all are welcome,\nShine here, O Infant Light.\nAll our hopes and all our longings\nAre met in You tonight,\nHere on this holy night.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Welcome, welcome.",
+      "level": 0,
+      "line_count": 1,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 135,
+        "guid": "b50ca1cd-846a-45c1-a545-5edf94ddd719",
+        "attribution": "Graham Kendrick",
+        "copyright": "© 2007 Make Way Music"
+      },
+      "song_index": 134
+    }
+  }
+}

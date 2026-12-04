@@ -1,0 +1,105 @@
+{
+  "id": "db10f652bf8551dd945d756f34b8c939",
+  "title": "Glorious light",
+  "content_type": "vpc",
+  "text": "Glorious light, see the dawn of salvation;\nAngels in white fill the skies with their wondrous song,\nAwakening earth with news of His birth:\nJoin the hymn of the highest heavens.\n\nLong has the world fought the song of the angels;\nHeavenly music is drowned by a warring world.\nYet hope burns a light that shatters the night:\nTurn your heart to the call of glory.\n\nGlory to God in the highest!\nPeace to men on earth.\nCome and adore Him with wonder;\nChrist, Lord of heaven and earth.\n\nThere is a day all creation has longed for,\nWhen all of time has been spent and the Lord returns.\nHis song we’ll repeat as heaven completes\nPromised peace that will fill the nations.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "649610ec3b928d857f12b292c89cea5c7b7a8744e9cfa16bc393627409f1832f",
+  "created_at": "2026-12-04T02:25:03.061153+00:00",
+  "updated_at": "2026-12-04T02:25:03.061153+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Glorious light, see the dawn of salvation;\nAngels in white fill the skies with their wondrous song,\nAwakening earth with news of His birth:\nJoin the hymn of the highest heavens.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Long has the world fought the song of the angels;\nHeavenly music is drowned by a warring world.\nYet hope burns a light that shatters the night:\nTurn your heart to the call of glory.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Glory to God in the highest!\nPeace to men on earth.\nCome and adore Him with wonder;\nChrist, Lord of heaven and earth.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "There is a day all creation has longed for,\nWhen all of time has been spent and the Lord returns.\nHis song we’ll repeat as heaven completes\nPromised peace that will fill the nations.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 48,
+        "guid": "4bb31278-4e25-489f-8cb5-feaa7f4a024c",
+        "attribution": "Keith & Kristyn Getty & Ian Hannah",
+        "copyright": "© 2004 Thankyou Music"
+      },
+      "song_index": 47
+    }
+  }
+}

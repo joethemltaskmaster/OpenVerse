@@ -1,0 +1,122 @@
+{
+  "id": "a558ba6da38d51499a9ddf5413428195",
+  "title": "Unto us a Boy is born!",
+  "content_type": "vpc",
+  "text": "Unto us a Boy is born!\nKing of all creation,\nCame He to a world forlorn,\nThe Lord of every nation,\nThe Lord of every nation.\n\nCradled in a stall was He\nWith sleepy cows and asses;\nBut the very beasts could see\nThat He all men surpasses,\nThat He all men surpasses.\n\nHerod then with fear was filled:\n‘A prince,’ he said, ‘in Jewry!’\nAll the little boys he killed\nAt Bethle’m in his fury,\nAt Bethle’m in his fury.\n\nNow may Mary’s Son who came\nSo long ago to love us,\nLead us all with hearts aflame\nUnto the joys above us,\nUnto the joys above us.\n\nAlpha and Omega He!\nLet the organ thunder,\nWhile the choir with peals of glee\nDoth rend the air asunder,\nDoth rend the air asunder!",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "e61b1335128d0e1e9d6b1e68cedd7f9d21c18dd8cb3ad01de34c2c0c0413e28d",
+  "created_at": "2026-12-04T02:25:03.061300+00:00",
+  "updated_at": "2026-12-04T02:25:03.061300+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Unto us a Boy is born!\nKing of all creation,\nCame He to a world forlorn,\nThe Lord of every nation,\nThe Lord of every nation.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Cradled in a stall was He\nWith sleepy cows and asses;\nBut the very beasts could see\nThat He all men surpasses,\nThat He all men surpasses.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Herod then with fear was filled:\n‘A prince,’ he said, ‘in Jewry!’\nAll the little boys he killed\nAt Bethle’m in his fury,\nAt Bethle’m in his fury.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Now may Mary’s Son who came\nSo long ago to love us,\nLead us all with hearts aflame\nUnto the joys above us,\nUnto the joys above us.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Alpha and Omega He!\nLet the organ thunder,\nWhile the choir with peals of glee\nDoth rend the air asunder,\nDoth rend the air asunder!",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 193,
+        "guid": "a7b37cc8-491f-45d8-b83c-20169e1bff8c",
+        "attribution": "German, 15th century, Tr. Percy Dearmer (1867–1936)",
+        "copyright": null
+      },
+      "song_index": 194
+    }
+  }
+}

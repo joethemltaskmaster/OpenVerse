@@ -1,0 +1,88 @@
+{
+  "id": "65580ae4d45358989d8c466731ad8134",
+  "title": "Come and sing the Christmas story",
+  "content_type": "vpc",
+  "text": "Come and sing the Christmas story\nThis holy night!\nChrist is born: the hope of glory\nDawns on our sight.\nAlleluia! earth is ringing\nWith a thousand angels singing.\nHear the message they are bringing\nThis holy night!\n\nJesus, Saviour, child of Mary\nThis holy night,\nIn a world confused and weary\nYou are our light.\nGod is in a manger lying,\nSelf-effacing, wealth denying,\nLife embracing, death defying\nThis holy night.\n\nLord of all! Let us acclaim Him\nThis holy night;\nKing of our salvation name Him,\nThroned in the height.\nSon of Man – let us adore Him:\nAll the earth is waiting for Him;\nSon of God – we bow before Him\nThis holy night.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "b1b6cbadd3147d84551f0e0abb9c6c05e9f5ef5bde7d15cf539aab8da9552c8a",
+  "created_at": "2026-12-04T02:25:03.061131+00:00",
+  "updated_at": "2026-12-04T02:25:03.061131+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Come and sing the Christmas story\nThis holy night!\nChrist is born: the hope of glory\nDawns on our sight.\nAlleluia! earth is ringing\nWith a thousand angels singing.\nHear the message they are bringing\nThis holy night!",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Jesus, Saviour, child of Mary\nThis holy night,\nIn a world confused and weary\nYou are our light.\nGod is in a manger lying,\nSelf-effacing, wealth denying,\nLife embracing, death defying\nThis holy night.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Lord of all! Let us acclaim Him\nThis holy night;\nKing of our salvation name Him,\nThroned in the height.\nSon of Man – let us adore Him:\nAll the earth is waiting for Him;\nSon of God – we bow before Him\nThis holy night.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 26,
+        "guid": "7ad986fa-f42c-462e-a2be-c57e000e6d33",
+        "attribution": "Michael Perry (1942–96)",
+        "copyright": "© Mrs B. Perry/Adm. by The Jubilate Group"
+      },
+      "song_index": 25
+    }
+  }
+}

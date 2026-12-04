@@ -1,0 +1,88 @@
+{
+  "id": "77f51f27bb525ad19b5cad063da2a290",
+  "title": "Draw me closer",
+  "content_type": "vpc",
+  "text": "Draw me closer, Lord,\nDraw me closer, dear Lord,\nSo that I might touch You,\nSo that I might touch You,\nLord, I want to touch You.\n\nTouch my eyes, Lord,\nTouch my eyes, dear Lord,\nSo that I might see You,\nSo that I might see You,\nLord, I want to see You:\n\nYour glory and Your love,\nYour glory and Your love,\nYour glory and Your love,\nAnd Your majesty.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "a22fec39ce9ce5e8289d561ef062a9583b97b31aa81c0636f6b725ebfc414811",
+  "created_at": "2026-12-04T02:29:15.428007+00:00",
+  "updated_at": "2026-12-04T02:29:15.428007+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Draw me closer, Lord,\nDraw me closer, dear Lord,\nSo that I might touch You,\nSo that I might touch You,\nLord, I want to touch You.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Touch my eyes, Lord,\nTouch my eyes, dear Lord,\nSo that I might see You,\nSo that I might see You,\nLord, I want to see You:",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Your glory and Your love,\nYour glory and Your love,\nYour glory and Your love,\nAnd Your majesty.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 81,
+        "guid": "cf600c73-cf82-40b9-8eae-546dbadddb54",
+        "attribution": null,
+        "copyright": "Copyright © 1987 Mercy/Vineyard Publishing/ Adm. Song Solutions CopyCare"
+      },
+      "song_index": 80
+    }
+  }
+}

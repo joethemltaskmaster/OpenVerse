@@ -1,0 +1,105 @@
+{
+  "id": "6a624b6c1dc0554f99f2611a74d1c3d6",
+  "title": "Born in the night",
+  "content_type": "vpc",
+  "text": "Born in the night, Mary’s child,\nA long way from Your home;\nComing in need, Mary’s child,\nBorn in a borrowed room.\n\nClear shining light, Mary’s child,\nYour face lights up our way:\nLight of the World, Mary’s child,\nDawn on our darkened day.\n\nTruth of our life, Mary’s child,\nYou tell us God is good:\nProve it is true, Mary’s child,\nGo to Your cross of wood.\n\nHope of the world, Mary’s child,\nYou’re coming soon to reign:\nKing of the earth, Mary’s child,\nWalk in our streets again.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "2bfb4da10aa09e741d452463f12f76be0ed29828ebd60abbcadf21f2b8d1d34c",
+  "created_at": "2026-12-04T02:25:03.061126+00:00",
+  "updated_at": "2026-12-04T02:25:03.061126+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Born in the night, Mary’s child,\nA long way from Your home;\nComing in need, Mary’s child,\nBorn in a borrowed room.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Clear shining light, Mary’s child,\nYour face lights up our way:\nLight of the World, Mary’s child,\nDawn on our darkened day.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Truth of our life, Mary’s child,\nYou tell us God is good:\nProve it is true, Mary’s child,\nGo to Your cross of wood.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Hope of the world, Mary’s child,\nYou’re coming soon to reign:\nKing of the earth, Mary’s child,\nWalk in our streets again.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 21,
+        "guid": "fa36e3a3-d2fb-4b22-8656-680571d7a4e0",
+        "attribution": "Geoffrey Ainger",
+        "copyright": "© 1964 Stainer & Bell Ltd"
+      },
+      "song_index": 20
+    }
+  }
+}

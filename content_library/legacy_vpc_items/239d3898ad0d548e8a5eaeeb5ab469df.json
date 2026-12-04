@@ -1,0 +1,139 @@
+{
+  "id": "239d3898ad0d548e8a5eaeeb5ab469df",
+  "title": "Fill Thou my life",
+  "content_type": "vpc",
+  "text": "Fill Thou my life, O Lord my God,\nIn every part with praise,\nThat my whole being may proclaim\nThy being and Thy ways.\n\nNot for the lip of praise alone,\nNor e’en the praising heart\nI ask, but for a life made up\nOf praise in every part:\n\nPraise in the common things of life,\nIts goings out and in;\nPraise in each duty and each deed,\nHowever small and mean.\n\nFill every part of me with praise;\nLet all my being speak\nOf Thee and of Thy love, O Lord,\nPoor though I be and weak.\n\nSo shall Thou, gracious Lord, from me\nReceive the glory due;\nAnd so shall I begin on earth\nThe song forever new.\n\nSo shall no part of day or night\nFrom sacredness be free;\nBut all my life, in every step,\nBe fellowship with Thee.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "4cb9b91619a7b85f05ce6707594f44f44e38da2a3d624af478a9715ea2b804c4",
+  "created_at": "2026-12-04T02:29:15.428034+00:00",
+  "updated_at": "2026-12-04T02:29:15.428034+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Fill Thou my life, O Lord my God,\nIn every part with praise,\nThat my whole being may proclaim\nThy being and Thy ways.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Not for the lip of praise alone,\nNor e’en the praising heart\nI ask, but for a life made up\nOf praise in every part:",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Praise in the common things of life,\nIts goings out and in;\nPraise in each duty and each deed,\nHowever small and mean.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Fill every part of me with praise;\nLet all my being speak\nOf Thee and of Thy love, O Lord,\nPoor though I be and weak.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "So shall Thou, gracious Lord, from me\nReceive the glory due;\nAnd so shall I begin on earth\nThe song forever new.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "So shall no part of day or night\nFrom sacredness be free;\nBut all my life, in every step,\nBe fellowship with Thee.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 6,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 108,
+        "guid": "73ce596a-f5a2-49e2-b68a-df38f811d31c",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 107
+    }
+  }
+}

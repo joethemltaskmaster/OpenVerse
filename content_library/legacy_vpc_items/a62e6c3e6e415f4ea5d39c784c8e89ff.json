@@ -1,0 +1,54 @@
+{
+  "id": "a62e6c3e6e415f4ea5d39c784c8e89ff",
+  "title": "Jesus, Jesus",
+  "content_type": "vpc",
+  "text": "Jesus, Jesus,\nHoly and anointed One,\nJesus.\nJesus, Jesus,\nRisen and exalted One,\nJesus.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "0073223774fa937dc2d823875ec07e4acd2fa0f842ca333bf1651e5746ae4711",
+  "created_at": "2026-12-04T02:29:15.428219+00:00",
+  "updated_at": "2026-12-04T02:29:15.428219+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Jesus, Jesus,\nHoly and anointed One,\nJesus.\nJesus, Jesus,\nRisen and exalted One,\nJesus.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 293,
+        "guid": "f2e80f33-dd1b-4592-a288-1ea79885d223",
+        "attribution": null,
+        "copyright": "Copyright © 1988 Mercy/Vineyard Publishing/Adm. Song Solutions CopyCare"
+      },
+      "song_index": 292
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "6617637f3f0f5d71b3de6a40cbd2c3c8",
+  "title": "You are compassionate",
+  "content_type": "vpc",
+  "text": "You are compassionate and gracious,\nPatient and abounding in love;\nAs far as the east is from the west\nYou took the sins we were guilty of.\nAnd You deal tenderly with us,\nAnd You deal tenderly with us.\n\nAnd higher than the heavens,\nSo great is Your love;\nYes, higher than the heavens\nIs Your love for us.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "961e0c06d2d017fe9a7b7a6e78c0eb68a66300be947eea1254cd69e2ddb3d85c",
+  "created_at": "2026-12-04T02:29:15.428548+00:00",
+  "updated_at": "2026-12-04T02:29:15.428548+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "You are compassionate and gracious,\nPatient and abounding in love;\nAs far as the east is from the west\nYou took the sins we were guilty of.\nAnd You deal tenderly with us,\nAnd You deal tenderly with us.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "And higher than the heavens,\nSo great is Your love;\nYes, higher than the heavens\nIs Your love for us.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 622,
+        "guid": "27affa97-7880-4341-b5a0-c5ee065004e5",
+        "attribution": null,
+        "copyright": "Copyright © 1989 Sovereign Grace Praise/ Adm. by Song Solutions CopyCare"
+      },
+      "song_index": 621
+    }
+  }
+}

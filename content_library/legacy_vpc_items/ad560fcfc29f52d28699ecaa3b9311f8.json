@@ -1,0 +1,173 @@
+{
+  "id": "ad560fcfc29f52d28699ecaa3b9311f8",
+  "title": "From all that dwell below theskies",
+  "content_type": "vpc",
+  "text": "From all that dwell below theskies\nLet the Creator’s praise arise:\nAlleluia! Alleluia!\nLet the Redeemer’s name be sung\nThrough every land, by every tongue.\n\nAlleluia! Alleluia!\nAlleluia! Alleluia!\nAlleluia!\n\nEternal are Thy mercies, Lord;\nEternal truth attends Thy word:\nAlleluia! Alleluia!\nThy praise shall sound from shore toshore,\nTill suns shall rise and set no more.\n\nAlleluia! Alleluia!\nAlleluia! Alleluia!\nAlleluia!\n\nYour lofty themes, ye mortals, bring,\nIn songs of praise divinely sing:\nAlleluia! Alleluia!\nThe great salvation loud proclaim,\nAnd shout for joy the Saviour’s name.\n\nAlleluia! Alleluia!\nAlleluia! Alleluia!\nAlleluia!\n\nIn every land begin the song;\nTo every land the strains belong.\nAlleluia! Alleluia!\nIn cheerful sounds all voices raise,\nAnd fill the world with loudest praise.\n\nAlleluia! Alleluia!\nAlleluia! Alleluia!\nAlleluia!",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "af98a0b12f8bfccf8a9447a49785f734080cbcbcf25e11ab9521ebadc9d16623",
+  "created_at": "2026-12-04T02:29:15.428045+00:00",
+  "updated_at": "2026-12-04T02:29:15.428045+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "From all that dwell below theskies\nLet the Creator’s praise arise:\nAlleluia! Alleluia!\nLet the Redeemer’s name be sung\nThrough every land, by every tongue.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Alleluia! Alleluia!\nAlleluia! Alleluia!\nAlleluia!",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Eternal are Thy mercies, Lord;\nEternal truth attends Thy word:\nAlleluia! Alleluia!\nThy praise shall sound from shore toshore,\nTill suns shall rise and set no more.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Alleluia! Alleluia!\nAlleluia! Alleluia!\nAlleluia!",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Your lofty themes, ye mortals, bring,\nIn songs of praise divinely sing:\nAlleluia! Alleluia!\nThe great salvation loud proclaim,\nAnd shout for joy the Saviour’s name.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Alleluia! Alleluia!\nAlleluia! Alleluia!\nAlleluia!",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "In every land begin the song;\nTo every land the strains belong.\nAlleluia! Alleluia!\nIn cheerful sounds all voices raise,\nAnd fill the world with loudest praise.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Alleluia! Alleluia!\nAlleluia! Alleluia!\nAlleluia!",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 7,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 7,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 119,
+        "guid": "f0a2a842-4df3-4e35-be8d-885995980f35",
+        "attribution": null,
+        "copyright": null
+      },
+      "song_index": 118
+    }
+  }
+}

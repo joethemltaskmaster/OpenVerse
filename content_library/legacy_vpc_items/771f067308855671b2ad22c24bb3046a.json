@@ -1,0 +1,88 @@
+{
+  "id": "771f067308855671b2ad22c24bb3046a",
+  "title": "Born where the shadows lie",
+  "content_type": "vpc",
+  "text": "Born where the shadows lie,\nTo answer every cry of man,\nThis child who formed all life\nNow breathes our breath.\nBorn where the Father loved,\nBorn helpless to a mother’s arms,\nShe smoothed the tears upon\nThe face of God.\n\nBorn now with man to dwell,\nOur Lord, Immanuel;\nCome see the King, the Christ child born to us.\nBorn now with man to dwell,\nOur Lord, Immanuel;\nMy soul can finally know the God of heaven.\n\nBorn with a road ahead,\nAlone these blameless feet would tread\nThe path God chose to walk\nBefore all time.\nBorn holding life and death,\nBorn bearing heaven’s wealth of peace\nThat fills where none can fill\nOur living stream.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "70a6a57d4667ae65b01cb75282d76707335b36dfd064757f573754b05097f4ed",
+  "created_at": "2026-12-04T02:25:03.061127+00:00",
+  "updated_at": "2026-12-04T02:25:03.061127+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Born where the shadows lie,\nTo answer every cry of man,\nThis child who formed all life\nNow breathes our breath.\nBorn where the Father loved,\nBorn helpless to a mother’s arms,\nShe smoothed the tears upon\nThe face of God.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Born now with man to dwell,\nOur Lord, Immanuel;\nCome see the King, the Christ child born to us.\nBorn now with man to dwell,\nOur Lord, Immanuel;\nMy soul can finally know the God of heaven.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Born with a road ahead,\nAlone these blameless feet would tread\nThe path God chose to walk\nBefore all time.\nBorn holding life and death,\nBorn bearing heaven’s wealth of peace\nThat fills where none can fill\nOur living stream.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 22,
+        "guid": "93797905-4a3a-4d1b-8ce2-4ff8420f93ef",
+        "attribution": "Keith & Kristyn Getty",
+        "copyright": "© 2004 Thankyou Music"
+      },
+      "song_index": 21
+    }
+  }
+}

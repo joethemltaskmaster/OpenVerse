@@ -1,0 +1,54 @@
+{
+  "id": "cac1bb564ae85ab98ca55e462158f045",
+  "title": "Open our eyes, Lord",
+  "content_type": "vpc",
+  "text": "Open our eyes, Lord,\nWe want to see Jesus,\nTo reach out and touch Him\nAnd say that we love Him.\nOpen our ears, Lord,\nAnd help us to listen.\nOpen our eyes, Lord,\nWe want to see Jesus.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "461f94007070c7fc68dbd1b12c687e82cad2e54e40208ff95c2cb9dcc6277382",
+  "created_at": "2026-12-04T02:29:15.428369+00:00",
+  "updated_at": "2026-12-04T02:29:15.428369+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Open our eyes, Lord,\nWe want to see Jesus,\nTo reach out and touch Him\nAnd say that we love Him.\nOpen our ears, Lord,\nAnd help us to listen.\nOpen our eyes, Lord,\nWe want to see Jesus.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 443,
+        "guid": "34ace1ff-5f6d-4d94-ad97-a6f0a76bec98",
+        "attribution": null,
+        "copyright": "Copyright © 1976 Maranatha! Music/Adm. Maranatha Music/Unisong"
+      },
+      "song_index": 442
+    }
+  }
+}

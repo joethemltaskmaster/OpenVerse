@@ -1,0 +1,54 @@
+{
+  "id": "9841460aef7c5c259bf91f046db58b84",
+  "title": "It’s Your blood",
+  "content_type": "vpc",
+  "text": "It’s Your blood that cleanses me,\nIt’s Your blood that gives me life.\nIt’s Your blood that took my place\nIn redeeming sacrifice,\nAnd washes me whiter than the snow, than the snow.\nMy Jesus, God’s precious sacrifice.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "f9b534e15a8471a69f11a6dbc16552e0de7850cd9b2f0552b8f722caf97b8873",
+  "created_at": "2026-12-04T02:29:15.428183+00:00",
+  "updated_at": "2026-12-04T02:29:15.428183+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "It’s Your blood that cleanses me,\nIt’s Your blood that gives me life.\nIt’s Your blood that took my place\nIn redeeming sacrifice,\nAnd washes me whiter than the snow, than the snow.\nMy Jesus, God’s precious sacrifice.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 257,
+        "guid": "667c4f2e-ee40-4d9a-b60f-679f9e886f92",
+        "attribution": null,
+        "copyright": "Copyright © 1985 Mercy/Vineyard Publishing/Adm. Song Solutions CopyCare"
+      },
+      "song_index": 256
+    }
+  }
+}

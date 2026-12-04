@@ -1,0 +1,105 @@
+{
+  "id": "055361f27e6957efb45ce1042214abdd",
+  "title": "Thank You for the cross",
+  "content_type": "vpc",
+  "text": "Thank You for the cross,\nThe price You paid for us,\nHow You gave Yourself,\nSo completely,\nPrecious Lord (precious Lord).\nNow our sins are gone,\nAll forgiven,\nCovered by Your blood,\nAll forgotten,\nThank You, Lord (thank You, Lord).\n\nOh, I love You, Lord,\nReally love You, Lord.\nI will never understand\nWhy You love me.\nYou’re my deepest joy,\nYou’re my heart’s desire,\nAnd the greatest thing of all, O Lord, I see:\nYou delight in me!\n\nFor our healing there,\nLord, You suffered,\nAnd to take our fear\nYou poured out Your love,\nPrecious Lord (precious Lord).\nCalvary’s work is done,\nYou have conquered,\nAble now to save\nSo completely,\nThank You, Lord (thank You, Lord).\n\nOh, I love You, Lord,\nReally love You, Lord.\nI will never understand\nWhy You love me.\nYou’re my deepest joy,\nYou’re my heart’s desire,\nAnd the greatest thing of all, O Lord, I see:\nYou delight in me!",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "27d6af0aed0abbfdb2772a831d1ce790abf403f7367a8eff100fcd79c995e9cc",
+  "created_at": "2026-12-04T02:29:15.428448+00:00",
+  "updated_at": "2026-12-04T02:29:15.428448+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Thank You for the cross,\nThe price You paid for us,\nHow You gave Yourself,\nSo completely,\nPrecious Lord (precious Lord).\nNow our sins are gone,\nAll forgiven,\nCovered by Your blood,\nAll forgotten,\nThank You, Lord (thank You, Lord).",
+      "level": 0,
+      "line_count": 10,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Oh, I love You, Lord,\nReally love You, Lord.\nI will never understand\nWhy You love me.\nYou’re my deepest joy,\nYou’re my heart’s desire,\nAnd the greatest thing of all, O Lord, I see:\nYou delight in me!",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "For our healing there,\nLord, You suffered,\nAnd to take our fear\nYou poured out Your love,\nPrecious Lord (precious Lord).\nCalvary’s work is done,\nYou have conquered,\nAble now to save\nSo completely,\nThank You, Lord (thank You, Lord).",
+      "level": 0,
+      "line_count": 10,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Oh, I love You, Lord,\nReally love You, Lord.\nI will never understand\nWhy You love me.\nYou’re my deepest joy,\nYou’re my heart’s desire,\nAnd the greatest thing of all, O Lord, I see:\nYou delight in me!",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 522,
+        "guid": "76236f10-ef27-44c2-832c-b63dc5b4bc48",
+        "attribution": null,
+        "copyright": "Copyright © 1985 Thankyou Music"
+      },
+      "song_index": 521
+    }
+  }
+}

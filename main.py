@@ -7,7 +7,7 @@ from dataclasses import replace
 from datetime import datetime, timezone
 from pathlib import Path
 
-from PySide6.QtCore import QObject, QThread, QTimer, Signal, Qt
+from PySide6.QtCore import QObject, QThread, QTimer, Signal, Slot, Qt
 from PySide6.QtGui import QGuiApplication
 from PySide6.QtWidgets import QApplication, QMessageBox
 
@@ -25,6 +25,7 @@ from scripture_detector.detector import ScriptureDetector
 from transcription import transcribe_audio
 
 from content import ContentLibrary, ManualPresentationSession, import_content_file
+from content.songbook_models import Songbook
 
 log = logging.getLogger(__name__)
 
@@ -52,6 +53,46 @@ class _ImportWorker(QObject):
             self.failed.emit(str(exc))
         finally:
             self.completed.emit()
+
+
+class _ImportUiHandler(QObject):
+    """Receives import results on the GUI thread and updates widgets safely."""
+
+    def __init__(self, library: ContentLibrary, operator: OperatorWindow, source_path: str):
+        # The handler is created on the GUI thread and parented to the operator.
+        super().__init__(operator)
+        self.library = library
+        self.operator = operator
+        self.source_path = source_path
+
+    @Slot(object)
+    def handle_imported(self, result) -> None:
+        try:
+            if isinstance(result, Songbook):
+                self.library.save_songbook(result)
+                self.operator.add_songbook(result)
+                self.operator.set_status(
+                    f"Imported songbook: {result.title} ({result.song_count} songs)."
+                )
+                return
+
+            # Non-songbook imports retain the existing single ContentItem path.
+            if result is None or isinstance(result, list):
+                raise TypeError(
+                    "Importer returned an unsupported collection. Expected a Songbook "
+                    "or one ContentItem."
+                )
+            self.library.save(result)
+            self.operator.add_content_item(result)
+            self.operator.set_status(f"Imported: {result.title}")
+        except Exception as exc:
+            log.exception("Could not save imported content")
+            QMessageBox.warning(self.operator, "Import storage failed", str(exc))
+
+    @Slot(str)
+    def handle_import_failed(self, message: str) -> None:
+        self.operator.set_status(f"Import failed: {message}")
+        QMessageBox.warning(self.operator, "Import failed", message)
 
 
 def _assign_projector_screen(projector: AudienceWindow, screen_index: int) -> bool:
@@ -138,35 +179,30 @@ def main() -> None:
     operator.request_clear.connect(coordinator.clear_display)
     operator.approve_event.connect(lambda event: controller.append([event]))
 
-    # 4. Import content in a QThread; mutate widgets/library on the GUI thread.
-    import_jobs: dict[int, tuple[QThread, _ImportWorker]] = {}
+    # 4. Import content in a QThread. Worker results are delivered to a
+    # QObject receiver whose affinity is the GUI thread; this avoids creating
+    # QMessageBox/QWidget children from a worker-thread callback.
+    import_jobs: dict[int, tuple[QThread, _ImportWorker, _ImportUiHandler]] = {}
 
     def import_selected_file(path: str, pdf_mode: str) -> None:
         thread = QThread()
         worker = _ImportWorker(path, pdf_mode)
+        ui_handler = _ImportUiHandler(library, operator, path)
         worker.moveToThread(thread)
 
-        def on_imported(item) -> None:
-            try:
-                library.save(item)
-                operator.add_content_item(item)
-                operator.set_status(f"Imported: {item.title}")
-            except Exception as exc:
-                log.exception("Could not save imported content")
-                QMessageBox.warning(operator, "Import storage failed", str(exc))
-
-        def on_import_failed(message: str) -> None:
-            operator.set_status(f"Import failed: {message}")
-            QMessageBox.warning(operator, "Import failed", message)
-
-        worker.finished.connect(on_imported, Qt.ConnectionType.QueuedConnection)
-        worker.failed.connect(on_import_failed, Qt.ConnectionType.QueuedConnection)
+        worker.finished.connect(
+            ui_handler.handle_imported, Qt.ConnectionType.QueuedConnection
+        )
+        worker.failed.connect(
+            ui_handler.handle_import_failed, Qt.ConnectionType.QueuedConnection
+        )
         worker.completed.connect(thread.quit)
         worker.completed.connect(worker.deleteLater)
 
         job_key = id(thread)
-        import_jobs[job_key] = (thread, worker)
+        import_jobs[job_key] = (thread, worker, ui_handler)
         thread.finished.connect(thread.deleteLater)
+        thread.finished.connect(ui_handler.deleteLater)
         thread.finished.connect(lambda key=job_key: import_jobs.pop(key, None))
         thread.started.connect(worker.run)
 
@@ -176,8 +212,13 @@ def main() -> None:
     operator.request_content_upload.connect(import_selected_file)
 
     try:
+        migrated = library.migrate_legacy_vpc_items()
+        for songbook in library.load_songbooks():
+            operator.add_songbook(songbook)
         for item in library.load_all():
             operator.add_content_item(item)
+        if migrated:
+            operator.set_status(f"Grouped {migrated} legacy song entries into songbooks.")
     except Exception:
         log.exception("Could not restore content library")
         operator.set_status("Some saved content could not be loaded.")
@@ -190,9 +231,14 @@ def main() -> None:
 
         from content.models import ManualSlide
         draft_slide = draft.slides[index]
+        source_meta = next(
+            (block.source_meta for block in draft_slide.blocks
+             if isinstance(block.source_meta, dict) and block.source_meta.get("song_title")),
+            {},
+        )
         preview_slide = ManualSlide(
             slide_id=draft_slide.slide_id,
-            title=draft.title,
+            title=source_meta.get("song_title") or draft.title,
             body=draft_slide.body,
             slide_number=index + 1,
             total_slides=len(draft.slides),

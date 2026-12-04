@@ -1,0 +1,122 @@
+{
+  "id": "00f13420dc1b5075a31378353ca72cd8",
+  "title": "This is how we know",
+  "content_type": "vpc",
+  "text": "This is how we know,\nThis is how we know what love is:\nJust one look at Your cross.\nAnd this is where we see,\nThis is where we see how love works,\nFor You surrendered Your all.\n\nAnd this is how we know\nThat You have loved us first,\nAnd this is where we chose to love you in return.\n\nFor You so loved the world\nThat You gave Your only Son.\nLove amazing, so divine,\nWe will love You in return.\nFor this life that You give,\nFor this death that You have died,\nLove amazing, so divine –\nWe will love You in reply, Lord.\n\nAnd our love will be loud,\nOur love will be strong;\nOur love should be hands and feet\nThat serve You in this world.\nSo let it stay true and let it endure,\nThat You will be glorified and worshipped and adored.\n\nKing Jesus, we love You, for we have been loved.\nKing Jesus, we love You, for we have been loved.\nKing Jesus, we love You, for we have been loved.\nKing Jesus, we love You, for we have been loved.\nWe have been loved.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "d6ce396957b9249fe4dffc6223ae27051ffc8ffc91273e289a9075ee91776cfc",
+  "created_at": "2026-12-04T02:25:03.061297+00:00",
+  "updated_at": "2026-12-04T02:25:03.061297+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "This is how we know,\nThis is how we know what love is:\nJust one look at Your cross.\nAnd this is where we see,\nThis is where we see how love works,\nFor You surrendered Your all.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "And this is how we know\nThat You have loved us first,\nAnd this is where we chose to love you in return.",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "For You so loved the world\nThat You gave Your only Son.\nLove amazing, so divine,\nWe will love You in return.\nFor this life that You give,\nFor this death that You have died,\nLove amazing, so divine –\nWe will love You in reply, Lord.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "And our love will be loud,\nOur love will be strong;\nOur love should be hands and feet\nThat serve You in this world.\nSo let it stay true and let it endure,\nThat You will be glorified and worshipped and adored.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "King Jesus, we love You, for we have been loved.\nKing Jesus, we love You, for we have been loved.\nKing Jesus, we love You, for we have been loved.\nKing Jesus, we love You, for we have been loved.\nWe have been loved.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 190,
+        "guid": "30441003-ea49-42dc-9b6e-a6c27e04acaa",
+        "attribution": "Matt & Beth Redman",
+        "copyright": "© 2009 Thankyou Music/Said And Done Music/ kingswaysongs.com"
+      },
+      "song_index": 191
+    }
+  }
+}

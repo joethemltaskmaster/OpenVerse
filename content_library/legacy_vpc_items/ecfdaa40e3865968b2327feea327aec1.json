@@ -1,0 +1,71 @@
+{
+  "id": "ecfdaa40e3865968b2327feea327aec1",
+  "title": "Joyful, joyful, we adore You",
+  "content_type": "vpc",
+  "text": "Joyful, joyful, we adore You,\nGod of glory, Lord of light;\nAngels lifting praise before You\nSing throughout this holy night.\nIn a manger lies a baby:\nChild of Mary, Son of God.\nVoices joined in joyful chorus\nPraise You for Your gift of love.\n\nAll Your works declare Your glory;\nAll creation joins to sing.\nPraise resounds as earth rejoices\nIn the birth of Christ, the King.\nShepherds kneel before the infant,\nTrumpets sound and anthems raise\nAs, with joy, our hearts are lifted,\nJoined in wonder, love and praise.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "18111bbb7dbbd94fac1b62c85db941f34998ecc9b886a1deb17b42b39f5174f8",
+  "created_at": "2026-12-04T02:25:03.061203+00:00",
+  "updated_at": "2026-12-04T02:25:03.061203+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Joyful, joyful, we adore You,\nGod of glory, Lord of light;\nAngels lifting praise before You\nSing throughout this holy night.\nIn a manger lies a baby:\nChild of Mary, Son of God.\nVoices joined in joyful chorus\nPraise You for Your gift of love.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "All Your works declare Your glory;\nAll creation joins to sing.\nPraise resounds as earth rejoices\nIn the birth of Christ, the King.\nShepherds kneel before the infant,\nTrumpets sound and anthems raise\nAs, with joy, our hearts are lifted,\nJoined in wonder, love and praise.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 98,
+        "guid": "3bd3a934-789a-4d01-9d54-22d0efca8cae",
+        "attribution": "Henry van Dyke (1852–1933)/Linda Lee Johnson",
+        "copyright": "© 1986 Lillenas Publishing Company/Adm. by Song Solutions CopyCare"
+      },
+      "song_index": 97
+    }
+  }
+}

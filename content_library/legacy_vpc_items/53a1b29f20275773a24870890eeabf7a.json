@@ -1,0 +1,122 @@
+{
+  "id": "53a1b29f20275773a24870890eeabf7a",
+  "title": "Hear the heart of heaven beating",
+  "content_type": "vpc",
+  "text": "Hear the heart of heaven beating:\n‘Jesus saves, Jesus saves;’\nAnd the hush of mercy breathing:\n‘Jesus saves, Jesus saves.’\nHear the host of angels sing:\n‘Glory to the new-born King;’\nAnd the sounding joy repeating,\n‘Jesus saves.’\n\nSee the humblest hearts adore Him,\nJesus saves, Jesus saves,\nAnd the wisest bow before Him,\nJesus saves, Jesus saves.\nSee the sky alive with praise,\nMelting darkness in its place;\nThere is life forevermore\nIn ‘Jesus saves’.\n\nHe will live – our sorrow sharing,\nJesus saves, Jesus saves,\nHe will die – our burden bearing,\nJesus saves, Jesus saves.\n‘It is done!’ will shout the cross,\nChrist has paid redemption’s cost!\nWhile the empty tomb’s declaring:\n‘Jesus saves.’\n\nFreedom’s calling, chains are falling,\nHope is dawning bright and true.\nDay is breaking, night is quaking.\nGod is making all things new.\nFreedom’s calling, chains are falling,\nHope is dawning bright and true.\nDay is breaking, night is quaking.\nGod is making all things new.\nJesus saves, Jesus saves.\n\nOh, to grace, how great a debtor!\nJesus saves, Jesus saves,\nAll the saints will shout together:\n‘Jesus saves, Jesus saves!’\nRising up so vast and strong,\nLifting up salvation’s song,\nThe redeemed will sing forever:\n‘Jesus saves.’",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "24f4a5747c97276de437c16138f49ebe7a556519f323f51b275d5219d52eac79",
+  "created_at": "2026-12-04T02:25:03.061170+00:00",
+  "updated_at": "2026-12-04T02:25:03.061170+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Hear the heart of heaven beating:\n‘Jesus saves, Jesus saves;’\nAnd the hush of mercy breathing:\n‘Jesus saves, Jesus saves.’\nHear the host of angels sing:\n‘Glory to the new-born King;’\nAnd the sounding joy repeating,\n‘Jesus saves.’",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "See the humblest hearts adore Him,\nJesus saves, Jesus saves,\nAnd the wisest bow before Him,\nJesus saves, Jesus saves.\nSee the sky alive with praise,\nMelting darkness in its place;\nThere is life forevermore\nIn ‘Jesus saves’.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He will live – our sorrow sharing,\nJesus saves, Jesus saves,\nHe will die – our burden bearing,\nJesus saves, Jesus saves.\n‘It is done!’ will shout the cross,\nChrist has paid redemption’s cost!\nWhile the empty tomb’s declaring:\n‘Jesus saves.’",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Freedom’s calling, chains are falling,\nHope is dawning bright and true.\nDay is breaking, night is quaking.\nGod is making all things new.\nFreedom’s calling, chains are falling,\nHope is dawning bright and true.\nDay is breaking, night is quaking.\nGod is making all things new.\nJesus saves, Jesus saves.",
+      "level": 0,
+      "line_count": 9,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 4,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Oh, to grace, how great a debtor!\nJesus saves, Jesus saves,\nAll the saints will shout together:\n‘Jesus saves, Jesus saves!’\nRising up so vast and strong,\nLifting up salvation’s song,\nThe redeemed will sing forever:\n‘Jesus saves.’",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 5,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 65,
+        "guid": "90a521dd-b476-4e72-9d8e-3978db54c218",
+        "attribution": "Dave Moffitt & Travis Cottrell",
+        "copyright": "© 2007 New Spring/imagem/Small Stone Media BV/First Hand Revelation/The Loving Company/Adm. by Song Solutions CopyCare"
+      },
+      "song_index": 64
+    }
+  }
+}

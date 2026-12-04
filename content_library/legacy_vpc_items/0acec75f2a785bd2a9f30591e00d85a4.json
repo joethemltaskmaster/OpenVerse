@@ -1,0 +1,105 @@
+{
+  "id": "0acec75f2a785bd2a9f30591e00d85a4",
+  "title": "Meekness and majesty",
+  "content_type": "vpc",
+  "text": "Meekness and majesty,\nManhood and deity,\nIn perfect harmony,\nThe Man who is God.\nLord of eternity\nDwells in humanity,\nKneels in humility\nAnd washes our feet.\n\nO what a mystery,\nMeekness and majesty.\nBow down and worship,\nFor this is your God,\nThis is your God.\n\nFather’s pure radiance,\nPerfect in innocence,\nYet learns obedience\nTo death on a cross.\nSuffering to give us life,\nConquering through sacrifice,\nAnd as they crucify\nPrays: ‘Father, forgive.’\n\nWisdom unsearchable,\nGod the invisible,\nLove indestructible\nIn frailty appears.\nLord of infinity,\nStooping so tenderly,\nLifts our humanity\nTo the heights of His throne.",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "eccaa73a9e47dd0720f6f290fe625a8fa2821e113603d3d2d794e13ebb7c7a3a",
+  "created_at": "2026-12-04T02:25:03.061235+00:00",
+  "updated_at": "2026-12-04T02:25:03.061235+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Meekness and majesty,\nManhood and deity,\nIn perfect harmony,\nThe Man who is God.\nLord of eternity\nDwells in humanity,\nKneels in humility\nAnd washes our feet.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "O what a mystery,\nMeekness and majesty.\nBow down and worship,\nFor this is your God,\nThis is your God.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Father’s pure radiance,\nPerfect in innocence,\nYet learns obedience\nTo death on a cross.\nSuffering to give us life,\nConquering through sacrifice,\nAnd as they crucify\nPrays: ‘Father, forgive.’",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Wisdom unsearchable,\nGod the invisible,\nLove indestructible\nIn frailty appears.\nLord of infinity,\nStooping so tenderly,\nLifts our humanity\nTo the heights of His throne.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 130,
+        "guid": "aa984029-d707-4a5e-86aa-8bc3a7e9c1f0",
+        "attribution": "Graham Kendrick",
+        "copyright": "© 1986 Thankyou Music"
+      },
+      "song_index": 129
+    }
+  }
+}

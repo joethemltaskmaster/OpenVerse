@@ -1,0 +1,105 @@
+{
+  "id": "8582040d3cc75217b9ed6eb73e98465e",
+  "title": "For this purpose",
+  "content_type": "vpc",
+  "text": "For this purpose Christ was revealed,\nTo destroy all the works\nOf the Evil One.\nChrist in us has overcome,\nSo with gladness we sing\nAnd welcome His kingdom in.\n\n(Men)\nOver sin He has conquered,(Women)\nHallelujah, He has conquered.(Men)\nOver death victorious,(Women)\nHallelujah, victorious.(Men)\nOver sickness He has triumphed,(Women)\nHallelujah, He has triumphed.(All)\nJesus reigns over all!\n\nIn the name of Jesus we stand,\nBy the power of His blood\nWe now claim this ground.\nSatan has no authority here;\nPowers of darkness must flee,\nFor Christ has the victory.\n\n(Men)\nOver sin He has conquered,(Women)\nHallelujah, He has conquered.(Men)\nOver death victorious,(Women)\nHallelujah, victorious.(Men)\nOver sickness He has triumphed,(Women)\nHallelujah, He has triumphed.(All)\nJesus reigns over all!",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "7f193fb8df9fabe1e22ccffaa2fcef7c68347126b7a9f3f067509462658a6d1c",
+  "created_at": "2026-12-04T02:29:15.428040+00:00",
+  "updated_at": "2026-12-04T02:29:15.428040+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "For this purpose Christ was revealed,\nTo destroy all the works\nOf the Evil One.\nChrist in us has overcome,\nSo with gladness we sing\nAnd welcome His kingdom in.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "(Men)\nOver sin He has conquered,(Women)\nHallelujah, He has conquered.(Men)\nOver death victorious,(Women)\nHallelujah, victorious.(Men)\nOver sickness He has triumphed,(Women)\nHallelujah, He has triumphed.(All)\nJesus reigns over all!",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "In the name of Jesus we stand,\nBy the power of His blood\nWe now claim this ground.\nSatan has no authority here;\nPowers of darkness must flee,\nFor Christ has the victory.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "(Men)\nOver sin He has conquered,(Women)\nHallelujah, He has conquered.(Men)\nOver death victorious,(Women)\nHallelujah, victorious.(Men)\nOver sickness He has triumphed,(Women)\nHallelujah, He has triumphed.(All)\nJesus reigns over all!",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 114,
+        "guid": "1fbbd2ef-8a33-496f-956a-048b4ba247ec",
+        "attribution": null,
+        "copyright": "Copyright © 1985 Thankyou Music"
+      },
+      "song_index": 113
+    }
+  }
+}

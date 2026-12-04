@@ -1,0 +1,88 @@
+{
+  "id": "8c3798994e5e5f5cb1b63d8e9d13c385",
+  "title": "Prepare the way",
+  "content_type": "vpc",
+  "text": "Prepare the way,\nMake straight the path for Him,\nLet the King of glory enter in,\nLet the King of glory enter in.\nWho is this King of glory?\n\nThe Lord, strong and mighty,\nThe Lord, mighty to save;\nThe earth is full of His glory,\nCreation calls: ‘Prepare the way.’\nHis love endureth forever,\nHis power is without an end,\nHis strength is victory’s treasure;\nLet all who call His name prepare the way.\n\nLet the King of glory enter in,\nLet the King of glory enter in.\nLet the King of glory enter in,\nLet the King of glory enter in.\nWho is this King of glory?",
+  "source_name": "SOF Christmas.vpc",
+  "checksum": "408815807e022db85ea1d66cc3d6e0615f074ca10c31b122949e1d61f4b2e61d",
+  "created_at": "2026-12-04T02:25:03.061267+00:00",
+  "updated_at": "2026-12-04T02:25:03.061267+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Prepare the way,\nMake straight the path for Him,\nLet the King of glory enter in,\nLet the King of glory enter in.\nWho is this King of glory?",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "The Lord, strong and mighty,\nThe Lord, mighty to save;\nThe earth is full of His glory,\nCreation calls: ‘Prepare the way.’\nHis love endureth forever,\nHis power is without an end,\nHis strength is victory’s treasure;\nLet all who call His name prepare the way.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Let the King of glory enter in,\nLet the King of glory enter in.\nLet the King of glory enter in,\nLet the King of glory enter in.\nWho is this King of glory?",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship - Christmas",
+        "abbreviation": "SOFC",
+        "guid": "11a80bac-1b32-471f-a686-231c8d950fb0",
+        "version_date": "20221227000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "SOF Christmas.vpc"
+      },
+      "song": {
+        "source_id": 161,
+        "guid": "2d92ad17-a0c5-48e8-888f-90afa08403a4",
+        "attribution": "Jared Anderson",
+        "copyright": "© 2004 Integrity’s Hosanna! Music/Adm. by Integrity Music Europe"
+      },
+      "song_index": 161
+    }
+  }
+}

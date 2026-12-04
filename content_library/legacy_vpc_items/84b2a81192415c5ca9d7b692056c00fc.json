@@ -1,0 +1,156 @@
+{
+  "id": "84b2a81192415c5ca9d7b692056c00fc",
+  "title": "We are in God’s army",
+  "content_type": "vpc",
+  "text": "We are in God’s army,\nWe are in the army of the Lord, yeah, yeah, yeah.\nWe are in God’s army,\nGlorie, Glorie, Glorie,\nThe Glorie Company.\n\nThe enemy’s attacking, convinced he’s gaining ground,\nBut the only voice that he can hear is the one he shouts around;\nBut we’re not fooled by his lies, we know that he is wrong—\nWe may be weak as soldiers, but as an army we are strong.\n\nWe are in God’s army,\nWe are in the army of the Lord, yeah, yeah, yeah.\nWe are in God’s army,\nGlorie, Glorie, Glorie,\nThe Glorie Company.\n\nThe enemy’s regrouping, as he tries another plan,\nHe can’t pick off an army but he can pick out a man;\nSo we’ll stay close together, and sing this battle-song—\nWe may be weak as soldiers, but as an army we are strong.\n\nWe are in God’s army,\nWe are in the army of the Lord, yeah, yeah, yeah.\nWe are in God’s army,\nGlorie, Glorie, Glorie,\nThe Glorie Company.\n\nThe enemy’s realising that his future’s looking poor,\nThough he loves single combat, he’s already lost the war;\nUnited, not divided, together we belong—\nWe may be weak as soldiers, but as an army we are strong.\n\nWe are in God’s army,\nWe are in the army of the Lord, yeah, yeah, yeah.\nWe are in God’s army,\nGlorie, Glorie, Glorie,\nThe Glorie Company.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "e7246d4c36826d9603a42245ca93c4968c00a8d5fd457421a109ddc18f39260f",
+  "created_at": "2026-12-04T02:29:15.428494+00:00",
+  "updated_at": "2026-12-04T02:29:15.428494+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "We are in God’s army,\nWe are in the army of the Lord, yeah, yeah, yeah.\nWe are in God’s army,\nGlorie, Glorie, Glorie,\nThe Glorie Company.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "The enemy’s attacking, convinced he’s gaining ground,\nBut the only voice that he can hear is the one he shouts around;\nBut we’re not fooled by his lies, we know that he is wrong—\nWe may be weak as soldiers, but as an army we are strong.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We are in God’s army,\nWe are in the army of the Lord, yeah, yeah, yeah.\nWe are in God’s army,\nGlorie, Glorie, Glorie,\nThe Glorie Company.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "The enemy’s regrouping, as he tries another plan,\nHe can’t pick off an army but he can pick out a man;\nSo we’ll stay close together, and sing this battle-song—\nWe may be weak as soldiers, but as an army we are strong.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 3,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We are in God’s army,\nWe are in the army of the Lord, yeah, yeah, yeah.\nWe are in God’s army,\nGlorie, Glorie, Glorie,\nThe Glorie Company.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 4,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "The enemy’s realising that his future’s looking poor,\nThough he loves single combat, he’s already lost the war;\nUnited, not divided, together we belong—\nWe may be weak as soldiers, but as an army we are strong.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 5,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We are in God’s army,\nWe are in the army of the Lord, yeah, yeah, yeah.\nWe are in God’s army,\nGlorie, Glorie, Glorie,\nThe Glorie Company.",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 6,
+        "videopsalm_section": {
+          "ID": 0,
+          "Tag": 1
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 568,
+        "guid": "b4b19369-a886-4139-a129-873117be3ac8",
+        "attribution": null,
+        "copyright": "Copyright © 1987 Thankyou Music"
+      },
+      "song_index": 567
+    }
+  }
+}

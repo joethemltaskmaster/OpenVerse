@@ -1,0 +1,88 @@
+{
+  "id": "ec77f19fbb3a5be5841da08e4ce0b2ed",
+  "title": "Great is the Lord and mighty in power",
+  "content_type": "vpc",
+  "text": "Great is the Lord and mighty in power,\nHis understanding has no limit;\nThe Lord delights in those who fear Him,\nWho put their hope in His unfailing love.\n\nHe strengthens the bars of your gates,\nHe grants you peace in your borders,\nHe reveals His word to His people;\nHe has done this for no other nation.\n\nGreat is the Lord and mighty in power,\nHis understanding has no limit;\nExtol the Lord, O Jerusalem,\nPraise your God, O people of Zion.",
+  "source_name": "Songs of Fellowship 1.vpc",
+  "checksum": "6d5cffe75c2eae225787698b825ab446ae4029fc7673a7f2d4ddbbcd358b6b04",
+  "created_at": "2026-12-04T02:29:15.428072+00:00",
+  "updated_at": "2026-12-04T02:29:15.428072+00:00",
+  "kind": "text",
+  "extraction_mode": "text",
+  "blocks": [
+    {
+      "kind": "stanza",
+      "text": "Great is the Lord and mighty in power,\nHis understanding has no limit;\nThe Lord delights in those who fear Him,\nWho put their hope in His unfailing love.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 0,
+        "videopsalm_section": {
+          "ID": 1,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He strengthens the bars of your gates,\nHe grants you peace in your borders,\nHe reveals His word to His people;\nHe has done this for no other nation.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 1,
+        "videopsalm_section": {
+          "ID": 2,
+          "Tag": 0
+        }
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Great is the Lord and mighty in power,\nHis understanding has no limit;\nExtol the Lord, O Jerusalem,\nPraise your God, O people of Zion.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "source_section_index": 2,
+        "videopsalm_section": {
+          "ID": 3,
+          "Tag": 0
+        }
+      }
+    }
+  ],
+  "media_path": null,
+  "media_pages": [],
+  "metadata": {
+    "source_format": "videopsalm_vpc",
+    "videopsalm": {
+      "songbook": {
+        "title": "Songs of Fellowship 1",
+        "abbreviation": "SOF1",
+        "guid": "98bb3e08-ce82-4caa-aa11-085d0cf0ec4b",
+        "version_date": "20140623000000",
+        "language": null,
+        "is_protected": true,
+        "source_filename": "Songs of Fellowship 1.vpc"
+      },
+      "song": {
+        "source_id": 146,
+        "guid": "a18a2c71-27f1-4963-8808-cb6b57593079",
+        "attribution": null,
+        "copyright": "Copyright © 1980 Scripture in Song/Adm. Maranatha Music/Unisong"
+      },
+      "song_index": 145
+    }
+  }
+}
