@@ -203,14 +203,84 @@
     },
     {
       "slide_id": "s3",
-      "body": "Our fainting hope to raise,\nAnd pour thy blessing from above\nThat we may render praise,\nWithin these walls let holy peace\nand love and concord dwell;\nhere give the troubled conscience ease;\nthe wounded spirit heal.\nThe hearing ear, the seeing eye,",
+      "body": "Our fainting hope to raise,\n\nAnd pour thy blessing from above\n\nThat we may render praise,\n\nWithin these walls let holy peace\n\nand love and concord dwell;\n\nhere give the troubled conscience ease;\n\nthe wounded spirit heal.\n\nThe hearing ear, the seeing eye,",
       "blocks": [
         {
-          "kind": "stanza",
-          "text": "Our fainting hope to raise,\nAnd pour thy blessing from above\nThat we may render praise,\nWithin these walls let holy peace\nand love and concord dwell;\nhere give the troubled conscience ease;\nthe wounded spirit heal.\nThe hearing ear, the seeing eye,",
+          "kind": "paragraph",
+          "text": "Our fainting hope to raise,",
           "level": 0,
-          "line_count": 8,
-          "source_index": 0,
+          "line_count": 1,
+          "source_index": 16,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {}
+        },
+        {
+          "kind": "paragraph",
+          "text": "And pour thy blessing from above",
+          "level": 0,
+          "line_count": 1,
+          "source_index": 17,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {}
+        },
+        {
+          "kind": "paragraph",
+          "text": "That we may render praise,",
+          "level": 0,
+          "line_count": 1,
+          "source_index": 18,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {}
+        },
+        {
+          "kind": "paragraph",
+          "text": "Within these walls let holy peace",
+          "level": 0,
+          "line_count": 1,
+          "source_index": 19,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {}
+        },
+        {
+          "kind": "paragraph",
+          "text": "and love and concord dwell;",
+          "level": 0,
+          "line_count": 1,
+          "source_index": 20,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {}
+        },
+        {
+          "kind": "paragraph",
+          "text": "here give the troubled conscience ease;",
+          "level": 0,
+          "line_count": 1,
+          "source_index": 21,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {}
+        },
+        {
+          "kind": "paragraph",
+          "text": "the wounded spirit heal.",
+          "level": 0,
+          "line_count": 1,
+          "source_index": 22,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {}
+        },
+        {
+          "kind": "paragraph",
+          "text": "The hearing ear, the seeing eye,",
+          "level": 0,
+          "line_count": 1,
+          "source_index": 23,
           "page_number": null,
           "image_path": null,
           "source_meta": {}
@@ -2927,14 +2997,14 @@
     }
   ],
   "profile": {
-    "name": "Hymn",
+    "name": "Bible",
     "font_family": "Georgia",
-    "base_point_size": 58,
+    "base_point_size": 54,
     "weight": 400,
     "alignment": "center",
-    "vertical_alignment": "top",
+    "vertical_alignment": "middle",
     "line_leading": 1.0,
-    "paragraph_spacing": 12,
+    "paragraph_spacing": 18,
     "stanza_spacing": 24,
     "margin_top": 64,
     "margin_bottom": 64,
@@ -5368,9 +5438,9 @@
       "source_meta": {}
     }
   ],
-  "revision": 35,
-  "approved_revision": 35,
-  "approved_at": "2026-12-03T15:28:04.501147+00:00",
-  "modified_at": "2026-12-03T15:28:01.688603+00:00",
+  "revision": 3,
+  "approved_revision": 3,
+  "approved_at": "2026-12-05T12:26:27.563730+00:00",
+  "modified_at": "2026-12-05T12:25:41.477817+00:00",
   "extraction_mode": "text"
 }

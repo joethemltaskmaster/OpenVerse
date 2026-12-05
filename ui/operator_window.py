@@ -1,4 +1,3 @@
-
 """Operator workspace: left controls + right (Preview over Live Monitor)."""
 
 from __future__ import annotations
@@ -34,6 +33,10 @@ from PySide6.QtWidgets import (
 from content.models import DraftPresentation, PresentationProfile
 from content.profiles import builtin_profiles
 from ui.preview_window import PreviewWindow
+from PySide6.QtGui import QUndoStack
+from ui.draft_commands import DraftSnapshotCommand
+from content.upload_policy import validate_draft_upload, UnsupportedUploadError
+import copy
 
 
 BODY_PRESETS = {
@@ -117,6 +120,18 @@ class OperatorWindow(QWidget):
         self._pending = []
         self._draft: DraftPresentation | None = None
         self._loaded_songbook = None
+        self._expanded_song_ids: set[str] = set()
+        self._expanded_section_ids: set[str] = set()
+        self._undo_stack = QUndoStack(self)
+        self._undo_stack.setUndoLimit(100)
+        self._in_undo_restore = False
+
+        undo_action = self._undo_stack.createUndoAction(self, "Undo")
+        redo_action = self._undo_stack.createRedoAction(self, "Redo")
+        undo_action.setShortcut("Ctrl+Z")
+        redo_action.setShortcut("Ctrl+Y")
+        self.addAction(undo_action)
+        self.addAction(redo_action)
 
         self._current_profile: PresentationProfile = PresentationProfile(name="Default")
         self._background_profile: PresentationProfile = PresentationProfile(name="Global")
@@ -395,84 +410,66 @@ class OperatorWindow(QWidget):
         library_tools = QHBoxLayout()
         library_tools.addWidget(QLabel("Library:"))
         library_tools.addStretch(1)
-        expand_library_btn = QPushButton("Expand")
-        collapse_library_btn = QPushButton("Collapse")
-        expand_library_btn.clicked.connect(self._content_list.expandAll)
-        collapse_library_btn.clicked.connect(self._content_list.collapseAll)
-        library_tools.addWidget(expand_library_btn)
-        library_tools.addWidget(collapse_library_btn)
+        # expand_library_btn = QPushButton("Expand")
+        # collapse_library_btn = QPushButton("Collapse")
+        # expand_library_btn.clicked.connect(self._content_list.expandAll)
+        # collapse_library_btn.clicked.connect(self._content_list.collapseAll)
+        # library_tools.addWidget(expand_library_btn)
+        # library_tools.addWidget(collapse_library_btn)
         v.addLayout(library_tools)
         v.addWidget(self._content_list)
         v.addWidget(self._load_btn)
 
-        # Songbook browser: a second hierarchy for choosing songs/sections.
-        # Loading a songbook expands its root, but each song starts collapsed.
-        browser_tools = QHBoxLayout()
-        browser_tools.addWidget(QLabel("Draft content browser:"))
-        browser_tools.addStretch(1)
-        expand_browser_btn = QPushButton("Expand all")
-        collapse_browser_btn = QPushButton("Collapse all")
-        browser_tools.addWidget(expand_browser_btn)
-        browser_tools.addWidget(collapse_browser_btn)
-        v.addLayout(browser_tools)
+        # One unified Draft Slides tree. Songbooks loaded from the Library
+        # appear here as Songbook -> Song -> Section, with sections loaded on demand.
+        draft_tools = QHBoxLayout()
+        draft_tools.addWidget(QLabel("Draft slides:"))
+        draft_tools.addStretch(1)
+        # expand_draft_btn = QPushButton("Expand all")
+        # collapse_draft_btn = QPushButton("Collapse all")
+        # expand_draft_btn.clicked.connect(self._draft_tree_expand_all)
+        # collapse_draft_btn.clicked.connect(self._draft_tree_collapse_all)
+        # draft_tools.addWidget(expand_draft_btn)
+        # draft_tools.addWidget(collapse_draft_btn)
+        v.addLayout(draft_tools)
 
-        self._draft_content_tree = QTreeWidget()
-        self._draft_content_tree.setColumnCount(2)
-        self._draft_content_tree.setHeaderLabels(["Song / Section", "Type"])
-        self._draft_content_tree.setMinimumHeight(150)
-        self._draft_content_tree.setColumnWidth(0, 340)
-        self._draft_content_tree.setUniformRowHeights(True)
-        self._draft_content_tree.setToolTip(
-            "Select a song to add all its lyric sections, or Ctrl-select individual sections."
+        self._draft_tree = QTreeWidget()
+        self._draft_tree.setColumnCount(2)
+        self._draft_tree.setHeaderLabels(["Songbook / Song / Section / Slide", "Draft status"])
+        self._draft_tree.setMinimumHeight(220)
+        self._draft_tree.setColumnWidth(0, 390)
+        self._draft_tree.setUniformRowHeights(True)
+        self._draft_tree.setSelectionMode(QAbstractItemView.SelectionMode.ExtendedSelection)
+        self._draft_tree.setToolTip(
+            "Load a songbook from the Library to browse it here. Expand songs to see "
+            "verses, choruses and available chords. Select a song or sections, then "
+            "add them directly to this Draft."
         )
-        self._draft_content_tree.setSelectionMode(QAbstractItemView.SelectionMode.ExtendedSelection)
-        expand_browser_btn.clicked.connect(self._draft_content_tree.expandAll)
-        collapse_browser_btn.clicked.connect(self._draft_content_tree.collapseAll)
-        self._draft_content_tree.itemDoubleClicked.connect(
-            lambda *_args: self._add_selected_songbook_content()
-        )
-        self._draft_content_tree.itemExpanded.connect(self._on_draft_tree_item_expanded)
-        v.addWidget(self._draft_content_tree)
-
-        self._add_selected_to_draft_btn = QPushButton("＋ Add selected song / section to Draft")
-        self._add_selected_to_draft_btn.clicked.connect(self._add_selected_songbook_content)
-        v.addWidget(self._add_selected_to_draft_btn)
-
-        # Draft slides
-        self._draft_list = QListWidget()
-        self._draft_list.setMinimumHeight(120)
-
-        # Selection changes (mouse or keyboard) load the chosen slide into
-        # Preview. This never changes the Live audience display.
-        self._draft_list.currentRowChanged.connect(
-            self._preview_selected_row
-        )
-
-        v.addWidget(QLabel("Draft slides:"))
-        v.addWidget(self._draft_list)
+        self._draft_tree.itemExpanded.connect(self._on_draft_tree_item_expanded)
+        self._draft_tree.itemCollapsed.connect(self._on_draft_tree_item_collapsed)
+        self._draft_tree.currentItemChanged.connect(self._on_draft_tree_current_changed)
+        self._draft_tree.itemDoubleClicked.connect(self._on_draft_tree_item_double_clicked)
+        v.addWidget(self._draft_tree)
 
         # Structural editing controls
         edit_row = QHBoxLayout()
-
         for label, action in (
-            ("Split", "split"),
-            ("Merge", "merge"),
-            ("Up", "up"),
-            ("Down", "down"),
-            ("Edit", "edit"),
-            ("Delete", "delete"),
+            ("Split", "split"), ("Merge", "merge"),
+            ("Up", "up"), ("Down", "down"), ("Edit", "edit"),
         ):
-
             button = QPushButton(label)
-
-            button.clicked.connect(
-                lambda _checked=False, a=action:
-                self._structural_action(a)
-            )
-
+            button.clicked.connect(lambda _c=False, a=action: self._structural_action(a))
             edit_row.addWidget(button)
-
         v.addLayout(edit_row)
+
+        bulk_row = QHBoxLayout()
+        self._remove_selected_btn = QPushButton("Remove selected from Draft")
+        self._remove_selected_btn.clicked.connect(self._remove_selected)
+        self._clear_btn = QPushButton("Clear")
+        self._clear_btn.clicked.connect(self._clear_draft)
+        bulk_row.addWidget(self._remove_selected_btn)
+        bulk_row.addWidget(self._clear_btn)
+        v.addLayout(bulk_row)
 
         # Draft approval and presentation controls
         ctrl_row = QHBoxLayout()
@@ -697,29 +694,55 @@ class OperatorWindow(QWidget):
     # PUBLIC SETTERS
     # =========================================================
 
-    def populate_screens(self, screens) -> None:
-
+    def populate_screens(self, screens, selected_index: int | None = None) -> None:
+        """Populate projector choices and reflect the chosen startup target."""
         self._screen_combo.clear()
-
+        screens = list(screens)
         for screen in screens:
-
             label = (
                 f"{screen.index}: {screen.name} "
                 f"({screen.geometry[2]}×{screen.geometry[3]})"
             )
-
             if screen.is_primary:
                 label += " [primary]"
+            self._screen_combo.addItem(label, screen.index)
 
-            self._screen_combo.addItem(
-                label,
-                screen.index,
+        if selected_index is None and screens:
+            selected_index = next(
+                (screen.index for screen in screens if not screen.is_primary),
+                screens[0].index,
             )
+        if selected_index is not None:
+            combo_index = self._screen_combo.findData(selected_index)
+            if combo_index >= 0:
+                self._screen_combo.setCurrentIndex(combo_index)
+
+    def current_draft_slide_index(self) -> int | None:
+        """Return the slide index represented by the current Draft tree item.
+
+        The unified tree stores the slide index in UserRole + 2 on slide rows
+        and on section/chord rows that map unambiguously to one slide.
+        Navigation nodes (songbook, song, multi-slide section, placeholders)
+        intentionally return None rather than guessing a slide.
+        """
+        item = self._draft_tree.currentItem()
+        if item is None or self._draft is None:
+            return None
+        value = item.data(0, int(Qt.ItemDataRole.UserRole) + 2)
+        if value is None:
+            payload = item.data(0, Qt.ItemDataRole.UserRole)
+            if isinstance(payload, tuple) and len(payload) == 2 and payload[0] == "draft_slide":
+                value = payload[1]
+        if value is None:
+            return None
+        try:
+            index = int(value)
+        except (TypeError, ValueError):
+            return None
+        return index if 0 <= index < len(self._draft.slides) else None
 
     def set_draft(self, draft: DraftPresentation) -> None:
-
-        had_previous_draft = self._draft is not None
-        previous_row = self._draft_list.currentRow()
+        previous_slide_index = self.current_draft_slide_index()
         self._draft = draft
         self._current_profile = draft.profile
         self._syncing_profile_controls = True
@@ -750,29 +773,117 @@ class OperatorWindow(QWidget):
             self._overlay_slider.setValue(self._background_profile.background_overlay_opacity)
         finally:
             self._syncing_profile_controls = False
+        self._render_draft_tree(preferred_slide_index=previous_slide_index)
 
-        self._draft_list.clear()
+        has_slides = bool(draft.slides)
+        self._clear_btn.setEnabled(has_slides)
 
-        for index, slide in enumerate(draft.slides):
+        idx = self.current_draft_slide_index()
+        self._remove_selected_btn.setEnabled(idx is not None)
 
-            source_meta = next(
-                (block.source_meta for block in slide.blocks
-                 if isinstance(block.source_meta, dict) and block.source_meta.get("song_title")),
-                {},
-            )
-            song_title = source_meta.get("song_title")
-            section_label = source_meta.get("section_label")
-            if song_title:
-                preview = f"{song_title} — {section_label or 'Section'}"
-            else:
-                preview = slide.body.split("\n", 1)[0][:40] if slide.body else f"[{slide.kind}]"
+        if not has_slides:
+            self.preview_widget.clear_preview()
 
-            self._draft_list.addItem(f"{index + 1}. {preview[:90]}")
 
-        if draft.slides:
-            selected_row = previous_row if had_previous_draft and previous_row >= 0 else 0
-            selected_row = min(selected_row, len(draft.slides) - 1)
-            self._draft_list.setCurrentRow(selected_row)
+    def _apply_draft_change(self, label, mutate_fn) -> bool:
+        if self._draft is None:
+            return False
+        before = copy.deepcopy(self._draft)
+        after_draft, changed = mutate_fn(self._draft)
+        if not changed:
+            return False
+        after = copy.deepcopy(after_draft)
+        if not self._in_undo_restore:
+            self._undo_stack.push(DraftSnapshotCommand(before, after, label, self))
+        # The command's first redo() is skipped, so apply and refresh here.
+        self.set_draft(after_draft)
+        return True
+
+    def restore_draft(self, draft: DraftPresentation) -> None:
+        self._in_undo_restore = True
+        try:
+            self.set_draft(draft)
+        finally:
+            self._in_undo_restore = False
+
+    def _structural_action(self, what: str) -> None:
+        idx = self.current_draft_slide_index()
+        if idx is None or self._draft is None:
+            return
+        from content.session import DraftEditor
+
+        def mutate(draft):
+            ed = DraftEditor(draft)
+            ok = False
+            if what == "split":
+                ok = ed.split(idx)
+            elif what == "merge":
+                ok = ed.merge(idx)
+            elif what == "up":
+                ok = ed.move(idx, -1)
+            elif what == "down":
+                ok = ed.move(idx, +1)
+            elif what == "edit":
+                body = draft.slides[idx].body
+                text, accepted = QInputDialog.getMultiLineText(self, "Edit slide body", "Body:", body)
+                if accepted: ok = ed.edit_body(idx, text)
+            return ed.draft, ok
+
+        self._apply_draft_change(what.capitalize(), mutate)
+        self.set_status(f"Draft modified ({what}). Re-approve before presenting.")
+
+    def _remove_selected(self) -> None:
+        idx = self.current_draft_slide_index()
+        if idx is None or self._draft is None:
+            return
+        slide = self._draft.slides[idx]
+
+        song_id = None
+        for b in slide.blocks:
+            if (b.source_meta or {}).get("song_id"):
+                song_id = b.source_meta["song_id"]
+                break
+
+        from content.session import DraftEditor
+        if song_id:
+            def mutate(draft):
+                ed = DraftEditor(draft)
+                count = ed.remove_song(song_id)
+                return ed.draft, count > 0
+
+            self._apply_draft_change("Remove song", mutate)
+            self.set_status("Song removed from Draft.")
+        else:
+            def mutate(draft):
+                ed = DraftEditor(draft)
+                ok = ed.remove(idx)
+                return ed.draft, ok
+
+            self._apply_draft_change("Delete slide", mutate)
+            self.set_status("Slide deleted.")
+
+    def _clear_draft(self) -> None:
+        if self._draft is None: return
+        from content.session import DraftEditor
+
+        def mutate(draft):
+            ed = DraftEditor(draft)
+            ok = ed.clear()
+            return ed.draft, ok
+
+        self._apply_draft_change("Clear Draft", mutate)
+        self.set_status("Draft cleared.")
+
+    def _on_draft_tree_current_changed(self, current, _previous) -> None:
+        if current is None or self._draft is None:
+            self._remove_selected_btn.setEnabled(False)
+            return
+        index = self.current_draft_slide_index()
+        if index is not None:
+            self._remove_selected_btn.setEnabled(True)
+            self.request_preview_slide.emit(index)
+        else:
+            self._remove_selected_btn.setEnabled(False)
 
     def set_profile_combo(self, name: str) -> None:
 
@@ -838,101 +949,233 @@ class OperatorWindow(QWidget):
         row.setData(0, Qt.ItemDataRole.UserRole, ("content", item))
         self._content_list.addTopLevelItem(row)
 
-    def _load_songbook_browser(self, songbook, *, focus_song_id: str | None = None) -> None:
-        self._loaded_songbook = songbook
-        self._draft_content_tree.clear()
-        root = QTreeWidgetItem()
-        root.setText(0, f"📖 {songbook.title}")
-        root.setText(1, f"{len(songbook.songs)} songs")
-        root.setData(0, Qt.ItemDataRole.UserRole, ("songbook", songbook))
-        self._draft_content_tree.addTopLevelItem(root)
-        focus_item = None
+    def _draft_slide_lookup(self) -> dict[tuple[str, str], list[int]]:
+        lookup: dict[tuple[str, str], list[int]] = {}
+        if self._draft is None:
+            return lookup
+        for slide_index, slide in enumerate(self._draft.slides):
+            for block in slide.blocks:
+                meta = block.source_meta if isinstance(block.source_meta, dict) else {}
+                song_id, section_id = meta.get("song_id"), meta.get("section_id")
+                if song_id and section_id:
+                    indexes = lookup.setdefault((str(song_id), str(section_id)), [])
+                    if slide_index not in indexes:
+                        indexes.append(slide_index)
+        return lookup
 
-        for song_index, song in enumerate(songbook.songs):
-            number = song.collection_number
-            prefix = f"{number:03d} · " if isinstance(number, int) else (f"{number} · " if number else f"{song_index + 1:03d} · ")
-            song_item = QTreeWidgetItem(root)
-            song_item.setText(0, f"♫ {prefix}{song.title}")
-            song_item.setText(1, f"{len(song.sections)} sections")
-            song_item.setData(0, Qt.ItemDataRole.UserRole, ("song", song))
-            if song.sections:
-                placeholder = QTreeWidgetItem(song_item)
-                placeholder.setText(0, "Expand to load sections…")
-                placeholder.setText(1, "")
-            if song.id == focus_song_id:
-                focus_item = song_item
+    def _make_slide_tree_item(self, parent, slide_index: int, label: str | None = None):
+        item = QTreeWidgetItem(parent)
+        item.setText(0, label or f"Slide {slide_index + 1}")
+        item.setText(1, f"Slide {slide_index + 1}")
+        item.setData(0, Qt.ItemDataRole.UserRole, ("draft_slide", slide_index))
+        item.setData(0, int(Qt.ItemDataRole.UserRole) + 2, slide_index)
+        return item
 
-        root.setExpanded(True)
-        if focus_item is not None:
-            focus_item.setExpanded(True)
-            self._draft_content_tree.setCurrentItem(focus_item)
-        self.set_status(
-            f"Loaded songbook '{songbook.title}' into Draft browser. "
-            "Expand a song to inspect its sections; select a song or sections to add."
-        )
+    def _render_draft_tree(self, *, preferred_slide_index: int | None = None,
+                           focus_song_id: str | None = None) -> None:
+        tree = self._draft_tree
+        tree.blockSignals(True)
+        tree.clear()
+        selected_target = None
+        slide_lookup = self._draft_slide_lookup()
+        songs_to_expand = []
+
+        if self._loaded_songbook is not None:
+            book = self._loaded_songbook
+            root = QTreeWidgetItem()
+            root.setText(0, f"📖 {book.title}")
+            count = len(self._draft.slides) if self._draft else 0
+            root.setText(1, f"{len(book.songs)} songs · {count} slides in Draft")
+            root.setData(0, Qt.ItemDataRole.UserRole, ("draft_songbook", book))
+            tree.addTopLevelItem(root)
+            root.setExpanded(True)
+            for song_index, song in enumerate(book.songs):
+                number = song.collection_number
+                prefix = (f"{number:03d} · " if isinstance(number, int)
+                          else (f"{number} · " if number else f"{song_index + 1:03d} · "))
+                song_item = QTreeWidgetItem(root)
+                song_item.setText(0, f"♫ {prefix}{song.title}")
+                song_indexes = sorted({
+                    slide_index for section in song.sections
+                    for slide_index in slide_lookup.get((song.id, section.id), [])
+                })
+                song_item.setText(1, f"{len(song.sections)} sections · "
+                                  f"{len(song_indexes)} slides" if song_indexes
+                                  else f"{len(song.sections)} sections · Available")
+                song_item.setData(0, Qt.ItemDataRole.UserRole, ("draft_song", book, song))
+                if song.sections:
+                    placeholder = QTreeWidgetItem(song_item)
+                    placeholder.setText(0, "Expand to inspect sections…")
+                    placeholder.setData(0, Qt.ItemDataRole.UserRole, ("placeholder",))
+                if song.id in self._expanded_song_ids:
+                    songs_to_expand.append(song_item)
+                if focus_song_id and song.id == focus_song_id:
+                    selected_target = song_item
+        elif self._draft is not None:
+            root = QTreeWidgetItem()
+            root.setText(0, self._draft.title)
+            root.setText(1, f"{len(self._draft.slides)} slides")
+            root.setData(0, Qt.ItemDataRole.UserRole, ("draft_root",))
+            tree.addTopLevelItem(root)
+            root.setExpanded(True)
+            for index, slide in enumerate(self._draft.slides):
+                meta = next((b.source_meta for b in slide.blocks
+                             if isinstance(b.source_meta, dict) and b.source_meta.get("song_title")), {})
+                song_title, section_label = meta.get("song_title"), meta.get("section_label")
+                preview = (f"{song_title} — {section_label or 'Section'}" if song_title
+                           else (slide.body.split("\n", 1)[0][:55] if slide.body else f"[{slide.kind}]"))
+                row = self._make_slide_tree_item(root, index, f"{index + 1}. {preview[:100]}")
+                if preferred_slide_index == index:
+                    selected_target = row
+            if selected_target is None and self._draft.slides:
+                selected_target = root.child(0)
+
+        tree.blockSignals(False)
+        for song_item in songs_to_expand:
+            song_item.setExpanded(True)
+        if selected_target is not None:
+            if selected_target.data(0, Qt.ItemDataRole.UserRole)[0] == "draft_song":
+                selected_target.setExpanded(True)
+            tree.setCurrentItem(selected_target)
+        if preferred_slide_index is not None:
+            self._select_tree_item_for_slide(preferred_slide_index)
+
+    def _draft_tree_expand_all(self) -> None:
+        self._draft_tree.expandAll()
+
+    def _draft_tree_collapse_all(self) -> None:
+        self._draft_tree.collapseAll()
+        if self._draft_tree.topLevelItemCount():
+            self._draft_tree.topLevelItem(0).setExpanded(True)
+
+    def _on_draft_tree_item_collapsed(self, item) -> None:
+        payload = item.data(0, Qt.ItemDataRole.UserRole)
+        if isinstance(payload, tuple) and payload:
+            if payload[0] == "draft_song":
+                self._expanded_song_ids.discard(payload[2].id)
+            elif payload[0] == "draft_section":
+                self._expanded_section_ids.discard(payload[3].id)
 
     def _on_draft_tree_item_expanded(self, item) -> None:
-        """Populate a song's section rows only when that song is expanded."""
         payload = item.data(0, Qt.ItemDataRole.UserRole)
-        if not isinstance(payload, tuple) or not payload or payload[0] != "song":
+        if not isinstance(payload, tuple) or not payload:
             return
         loaded_role = int(Qt.ItemDataRole.UserRole) + 1
         if item.data(0, loaded_role):
             return
-        song = payload[1]
-        item.takeChildren()
-        for section in sorted(song.sections, key=lambda value: value.position):
-            section_item = QTreeWidgetItem(item)
-            section_item.setText(0, section.label)
-            section_item.setText(1, section.section_type)
-            section_item.setData(0, Qt.ItemDataRole.UserRole, ("section", song, section))
-            section_item.setToolTip(0, section.content[:1200])
+        lookup = self._draft_slide_lookup()
+        if payload[0] == "draft_song":
+            _kind, book, song = payload
+            self._expanded_song_ids.add(song.id)
+            item.takeChildren()
+            for section in sorted(song.sections, key=lambda value: value.position):
+                section_item = QTreeWidgetItem(item)
+                section_item.setText(0, section.label)
+                section_item.setText(1, f"{section.section_type.title()} · Available")
+                section_item.setData(0, Qt.ItemDataRole.UserRole,
+                                     ("draft_section", book, song, section))
+                section_item.setToolTip(0, section.content[:1200])
+                indexes = lookup.get((song.id, section.id), [])
+                if indexes:
+                    if len(indexes) == 1:
+                        section_item.setText(1, f"{section.section_type.title()} · Slide {indexes[0] + 1}")
+                        section_item.setData(0, int(Qt.ItemDataRole.UserRole) + 2, indexes[0])
+                    else:
+                        section_item.setText(1, f"{section.section_type.title()} · {len(indexes)} slides")
+                        for slide_index in indexes:
+                            self._make_slide_tree_item(section_item, slide_index)
+                if section.chords:
+                    placeholder = QTreeWidgetItem(section_item)
+                    placeholder.setText(0, "Expand to inspect chords…")
+                    placeholder.setData(0, Qt.ItemDataRole.UserRole, ("placeholder",))
+                if section.id in self._expanded_section_ids:
+                    section_item.setExpanded(True)
+            item.setData(0, loaded_role, True)
+            return
+        if payload[0] == "draft_section":
+            _kind, book, song, section = payload
+            self._expanded_section_ids.add(section.id)
+            for child_index in reversed(range(item.childCount())):
+                child = item.child(child_index)
+                child_payload = child.data(0, Qt.ItemDataRole.UserRole)
+                if isinstance(child_payload, tuple) and child_payload and child_payload[0] == "placeholder":
+                    item.removeChild(child)
             if section.chords:
-                chord_item = QTreeWidgetItem(section_item)
-                chord_item.setText(0, "♫ Chords")
-                chord_item.setText(1, "chords")
-                chord_item.setData(0, Qt.ItemDataRole.UserRole, ("chords", song, section))
-                chord_item.setToolTip(0, str(section.chords)[:1200])
-        item.setData(0, loaded_role, True)
+                chord = QTreeWidgetItem(item)
+                chord.setText(0, "♫ Chords")
+                indexes = lookup.get((song.id, f"{section.id}:chords"), [])
+                chord.setText(1, f"Chords · Slide {indexes[0] + 1}" if indexes else "Chords · Available")
+                chord.setData(0, Qt.ItemDataRole.UserRole, ("draft_chords", book, song, section))
+                chord.setToolTip(0, str(section.chords)[:1200])
+                if indexes:
+                    chord.setData(0, int(Qt.ItemDataRole.UserRole) + 2, indexes[0])
+            item.setData(0, loaded_role, True)
+
+    def _on_draft_tree_item_double_clicked(self, item, _column: int) -> None:
+        # Double-click an included section/slide to preview it. If it is not
+        # yet in the Draft, double-click adds that song/section directly.
+        index = item.data(0, int(Qt.ItemDataRole.UserRole) + 2)
+        if index is not None:
+            self.request_preview_slide.emit(int(index))
+            return
+        payload = item.data(0, Qt.ItemDataRole.UserRole)
+        if isinstance(payload, tuple) and payload and payload[0] in {
+            "draft_song", "draft_section", "draft_chords"
+        }:
+            self._add_selected_songbook_content()
+
+    def _load_songbook_into_draft(self, songbook, *, focus_song_id: str | None = None) -> None:
+        target_id = f"songbook:{songbook.id}"
+        if self._draft is not None and self._draft.content_id != target_id:
+            self.request_save_draft.emit()
+            self._draft = None
+        if self._loaded_songbook is None or self._loaded_songbook.id != songbook.id:
+            self._expanded_song_ids.clear()
+            self._expanded_section_ids.clear()
+        self._loaded_songbook = songbook
+        self._render_draft_tree(focus_song_id=focus_song_id)
+        self.set_status(
+            f"Loaded '{songbook.title}' directly into Draft Slides. Expand a song to inspect "
+            "its sections and any available chords; select a song or sections and add them to Draft."
+        )
 
     def _add_selected_songbook_content(self) -> None:
         if self._loaded_songbook is None:
-            self.set_status("Load a songbook into the Draft content browser first.")
+            self.set_status("Load a songbook from the Library into Draft Slides first.")
             return
-        selected_items = self._draft_content_tree.selectedItems()
+        selected_items = self._draft_tree.selectedItems()
         if not selected_items:
             self.set_status("Select one or more songs or sections first.")
             return
-
         selected_by_song: dict[str, tuple[object, dict[str, object]]] = {}
         selected_song_ids: set[str] = set()
         for item in selected_items:
             payload = item.data(0, Qt.ItemDataRole.UserRole)
             if not isinstance(payload, tuple) or not payload:
                 continue
-            if payload[0] == "song":
-                song = payload[1]
+            if payload[0] == "draft_song":
+                song = payload[2]
                 selected_song_ids.add(song.id)
                 selected_by_song.setdefault(song.id, (song, {s.id: s for s in song.sections}))
-            elif payload[0] == "section":
-                song, section = payload[1], payload[2]
-                selected_by_song.setdefault(song.id, (song, {}))
-                selected_by_song[song.id][1][section.id] = section
-            elif payload[0] == "chords":
-                song, section = payload[1], payload[2]
-                selected_by_song.setdefault(song.id, (song, {}))
+            elif payload[0] == "draft_section":
+                song, section = payload[2], payload[3]
+                selected_by_song.setdefault(song.id, (song, {}))[1][section.id] = section
+            elif payload[0] == "draft_chords":
+                song, section = payload[2], payload[3]
                 chord_section = dataclasses.replace(
-                    section,
-                    id=f"{section.id}:chords",
-                    label=f"{section.label} — Chords",
-                    section_type="chords",
-                    content=str(section.chords or ""),
-                    chords=None,
+                    section, id=f"{section.id}:chords", label=f"{section.label} — Chords",
+                    section_type="chords", content=str(section.chords or ""), chords=None,
                 )
-                selected_by_song[song.id][1][chord_section.id] = chord_section
+                selected_by_song.setdefault(song.id, (song, {}))[1][chord_section.id] = chord_section
 
-        # A selected song represents all of its sections, so ignore redundant
-        # child selections. Keep song order from the source book, not click order.
+        existing_refs = set()
+        if self._draft is not None and self._draft.content_id == f"songbook:{self._loaded_songbook.id}":
+            for slide in self._draft.slides:
+                for block in slide.blocks:
+                    meta = block.source_meta if isinstance(block.source_meta, dict) else {}
+                    if meta.get("song_id") and meta.get("section_id"):
+                        existing_refs.add((str(meta["song_id"]), str(meta["section_id"])))
+
         selections = []
         for song in self._loaded_songbook.songs:
             entry = selected_by_song.get(song.id)
@@ -941,40 +1184,36 @@ class OperatorWindow(QWidget):
             sections = list(entry[1].values())
             if song.id in selected_song_ids:
                 sections = list(song.sections)
-            sections.sort(key=lambda value: value.position)
+            sections.sort(key=lambda value: (value.position, value.id))
+            sections = [section for section in sections if (song.id, section.id) not in existing_refs]
             if sections:
                 selections.append((song, sections))
-
         if not selections:
-            self.set_status("The selected nodes do not contain any sections.")
+            self.set_status("The selected content is already in this Draft or has no displayable sections.")
             return
 
         from content.builder import build_songbook_selection_draft
-        existing = self._draft if self._draft and self._draft.content_id == "songbook-selection" else None
+        target_id = f"songbook:{self._loaded_songbook.id}"
+        existing = self._draft if self._draft and self._draft.content_id == target_id else None
         if self._draft is not None and existing is None:
             answer = QMessageBox.question(
-                self,
-                "Start song selection draft?",
-                "A different draft is currently open. Start a new song selection draft?\n"
-                "OpenVerse will save the current draft before starting the song selection draft.",
+                self, "Start song selection Draft?",
+                "A different Draft is currently open. Save it before starting this songbook Draft?",
                 QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.No,
                 QMessageBox.StandardButton.No,
             )
             if answer != QMessageBox.StandardButton.Yes:
                 return
             self.request_save_draft.emit()
-
         try:
-            previous_slide_count = len(existing.slides) if existing is not None else 0
+            previous_count = len(existing.slides) if existing is not None else 0
             draft = build_songbook_selection_draft(
-                self._loaded_songbook,
-                selections,
-                existing_draft=existing,
+                self._loaded_songbook, selections, existing_draft=existing,
                 profile=self._current_profile,
             )
             self.set_draft(draft)
             if draft.slides:
-                self._draft_list.setCurrentRow(min(previous_slide_count, len(draft.slides) - 1))
+                self._select_draft_slide(min(previous_count, len(draft.slides) - 1))
             self.set_status(
                 f"Added {sum(len(parts) for _song, parts in selections)} section(s) "
                 f"from {len(selections)} song(s) to Draft. Review and approve before presenting."
@@ -982,16 +1221,90 @@ class OperatorWindow(QWidget):
         except Exception as exc:
             QMessageBox.warning(self, "Cannot add songbook content", str(exc))
 
+    def _select_tree_item_for_slide(self, slide_index: int) -> None:
+        """Select and scroll to the tree item representing a Draft slide.
+
+        Keep this named helper because the draft-tree renderer uses it after
+        rebuilding the tree.  The songbook-aware selection logic already lives
+        in _select_draft_slide(), which handles both ordinary slides and the
+        lazy-loaded song/section hierarchy.
+        """
+        self._select_draft_slide(slide_index)
+
+    def _select_draft_slide(self, slide_index: int) -> None:
+        if not self._draft or not 0 <= slide_index < len(self._draft.slides):
+            return
+        target_role = int(Qt.ItemDataRole.UserRole) + 2
+        slide = self._draft.slides[slide_index]
+        meta = next((b.source_meta for b in slide.blocks
+                     if isinstance(b.source_meta, dict) and b.source_meta.get("song_id")), {})
+        if self._loaded_songbook is not None and meta:
+            song_id, section_id = meta.get("song_id"), meta.get("section_id")
+            root = self._draft_tree.topLevelItem(0) if self._draft_tree.topLevelItemCount() else None
+            if root is not None:
+                for si in range(root.childCount()):
+                    song_item = root.child(si)
+                    sp = song_item.data(0, Qt.ItemDataRole.UserRole)
+                    if isinstance(sp, tuple) and sp[0] == "draft_song" and sp[2].id == song_id:
+                        song_item.setExpanded(True)
+                        for qi in range(song_item.childCount()):
+                            section_item = song_item.child(qi)
+                            qp = section_item.data(0, Qt.ItemDataRole.UserRole)
+                            if not (isinstance(qp, tuple) and qp[0] == "draft_section"):
+                                continue
+                            base_id = qp[3].id
+                            if section_id == f"{base_id}:chords":
+                                section_item.setExpanded(True)
+                                for ci in range(section_item.childCount()):
+                                    chord_item = section_item.child(ci)
+                                    if chord_item.data(0, target_role) == slide_index:
+                                        self._draft_tree.setCurrentItem(chord_item)
+                                        self._draft_tree.scrollToItem(chord_item)
+                                        return
+                            if section_item.data(0, target_role) == slide_index:
+                                self._draft_tree.setCurrentItem(section_item)
+                                self._draft_tree.scrollToItem(section_item)
+                                return
+                            for ci in range(section_item.childCount()):
+                                child = section_item.child(ci)
+                                if child.data(0, target_role) == slide_index:
+                                    self._draft_tree.setCurrentItem(child)
+                                    self._draft_tree.scrollToItem(child)
+                                    return
+        def walk(parent):
+            for index in range(parent.childCount()):
+                child = parent.child(index)
+                if child.data(0, target_role) == slide_index:
+                    return child
+                found = walk(child)
+                if found is not None:
+                    return found
+            return None
+        for top_index in range(self._draft_tree.topLevelItemCount()):
+            found = walk(self._draft_tree.topLevelItem(top_index))
+            if found is not None:
+                self._draft_tree.setCurrentItem(found)
+                self._draft_tree.scrollToItem(found)
+                return
+
+
     def is_auto_run(self) -> bool:
         return self._auto_mode.isChecked()
 
     def set_status(self, text: str) -> None:
         self._status.setText(text)
 
-    def set_playing(self, playing: bool) -> None:
+    def set_playing(self, playing: bool, *, manual_presentation: bool = False) -> None:
+        """Synchronise Bible transport controls with the active display mode.
 
-        self._start_btn.setEnabled(not playing)
-        self._pause_btn.setEnabled(playing)
+        Next/Previous remain available because PresentationCoordinator routes
+        those commands to the manual session while a manual presentation owns
+        the displays. Start/Pause/Restart are Bible transport controls only.
+        """
+        self._start_btn.setEnabled(not playing and not manual_presentation)
+        self._pause_btn.setEnabled(playing and not manual_presentation)
+        self._restart_btn.setEnabled(not manual_presentation)
+        self._end_btn.setEnabled(manual_presentation)
 
     def update_monitor(self, state) -> None:
 
@@ -1021,7 +1334,8 @@ class OperatorWindow(QWidget):
         )
 
         self.set_playing(
-            state.status == "Playing"
+            state.status == "Playing",
+            manual_presentation=state.mode == "manual_content",
         )
 
     def enqueue(self, event) -> None:
@@ -1152,7 +1466,7 @@ class OperatorWindow(QWidget):
             self,
             "Import content",
             "",
-            "Supported (*.txt *.docx *.doc *.pdf *.jpg *.jpeg *.png *.vpc);;"
+            "Supported (*.txt *.docx *.doc *.pdf *.vpc);;"
             "All files (*)",
         )
 
@@ -1175,13 +1489,12 @@ class OperatorWindow(QWidget):
         if not isinstance(payload, tuple) or not payload:
             return
         node_type = payload[0]
-
         if node_type == "songbook":
-            self._load_songbook_browser(payload[1])
+            self._load_songbook_into_draft(payload[1])
             return
         if node_type == "song_preview":
             _kind, songbook, song = payload
-            self._load_songbook_browser(songbook, focus_song_id=song.id)
+            self._load_songbook_into_draft(songbook, focus_song_id=song.id)
             return
         if node_type != "content":
             return
@@ -1189,75 +1502,21 @@ class OperatorWindow(QWidget):
         item = payload[1]
         from content.builder import build_draft
         try:
-            draft = build_draft(item)
+            if self._draft is not None:
+                self.request_save_draft.emit()
+                self._draft = None
             self._loaded_songbook = None
-            self._draft_content_tree.clear()
+            self._expanded_song_ids.clear()
+            self._expanded_section_ids.clear()
+            draft = build_draft(item)
             self.set_draft(draft)
-            self.set_status(
-                f"Draft ready ({len(draft.slides)} slides). Approve before presenting."
-            )
+            self.set_status(f"Draft ready ({len(draft.slides)} slides). Approve before presenting.")
         except Exception as exc:
             QMessageBox.warning(self, "Cannot generate draft", str(exc))
 
     # =========================================================
     # DRAFT PREVIEW AND EDITING
     # =========================================================
-
-    def _preview_selected_row(self, index: int) -> None:
-        """Load a selected draft slide into Preview, never into Live."""
-        if index >= 0 and self._draft is not None:
-            self.request_preview_slide.emit(index)
-
-    def _structural_action(self, what: str) -> None:
-
-        idx = self._draft_list.currentRow()
-
-        if idx < 0 or self._draft is None:
-            return
-
-        from content.session import DraftEditor
-
-        editor = DraftEditor(self._draft)
-
-        ok = False
-
-        if what == "split":
-            ok = editor.split(idx)
-
-        elif what == "merge":
-            ok = editor.merge(idx)
-
-        elif what == "up":
-            ok = editor.move(idx, -1)
-
-        elif what == "down":
-            ok = editor.move(idx, +1)
-
-        elif what == "delete":
-            ok = editor.remove(idx)
-
-        elif what == "edit":
-
-            body = self._draft.slides[idx].body
-
-            text, accepted = QInputDialog.getMultiLineText(
-                self,
-                "Edit slide body",
-                "Body:",
-                body,
-            )
-
-            if accepted:
-                ok = editor.edit_body(idx, text)
-
-        if ok:
-
-            self.set_draft(editor.draft)
-
-            self.set_status(
-                f"Draft modified ({what}). "
-                "Re-approve before presenting."
-            )
 
     # =========================================================
     # APPROVAL AND PRESENTATION
@@ -1318,9 +1577,11 @@ class OperatorWindow(QWidget):
         if not self._draft.approved:
             QMessageBox.information(self, "Not approved", "Approve the current draft revision before presenting.")
             return
-        index = self._draft_list.currentRow()
-        if index >= 0:
-            self.request_present_selected_slide.emit(index)
+        index = self.current_draft_slide_index()
+        if index is None:
+            self.set_status("Select an included Draft slide or section to present.")
+            return
+        self.request_present_selected_slide.emit(index)
 
     def _emit_update_live(self) -> None:
         if self._draft is None:
@@ -1328,9 +1589,11 @@ class OperatorWindow(QWidget):
         if not self._draft.approved:
             QMessageBox.information(self, "Not approved", "Approve the edited revision before updating Live.")
             return
-        index = self._draft_list.currentRow()
-        if index >= 0:
-            self.request_update_live.emit(index)
+        index = self.current_draft_slide_index()
+        if index is None:
+            self.set_status("Select the Draft slide that is currently live before choosing Update Live.")
+            return
+        self.request_update_live.emit(index)
 
     # =========================================================
     # PROJECTOR HANDLERS
@@ -1340,11 +1603,10 @@ class OperatorWindow(QWidget):
 
         data = self._screen_combo.currentData()
 
-        if data is not None:
-
-            self.request_choose_audience_screen.emit(
-                int(data)
-            )
+        if data is None:
+            self.set_status("No projector display is available to select.")
+            return
+        self.request_choose_audience_screen.emit(int(data))
 
     # =========================================================
     # SCRIPTURE APPROVAL

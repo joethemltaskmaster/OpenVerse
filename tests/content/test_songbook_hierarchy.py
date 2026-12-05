@@ -109,6 +109,8 @@ def test_append_to_song_selection_draft_invalidates_approval():
     assert len(appended.slides) == 2
     assert appended.revision == draft.revision + 1
     assert appended.approved_revision is None
+    assert appended.content_id == f"songbook:{book.id}"
+    assert appended.title == book.title
     assert appended.slides[1].blocks[0].source_meta["song_title"] == second_song.title
 
 

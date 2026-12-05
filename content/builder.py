@@ -196,7 +196,8 @@ def build_songbook_selection_draft(songbook, selections, *, existing_draft=None,
     if not selected_slides:
         raise ValueError("The selected song or sections contain no displayable text.")
 
-    if existing_draft is not None and existing_draft.content_id == "songbook-selection":
+    songbook_content_id = f"songbook:{songbook.id}"
+    if existing_draft is not None and existing_draft.content_id == songbook_content_id:
         draft = replace(
             existing_draft,
             slides=list(existing_draft.slides) + selected_slides,
@@ -213,8 +214,11 @@ def build_songbook_selection_draft(songbook, selections, *, existing_draft=None,
     now = datetime.now(timezone.utc).isoformat()
     return DraftPresentation(
         id=f"draft-songbook-{uuid4().hex}",
-        content_id="songbook-selection",
-        title="Selected Songs",
+        content_id=songbook_content_id,
+        # The collection title is provenance, not presentation content.
+        # Keep it in each slide's source metadata, but never use it as a
+        # generated slide or presentation heading.
+        title="Selected song content",
         slides=selected_slides,
         profile=profile,
         source_blocks=tuple(selected_blocks),

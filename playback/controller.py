@@ -107,6 +107,8 @@ class PlaybackController:
         self._state.playing = False
 
     def restart(self) -> None:
+        if not self._events:
+            return
         self._paused_at = 0.0
         self._state.index = -1
         self._state.finished = False
@@ -170,6 +172,9 @@ class PlaybackController:
         return time.monotonic() - self._started_at
 
     def _jump_to(self, index: int) -> None:
+        # Navigating after completion is a deliberate new position, not a
+        # completed timeline. Allow Play to resume from the selected event.
+        self._state.finished = False
         self._state.index = index
         target_time = self._events[index].display_at
         self._paused_at = target_time

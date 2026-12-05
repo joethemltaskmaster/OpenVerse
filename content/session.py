@@ -9,7 +9,6 @@ from .analysis import split_preserving_stanzas
 
 
 def _edited_blocks_with_source_provenance(text: str, original_blocks) -> tuple[SourceBlock, ...]:
-    """Re-segment edited slide text without discarding song/section provenance."""
     parsed = split_preserving_stanzas(text)
     original_blocks = tuple(original_blocks or ())
     if not original_blocks:
@@ -24,13 +23,9 @@ def _edited_blocks_with_source_provenance(text: str, original_blocks) -> tuple[S
     result = []
     for index, block in enumerate(parsed):
         result.append(SourceBlock(
-            kind=block.kind,
-            text=block.text,
-            level=block.level,
-            line_count=block.line_count,
-            source_index=(original_blocks[0].source_index + index),
-            page_number=block.page_number,
-            image_path=block.image_path,
+            kind=block.kind, text=block.text, level=block.level,
+            line_count=block.line_count, source_index=(original_blocks[0].source_index + index),
+            page_number=block.page_number, image_path=block.image_path,
             source_meta=dict(primary),
         ))
     return tuple(result)
@@ -72,14 +67,12 @@ class ManualPresentationSession:
         return True
 
     def replace_current(self, slide, profile=None) -> bool:
-        """Replace the currently live slide after an explicit operator update."""
         if self._ended or self.current() is None or slide.slide_id != self.current().slide_id:
             return False
         slides = list(self.presentation.slides)
         slides[self._index] = slide
         self.presentation = replace(
-            self.presentation,
-            slides=tuple(slides),
+            self.presentation, slides=tuple(slides),
             profile=profile if profile is not None else self.presentation.profile,
         )
         return True
@@ -97,11 +90,6 @@ class ManualPresentationSession:
 
 
 class DraftEditor:
-    """Mutates a draft only through explicit methods; construction is inert.
-
-    Every content/profile mutation increments revision and invalidates approval.
-    Calling approve() records approval for the current revision without changing it.
-    """
     def __init__(self, draft: DraftPresentation):
         self.draft = draft
 
@@ -118,7 +106,6 @@ class DraftEditor:
         lines = slide.body.splitlines()
         if len(lines) < 2:
             return False
-        # Prefer a stanza boundary nearest the midpoint; otherwise split by lines.
         blank = [i for i, line in enumerate(lines) if not line.strip()]
         midpoint = len(lines) // 2
         boundary = min(blank, key=lambda i: abs(i - midpoint)) if blank else midpoint
@@ -187,3 +174,42 @@ class DraftEditor:
     def approve(self) -> None:
         self.draft.approved_revision = self.draft.revision
         self.draft.approved_at = datetime.now(timezone.utc).isoformat()
+
+    def clear(self) -> bool:
+        if not self.draft.slides and not self.draft.source_blocks:
+            return False
+        self.draft.slides = []
+        self.draft.source_blocks = ()
+        self._touch()
+        return True
+
+    def remove_song(self, song_id: str) -> int:
+        changed_count = 0
+        new_slides = []
+        for slide in self.draft.slides:
+            kept_blocks = tuple(
+                b for b in slide.blocks
+                if (b.source_meta or {}).get("song_id") != song_id
+            )
+            if len(kept_blocks) == len(slide.blocks):
+                new_slides.append(slide)
+            else:
+                changed_count += 1
+                if kept_blocks:
+                    body = "\n\n".join(b.text for b in kept_blocks if b.text.strip())
+                    new_slides.append(replace(
+                        slide, body=body, blocks=kept_blocks,
+                        source_block_indices=tuple(b.source_index for b in kept_blocks)
+                    ))
+                # else: drop the slide entirely
+
+        if changed_count == 0:
+            return 0
+
+        self.draft.slides = new_slides
+        self.draft.source_blocks = tuple(
+            b for b in self.draft.source_blocks
+            if (b.source_meta or {}).get("song_id") != song_id
+        )
+        self._touch()
+        return changed_count

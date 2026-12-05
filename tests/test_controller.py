@@ -124,3 +124,28 @@ def test_empty_noop(fake_clock):
     c.start(); c.tick()
     c.next(); c.previous(); c.pause()
     assert c.state().index == -1
+
+def test_restart_without_events_is_a_noop(fake_clock):
+    c = PlaybackController()
+    c.restart()
+    c.tick()
+    assert c.state().playing is False
+    assert c.state().finished is False
+
+
+def test_previous_after_finish_can_resume_from_selected_event(fake_clock, events):
+    c = PlaybackController(events)
+    shown = []
+    c.add_on_show(lambda event: shown.append(event.text))
+    c.start(); c.tick()
+    fake_clock.advance(13.0); c.tick()
+    assert c.state().finished is True
+
+    c.previous()
+    assert c.state().index == 1
+    assert c.state().finished is False
+    assert shown[-1] == "b"
+
+    c.start(); c.tick()
+    assert c.state().playing is True
+    assert c.state().index == 1

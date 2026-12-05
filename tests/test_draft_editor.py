@@ -1,6 +1,6 @@
-from content.models import DraftPresentation, PresentationProfile, SlideContent
 from content.session import DraftEditor, ManualPresentationSession
 from content.builder import build_presentation_from_draft
+from content.models import DraftPresentation, PresentationProfile, SlideContent, SourceBlock
 
 
 def make_draft():
@@ -12,6 +12,51 @@ def make_draft():
         ],
         profile=PresentationProfile(name="Test"),
     )
+
+
+def test_clear_empty_and_nonempty():
+    draft = DraftPresentation(id="d", content_id="c", title="T", slides=[], profile=PresentationProfile(name="T"))
+    ed = DraftEditor(draft)
+    assert ed.clear() is False  # no-op on empty
+    assert draft.revision == 0
+
+    draft.slides = [SlideContent("s1", "text")]
+    draft.source_blocks = (SourceBlock(kind="paragraph", text="text"),)
+    assert ed.clear() is True
+    assert not draft.slides
+    assert not draft.source_blocks
+    assert draft.revision == 1
+
+
+def test_remove_song_preserves_other_songs_and_mixed_slides():
+    meta_a = {"song_id": "A"}
+    meta_b = {"song_id": "B"}
+    b_a = SourceBlock(kind="stanza", text="A content", source_meta=meta_a, source_index=0)
+    b_b = SourceBlock(kind="stanza", text="B content", source_meta=meta_b, source_index=1)
+
+    draft = DraftPresentation(
+        id="d", content_id="c", title="T",
+        slides=[
+            SlideContent("s1", "A content", blocks=(b_a,)),
+            SlideContent("s2", "A content\n\nB content", blocks=(b_a, b_b)),
+            SlideContent("s3", "B content", blocks=(b_b,)),
+        ],
+        profile=PresentationProfile(name="T"),
+        source_blocks=(b_a, b_a, b_b, b_b)
+    )
+    ed = DraftEditor(draft)
+    assert ed.remove_song("A") == 2  # 2 slides changed (s1 deleted, s2 stripped)
+    assert len(draft.slides) == 2
+    assert draft.slides[0].body == "B content"  # s2 remains, stripped of A
+    assert draft.slides[1].body == "B content"  # s3 remains
+
+
+def test_remove_song_unknown_id_no_touch():
+    draft = DraftPresentation(id="d", content_id="c", title="T", slides=[SlideContent("s1", "text")],
+                              profile=PresentationProfile(name="T"))
+    ed = DraftEditor(draft)
+    assert ed.remove_song("non_existent") == 0
+    assert draft.revision == 0
 
 
 def test_editor_constructor_does_not_mutate_revision_or_approval():

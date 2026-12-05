@@ -5,15 +5,18 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="bd95f825-b8d0-4ca7-b53f-1c45ec10a2a0" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/content/__init__.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/content/builder.py" beforeDir="false" afterPath="$PROJECT_DIR$/content/builder.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/importer.py" beforeDir="false" afterPath="$PROJECT_DIR$/content/importer.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/content/models.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/content/session.py" beforeDir="false" afterPath="$PROJECT_DIR$/content/session.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/store.py" beforeDir="false" afterPath="$PROJECT_DIR$/content/store.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/content_library/drafts/draft-65c0277b0ad74949942faf208faa91e9.json" beforeDir="false" afterPath="$PROJECT_DIR$/content_library/drafts/draft-65c0277b0ad74949942faf208faa91e9.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/content_library/drafts/draft-d9eb046f689c4873ac5dbec8de52c051.json" beforeDir="false" afterPath="$PROJECT_DIR$/content_library/drafts/draft-d9eb046f689c4873ac5dbec8de52c051.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/content_library/global_presentation_profile.json" beforeDir="false" afterPath="$PROJECT_DIR$/content_library/global_presentation_profile.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/playback/controller.py" beforeDir="false" afterPath="$PROJECT_DIR$/playback/controller.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/content/test_songbook_hierarchy.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/content/test_songbook_hierarchy.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_controller.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_controller.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_draft_editor.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_draft_editor.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ui/operator_window.py" beforeDir="false" afterPath="$PROJECT_DIR$/ui/operator_window.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
