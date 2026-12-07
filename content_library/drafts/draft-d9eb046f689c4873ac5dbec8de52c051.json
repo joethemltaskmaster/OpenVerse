@@ -2,32 +2,7 @@
   "id": "draft-d9eb046f689c4873ac5dbec8de52c051",
   "content_id": "d9eb046f689c4873ac5dbec8de52c051",
   "title": "cac_logo",
-  "slides": [
-    {
-      "slide_id": "s1",
-      "body": "",
-      "blocks": [
-        {
-          "kind": "image",
-          "text": "",
-          "level": 0,
-          "line_count": 0,
-          "source_index": 0,
-          "page_number": null,
-          "image_path": "C:\\Users\\Joseph\\Desktop\\OpenVerse\\cac_logo.jpg",
-          "source_meta": {
-            "format": ".jpg"
-          }
-        }
-      ],
-      "kind": "image",
-      "image_path": "C:\\Users\\Joseph\\Desktop\\OpenVerse\\cac_logo.jpg",
-      "page_number": null,
-      "source_block_indices": [
-        0
-      ]
-    }
-  ],
+  "slides": [],
   "profile": {
     "name": "Image",
     "font_family": "Georgia",
@@ -58,23 +33,10 @@
     "body_width_fraction": 1.0,
     "body_height_fraction": 1.0
   },
-  "source_blocks": [
-    {
-      "kind": "image",
-      "text": "",
-      "level": 0,
-      "line_count": 0,
-      "source_index": 0,
-      "page_number": null,
-      "image_path": "C:\\Users\\Joseph\\Desktop\\OpenVerse\\cac_logo.jpg",
-      "source_meta": {
-        "format": ".jpg"
-      }
-    }
-  ],
-  "revision": 0,
+  "source_blocks": [],
+  "revision": 1,
   "approved_revision": null,
   "approved_at": null,
-  "modified_at": null,
+  "modified_at": "2026-12-05T14:20:12.286337+00:00",
   "extraction_mode": "image"
 }

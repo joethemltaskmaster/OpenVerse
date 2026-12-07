@@ -2997,14 +2997,14 @@
     }
   ],
   "profile": {
-    "name": "Bible",
+    "name": "Default",
     "font_family": "Georgia",
-    "base_point_size": 54,
+    "base_point_size": 48,
     "weight": 400,
     "alignment": "center",
     "vertical_alignment": "middle",
     "line_leading": 1.0,
-    "paragraph_spacing": 18,
+    "paragraph_spacing": 12,
     "stanza_spacing": 24,
     "margin_top": 64,
     "margin_bottom": 64,
@@ -5438,9 +5438,9 @@
       "source_meta": {}
     }
   ],
-  "revision": 3,
-  "approved_revision": 3,
-  "approved_at": "2026-12-05T12:26:27.563730+00:00",
-  "modified_at": "2026-12-05T12:25:41.477817+00:00",
+  "revision": 0,
+  "approved_revision": 0,
+  "approved_at": "2026-12-05T17:23:00.504070+00:00",
+  "modified_at": null,
   "extraction_mode": "text"
 }

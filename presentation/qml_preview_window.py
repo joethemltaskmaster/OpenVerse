@@ -1,0 +1,35 @@
+"""QML-based preview window, embeddable in QWidget layouts.
+
+Same public API as ui.preview_window.PreviewWindow:
+    show_preview(slide, profile)
+    clear_preview()
+"""
+from __future__ import annotations
+
+from pathlib import Path
+
+from PySide6.QtCore import QUrl
+from PySide6.QtQuickWidgets import QQuickWidget
+
+from content.models import ManualSlide, PresentationProfile
+from presentation.qml_adapter import QmlSlideAdapter
+
+
+_QML_DIR = Path(__file__).parent / "qml"
+
+
+class QmlPreviewWindow(QQuickWidget):
+    def __init__(self, parent=None):
+        super().__init__(parent)
+        self._adapter = QmlSlideAdapter(self)
+        self.setResizeMode(QQuickWidget.SizeRootObjectToView)
+        self.setMinimumSize(320, 180)
+        # Adapter must be registered BEFORE setSource for QML bindings
+        self.rootContext().setContextProperty("slideAdapter", self._adapter)
+        self.setSource(QUrl.fromLocalFile(str(_QML_DIR / "SlideView.qml")))
+
+    def show_preview(self, slide: ManualSlide, profile: PresentationProfile) -> None:
+        self._adapter.update(slide, profile)
+
+    def clear_preview(self) -> None:
+        self._adapter.clear()

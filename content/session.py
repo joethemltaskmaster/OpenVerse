@@ -9,6 +9,7 @@ from .analysis import split_preserving_stanzas
 
 
 def _edited_blocks_with_source_provenance(text: str, original_blocks) -> tuple[SourceBlock, ...]:
+    """Re-segment edited slide text without discarding song/section provenance."""
     parsed = split_preserving_stanzas(text)
     original_blocks = tuple(original_blocks or ())
     if not original_blocks:
@@ -23,9 +24,13 @@ def _edited_blocks_with_source_provenance(text: str, original_blocks) -> tuple[S
     result = []
     for index, block in enumerate(parsed):
         result.append(SourceBlock(
-            kind=block.kind, text=block.text, level=block.level,
-            line_count=block.line_count, source_index=(original_blocks[0].source_index + index),
-            page_number=block.page_number, image_path=block.image_path,
+            kind=block.kind,
+            text=block.text,
+            level=block.level,
+            line_count=block.line_count,
+            source_index=(original_blocks[0].source_index + index),
+            page_number=block.page_number,
+            image_path=block.image_path,
             source_meta=dict(primary),
         ))
     return tuple(result)
@@ -72,7 +77,8 @@ class ManualPresentationSession:
         slides = list(self.presentation.slides)
         slides[self._index] = slide
         self.presentation = replace(
-            self.presentation, slides=tuple(slides),
+            self.presentation,
+            slides=tuple(slides),
             profile=profile if profile is not None else self.presentation.profile,
         )
         return True
@@ -90,6 +96,11 @@ class ManualPresentationSession:
 
 
 class DraftEditor:
+    """Mutates a draft only through explicit methods; construction is inert.
+
+    Every content/profile mutation increments revision and invalidates approval.
+    Calling approve() records approval for the current revision without changing it.
+    """
     def __init__(self, draft: DraftPresentation):
         self.draft = draft
 
@@ -175,7 +186,11 @@ class DraftEditor:
         self.draft.approved_revision = self.draft.revision
         self.draft.approved_at = datetime.now(timezone.utc).isoformat()
 
+    # ------------------------------------------------------------------
+    # Bulk / provenance-aware removals (D3/D4 support)
+    # ------------------------------------------------------------------
     def clear(self) -> bool:
+        """Empty the draft. Returns False (no-op) when already empty."""
         if not self.draft.slides and not self.draft.source_blocks:
             return False
         self.draft.slides = []
@@ -184,26 +199,33 @@ class DraftEditor:
         return True
 
     def remove_song(self, song_id: str) -> int:
-        changed_count = 0
-        new_slides = []
+        """Remove every block belonging to ``song_id`` across the whole draft.
+
+        Returns the number of slides that were affected. Slides without any
+        matching song_id block are untouched. Slides that become empty are
+        removed entirely. Mixed slides keep their other content and are
+        recomputed.
+        """
+        changed = 0
+        new_slides: list[SlideContent] = []
         for slide in self.draft.slides:
-            kept_blocks = tuple(
+            kept = tuple(
                 b for b in slide.blocks
                 if (b.source_meta or {}).get("song_id") != song_id
             )
-            if len(kept_blocks) == len(slide.blocks):
+            if len(kept) == len(slide.blocks):
                 new_slides.append(slide)
-            else:
-                changed_count += 1
-                if kept_blocks:
-                    body = "\n\n".join(b.text for b in kept_blocks if b.text.strip())
-                    new_slides.append(replace(
-                        slide, body=body, blocks=kept_blocks,
-                        source_block_indices=tuple(b.source_index for b in kept_blocks)
-                    ))
-                # else: drop the slide entirely
+                continue
+            changed += 1
+            if not kept:
+                continue
+            body = "\n\n".join(b.text for b in kept if b.text.strip())
+            new_slides.append(replace(
+                slide, body=body, blocks=kept,
+                source_block_indices=tuple(b.source_index for b in kept),
+            ))
 
-        if changed_count == 0:
+        if changed == 0:
             return 0
 
         self.draft.slides = new_slides
@@ -212,4 +234,47 @@ class DraftEditor:
             if (b.source_meta or {}).get("song_id") != song_id
         )
         self._touch()
-        return changed_count
+        return changed
+
+    def remove_section(self, song_id: str, section_id: str) -> int:
+        """Remove every block matching the ``(song_id, section_id)`` pair.
+
+        Returns the number of slides affected (modified or removed). This is
+        the precise operation corresponding to selecting one section row in
+        the Draft tree and clicking Remove.
+        """
+        changed = 0
+        new_slides: list[SlideContent] = []
+        for slide in self.draft.slides:
+            kept = tuple(
+                b for b in slide.blocks
+                if not (
+                    (b.source_meta or {}).get("song_id") == song_id
+                    and (b.source_meta or {}).get("section_id") == section_id
+                )
+            )
+            if len(kept) == len(slide.blocks):
+                new_slides.append(slide)
+                continue
+            changed += 1
+            if not kept:
+                continue
+            body = "\n\n".join(b.text for b in kept if b.text.strip())
+            new_slides.append(replace(
+                slide, body=body, blocks=kept,
+                source_block_indices=tuple(b.source_index for b in kept),
+            ))
+
+        if changed == 0:
+            return 0
+
+        self.draft.slides = new_slides
+        self.draft.source_blocks = tuple(
+            b for b in self.draft.source_blocks
+            if not (
+                (b.source_meta or {}).get("song_id") == song_id
+                and (b.source_meta or {}).get("section_id") == section_id
+            )
+        )
+        self._touch()
+        return changed
