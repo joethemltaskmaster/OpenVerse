@@ -159,6 +159,10 @@ class QmlAudienceWindow(QQuickView):
     def qml_errors(self) -> list[str]:
         return [e.toString() for e in self.errors()]
 
+    @property
+    def qml_ready(self) -> bool:
+        return self.status() == QQuickView.Status.Ready
+
 
 # -- Sanity check for the coordinator's inspect.signature probe -----
 # PresentationCoordinator._show_manual_slide() inspects the signature of

@@ -290,26 +290,39 @@ def _assign_projector_screen(
 # MAIN APPLICATION
 # ---------------------------------------------------------------------
 
-def _make_projector():
-    """Choose the projector renderer via OPENVERSE_RENDERER env var.
+def _make_projector() -> tuple:
+    """Return (projector_instance, renderer_name).
 
-    Default: "widget" → AudienceWindow(embedded=False) — production default.
-    Opt-in:  "qml"    → QmlAudienceWindow — Phase 3 QML projector.
+    Default: "qml"    → QmlAudienceWindow, name "QML".
+    Opt-in:  "widget" → AudienceWindow(embedded=False), name "QWidget".
+
+    Auto-fallback: if QML cannot be constructed or its QML file fails to
+    load, return the QWidget projector with name "QWidget (fallback)".
+    Callers can log / display the fallback name; the app always has a
+    working projector.
     """
     import os
-    renderer = os.environ.get("OPENVERSE_RENDERER", "widget").lower().strip()
-    if renderer == "qml":
-        try:
-            from presentation.qml_audience import QmlAudienceWindow
-            log.info("Projector renderer: QML (OPENVERSE_RENDERER=qml)")
-            return QmlAudienceWindow()
-        except ImportError as exc:
-            log.warning(
-                "QML projector unavailable (%s). Falling back to QWidget.",
-                exc,
+    renderer = os.environ.get("OPENVERSE_RENDERER", "qml").lower().strip()
+
+    if renderer == "widget":
+        log.info("Projector renderer: QWidget (OPENVERSE_RENDERER=widget)")
+        return AudienceWindow(embedded=False), "QWidget"
+
+    # Default path: QML
+    try:
+        from presentation.qml_audience import QmlAudienceWindow
+        w = QmlAudienceWindow()
+        if not w.qml_ready:
+            raise RuntimeError(
+                f"QML loaded but not Ready: {w.qml_errors}"
             )
-    log.info("Projector renderer: QWidget (default)")
-    return AudienceWindow(embedded=False)
+        log.info("Projector renderer: QML (default)")
+        return w, "QML"
+    except Exception as exc:
+        log.warning(
+            "QML projector unavailable (%s). Falling back to QWidget.", exc
+        )
+        return AudienceWindow(embedded=False), "QWidget (fallback)"
 
 def main() -> None:
 
@@ -328,7 +341,13 @@ def main() -> None:
 
     # 1. Create separate live-monitor and projector surfaces.
     live_monitor = AudienceWindow(embedded=True)
-    projector, projector_renderer = _make_projector()
+    projector = _make_projector()
+
+    projector_renderer = (
+        "QML"
+        if projector.__class__.__name__ == "QmlAudienceWindow"
+        else "QWidget"
+    )
 
     # Only LIVE surfaces receive coordinator updates.
     # Draft Preview is excluded.

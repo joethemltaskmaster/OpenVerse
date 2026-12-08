@@ -7,6 +7,7 @@ Same public API as ui.preview_window.PreviewWindow:
 from __future__ import annotations
 
 from pathlib import Path
+from PySide6.QtQuickWidgets import QQuickWidget
 
 from PySide6.QtCore import QUrl
 from PySide6.QtQuickWidgets import QQuickWidget
@@ -16,6 +17,11 @@ from presentation.qml_adapter import QmlSlideAdapter
 
 
 _QML_DIR = Path(__file__).parent / "qml"
+
+
+@property
+def qml_ready(self) -> bool:
+    return self.status() == QQuickWidget.Status.Ready
 
 
 class QmlPreviewWindow(QQuickWidget):

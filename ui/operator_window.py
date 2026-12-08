@@ -315,18 +315,31 @@ class OperatorWindow(QWidget):
         return panel
 
     def _make_preview_widget(self):
-        """Preview widget factory. Defaults to QWidget; QML behind a flag."""
-        if os.environ.get("OPENVERSE_PREVIEW_RENDERER", "widget") == "qml":
-            try:
-                from presentation.qml_preview_window import QmlPreviewWindow
-                return QmlPreviewWindow()
-            except ImportError as exc:
-                import logging
-                logging.getLogger(__name__).warning(
-                    "QML preview unavailable, falling back to QWidget: %s", exc,
-                )
-        from ui.preview_window import PreviewWindow
-        return PreviewWindow()
+        """Preview widget factory. Defaults to QML; QWidget behind a flag.
+
+        Falls back to QWidget automatically if QML cannot be constructed or
+        its QML file fails to load.
+        """
+        import os
+        import logging
+        log = logging.getLogger(__name__)
+
+        if os.environ.get("OPENVERSE_PREVIEW_RENDERER", "qml").lower().strip() == "widget":
+            from ui.preview_window import PreviewWindow
+            return PreviewWindow()
+
+        try:
+            from presentation.qml_preview_window import QmlPreviewWindow
+            w = QmlPreviewWindow()
+            if not w.qml_ready:
+                raise RuntimeError(f"QML preview not Ready: {w.errors()}")
+            return w
+        except Exception as exc:
+            log.warning(
+                "QML preview unavailable (%s). Falling back to QWidget.", exc
+            )
+            from ui.preview_window import PreviewWindow
+            return PreviewWindow()
 
     def _build_playback_box(self) -> QGroupBox:
         box = QGroupBox("Bible Playback")
