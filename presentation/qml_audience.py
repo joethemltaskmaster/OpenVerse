@@ -85,11 +85,7 @@ class QmlAudienceWindow(QQuickView):
 
         self.rootContext().setContextProperty("slideAdapter", self._adapter)
         self.setSource(QUrl.fromLocalFile(str(_QML_PATH)))
-        self.statusChanged.connect(
-            lambda _s: self._wire_qml_signals()
-            if self.status() == QQuickView.Status.Ready else None
-        )
-        self._wire_qml_signals()
+
 
         if self.status() != QQuickView.Status.Ready:
             for err in self.errors():
@@ -127,22 +123,21 @@ class QmlAudienceWindow(QQuickView):
             self._current_profile = profile
         self._adapter.update(slide, self._current_profile)
 
-    def clear(self) -> None:
+    def show_background(self, profile: PresentationProfile) -> None:
         self._current_slide = None
         self._current_event = None
-        self._adapter.clear()
+        self._current_profile = profile
+        self._adapter.update_background(profile)
+
+    def clear(self) -> None:
+        """Clear slide content. The current wallpaper/background persists."""
+        self._current_slide = None
+        self._current_event = None
+        # Preserve the profile — wallpaper should remain visible
+        self._adapter.update_background(self._current_profile)
 
     # -- Escape handling (parity with AudienceWindow) -----------------
     # QML signal bridge — connect root's key-emitted signals to our own
-    def _wire_qml_signals(self) -> None:
-        root = self.rootObject()
-        if root is None:
-            return
-        try:
-            root.navigatePrevious.connect(self.navigate_previous.emit)
-            root.navigateNext.connect(self.navigate_next.emit)
-        except Exception as exc:
-            log.warning("Could not wire QML key signals: %s", exc)
 
     # In __init__, after setSource and status check:
 

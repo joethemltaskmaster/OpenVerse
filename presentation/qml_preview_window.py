@@ -39,3 +39,21 @@ class QmlPreviewWindow(QQuickWidget):
 
     def clear_preview(self) -> None:
         self._adapter.clear()
+
+    @property
+    def qml_ready(self) -> bool:
+        """Whether the QML preview has successfully loaded."""
+        return self.status() == QQuickWidget.Status.Ready
+
+    @property
+    def qml_errors(self) -> list[str]:
+        """Return QML loading errors."""
+        return [error.toString() for error in self.errors()]
+
+    @property
+    def qml_status(self) -> str:
+        """Expose the current QML loading status."""
+        return str(self.status())
+
+    def show_background(self, profile: PresentationProfile) -> None:
+        self._adapter.update_background(profile)

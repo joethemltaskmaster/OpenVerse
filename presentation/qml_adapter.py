@@ -108,7 +108,27 @@ class QmlSlideAdapter(QObject):
         self._fits = True
         self._warning = ""
         self._paragraphs = []
+        self.changed.emit()
         self.cleared.emit()
+
+    @Slot(object)
+    def update_background(self, profile) -> None:
+        """Display the wallpaper/background without slide content.
+
+        The profile is preserved so backgroundColor / backgroundImage / overlay
+        properties continue to resolve, and QML renders the wallpaper behind
+        the (hidden) body region.
+        """
+        self._slide = None
+        self._profile = (
+            profile if isinstance(profile, PresentationProfile)
+            else PresentationProfile(name="default")
+        )
+        self._effective_pt = 48
+        self._fits = True
+        self._warning = ""
+        self._paragraphs = []
+        self.changed.emit()
 
     @Slot(bool)
     def setShowDiagnostics(self, enabled: bool) -> None:
@@ -120,7 +140,9 @@ class QmlSlideAdapter(QObject):
     @Property(bool, notify=changed)
     def hasSlide(self) -> bool:
         return self._slide is not None
-
+    @Property(bool, notify=changed)
+    def hasBackground(self) -> bool:
+        return bool(self._profile and self._profile.background_image)
     @Property(str, notify=changed)
     def title(self) -> str:
         return self._slide.title if self._slide else ""

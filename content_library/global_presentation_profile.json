@@ -15,7 +15,7 @@
   "background_color": "#0b0d10",
   "background_image": null,
   "background_fit": "cover",
-  "background_overlay_opacity": 0,
+  "background_overlay_opacity": 11,
   "foreground_color": "#f4f1ea",
   "accent_color": "#d8c48a",
   "image_fit": "contain",

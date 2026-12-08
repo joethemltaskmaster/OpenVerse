@@ -83,3 +83,22 @@ class PreviewWindow(QWidget):
         super().resizeEvent(evt)
         if self._current_slide is not None and self._current_profile is not None:
             self.show_preview(self._current_slide, self._current_profile)
+        elif self._current_profile is not None:
+            self.show_background(self._current_profile)
+
+    def show_background(self, profile: PresentationProfile) -> None:
+        """Show wallpaper/background only, no slide. Used when the draft is
+        empty but a wallpaper is configured, so preview mirrors the projector."""
+        self._current_slide = None
+        self._current_profile = profile
+        self.setStyleSheet(f"background-color: {profile.background_color};")
+        self._reference.clear()
+        self._warning.clear()
+        self._warning.hide()
+        renderer = get_shared_renderer()
+        frame = renderer.render_background(profile, REFERENCE_SIZE)
+        self._body.setPixmap(frame.scaled(
+            self._body.size(),
+            Qt.AspectRatioMode.KeepAspectRatio,
+            Qt.TransformationMode.SmoothTransformation,
+        ))

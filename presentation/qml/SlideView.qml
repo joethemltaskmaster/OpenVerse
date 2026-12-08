@@ -181,7 +181,10 @@ Item {
 
     Text {
         anchors.centerIn: parent
-        visible: !adapter || !adapter.hasSlide
+        visible: !adapter
+                 || (!adapter.hasSlide
+                     && !adapter.hasBackground
+                     && adapter.showDiagnostics)
         text: "(no slide)"
         color: "#666666"
         font.pixelSize: 24 * root.scaleFactor

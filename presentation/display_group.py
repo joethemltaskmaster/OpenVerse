@@ -14,6 +14,25 @@ class DisplayGroup:
         self.projector = projector
         self.live_monitor = live_monitor
         self.global_profile = global_profile or PresentationProfile(name="Global")
+        self._paint_initial_background()
+
+    def _paint_initial_background(self) -> None:
+        """Render the persisted wallpaper on both surfaces at startup.
+
+        Ensures a saved wallpaper is visible immediately, before any content
+        is loaded or presented.
+        """
+        for surface in (self.projector, self.live_monitor):
+            show_bg = getattr(surface, "show_background", None)
+            if callable(show_bg):
+                try:
+                    show_bg(self.global_profile)
+                except Exception as exc:
+                    import logging
+                    logging.getLogger(__name__).warning(
+                        "Initial background render failed on %r: %s",
+                        type(surface).__name__, exc,
+                    )
 
     def _with_global_background(self, profile: PresentationProfile | None) -> PresentationProfile:
         base = profile or self.global_profile
@@ -36,17 +55,23 @@ class DisplayGroup:
             background_fit=profile.background_fit,
             background_overlay_opacity=profile.background_overlay_opacity,
         )
-        # Refresh current content on both surfaces so a background change is
-        # immediately visible in the operator monitor and output. Preview is
-        # refreshed separately by OperatorWindow/main.
         for surface in (self.projector, self.live_monitor):
             current_slide = getattr(surface, "_current_slide", None)
             current_event = getattr(surface, "_current_event", None)
             if current_slide is not None:
-                surface.show_slide(current_slide, self._with_global_background(
-                    getattr(surface, "_current_profile", None)))
+                surface.show_slide(
+                    current_slide,
+                    self._with_global_background(
+                        getattr(surface, "_current_profile", None)
+                    ),
+                )
             elif current_event is not None:
                 surface.display_event(current_event, self.global_profile)
+            else:
+                # No content — render the wallpaper/background standalone
+                show_bg = getattr(surface, "show_background", None)
+                if callable(show_bg):
+                    show_bg(self.global_profile)
 
     def show(self, event) -> None:
         for surface in (self.projector, self.live_monitor):
@@ -58,5 +83,8 @@ class DisplayGroup:
             surface.show_slide(slide, resolved)
 
     def clear(self) -> None:
+        """Clear content, but preserve the wallpaper/background."""
         for surface in (self.projector, self.live_monitor):
-            surface.clear()
+            clear_method = getattr(surface, "clear", None)
+            if callable(clear_method):
+                clear_method()

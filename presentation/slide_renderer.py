@@ -44,6 +44,24 @@ class SlideRenderer:
         self.last_layout_result = result
         return pixmap
 
+    def render_background(
+            self,
+            profile: PresentationProfile,
+            target_size: Optional[tuple[int, int]] = None,
+    ) -> QPixmap:
+        """Render just the background layer: colour + wallpaper + overlay.
+
+        No slide content. Used to display the wallpaper independently of any
+        presentation content.
+        """
+        target_size = target_size or REFERENCE_SIZE
+        if len(target_size) != 2 or min(target_size) <= 0:
+            raise ValueError("target_size must contain positive width and height")
+        pixmap = QPixmap(*target_size)
+        pixmap.fill(QColor(profile.background_color))
+        self._paint_background(pixmap, profile)
+        return pixmap
+
     def render_slide_with_diagnostics(self, slide: ManualSlide,
                                       profile: PresentationProfile,
                                       target_size: Optional[tuple[int, int]] = None):
@@ -141,7 +159,6 @@ class SlideRenderer:
         for line in result.lines:
             painter.drawText(QPointF(line.x, line.baseline), line.text)
         painter.end()
-
 
 _shared_renderer: Optional[SlideRenderer] = None
 

@@ -9,7 +9,7 @@ from __future__ import annotations
 import logging
 import os
 
-from PySide6.QtCore import Qt, QPropertyAnimation, QEasingCurve
+from PySide6.QtCore import Qt, QPropertyAnimation, QEasingCurve, QTimer
 from PySide6.QtGui import QColor, QPalette, QPixmap
 from PySide6.QtWidgets import (
     QGraphicsOpacityEffect,
@@ -20,6 +20,7 @@ from PySide6.QtWidgets import (
 )
 
 from content.models import ManualSlide, PresentationProfile
+from presentation.qml_adapter import REFERENCE_SIZE
 from presentation.slide_renderer import get_shared_renderer
 
 log = logging.getLogger(__name__)
@@ -140,6 +141,32 @@ class AudienceWindow(QWidget):
         self._render_current_content()
         self._fade_in()
 
+    def show_background(self, profile: PresentationProfile) -> None:
+        """Display just the wallpaper / background colour, with no slide.
+
+        Called by DisplayGroup when:
+          - a wallpaper is selected and no content is currently showing, or
+          - the initial background is rendered at startup, or
+          - the presentation is cleared but the wallpaper should persist.
+        """
+        self._current_slide = None
+        self._current_event = None
+        self._current_profile = profile
+        self._render_background_frame(profile)
+        self._fade_in()
+
+    def _render_background_frame(self, profile: PresentationProfile) -> None:
+        """Instant background paint (no fade). Used by clear() and resizeEvent."""
+        self.setStyleSheet(f"background-color: {profile.background_color};")
+        self._reference_label.clear()
+        renderer = get_shared_renderer()
+        frame = renderer.render_background(profile, REFERENCE_SIZE)
+        self._body.setPixmap(frame.scaled(
+            self._body.size(),
+            Qt.AspectRatioMode.KeepAspectRatio,
+            Qt.TransformationMode.SmoothTransformation,
+        ))
+
     def show_slide(
         self,
         slide: ManualSlide,
@@ -159,14 +186,13 @@ class AudienceWindow(QWidget):
         self._fade_in()
 
     def clear(self) -> None:
+        """Clear slide content. The current wallpaper/background persists."""
         self._fade.stop()
         self._opacity.setOpacity(1.0)
         self._current_slide = None
         self._current_event = None
-        self._set_background(_BG_COLOR)
-        self._reference_label.clear()
-        self._body.clear()
-        self._body.setPixmap(QPixmap())
+        # Do NOT reset _current_profile — the wallpaper/background should survive
+        self._render_background_frame(self._current_profile)
 
     # ---- Rendering --------------------------------------------------
     def _render_current_content(self) -> None:
@@ -222,13 +248,24 @@ class AudienceWindow(QWidget):
         self._fade.setEndValue(1.0)
         self._fade.start()
 
-    def resizeEvent(self, event) -> None:
-        super().resizeEvent(event)
-        if self._logo_visible:
+    def resizeEvent(self, evt) -> None:
+        super().resizeEvent(evt)
+        if self._logo_visible and self._logo.pixmap() is not None:
             self._logo.adjustSize()
             self._logo.move(18, 18)
-        # Re-render Bible events as well as manual slides after a resize.
-        self._render_current_content()
+        if self._current_slide is not None:
+            QTimer.singleShot(0, lambda: self.show_slide(
+                self._current_slide, self._current_profile
+            ))
+        elif self._current_event is not None:
+            QTimer.singleShot(0, lambda: self.display_event(
+                self._current_event, self._current_profile
+            ))
+        else:
+            # No content — re-render background at new size
+            QTimer.singleShot(0, lambda: self._render_background_frame(
+                self._current_profile
+            ))
 
     def keyPressEvent(self, event) -> None:
         if event.key() == Qt.Key.Key_Escape and not self._embedded:

@@ -341,7 +341,7 @@ def main() -> None:
 
     # 1. Create separate live-monitor and projector surfaces.
     live_monitor = AudienceWindow(embedded=True)
-    projector = _make_projector()
+    projector, projector_renderer = _make_projector()
 
     projector_renderer = (
         "QML"
@@ -595,11 +595,17 @@ def main() -> None:
         # Refresh current Preview using its own typography profile
         # and the newly selected global background.
         if operator._draft is not None:
-
             row = operator.current_draft_slide_index()
-
             if row is not None:
                 handle_preview_slide(row)
+            else:
+                show_bg = getattr(operator.preview_widget, "show_background", None)
+                if callable(show_bg):
+                    show_bg(global_background_profile)
+        else:
+            show_bg = getattr(operator.preview_widget, "show_background", None)
+            if callable(show_bg):
+                show_bg(global_background_profile)
 
         operator.set_status(
             "Global presentation background updated for hymns and Bible verses."
@@ -922,7 +928,6 @@ def main() -> None:
     def on_refs(refs) -> None:
 
         events = presenter.expand(refs)
-
         events = split_long_verses(
             events,
             words_per_minute=presenter.words_per_minute,
