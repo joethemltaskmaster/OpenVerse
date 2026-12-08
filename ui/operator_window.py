@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import dataclasses
 from pathlib import Path
+from PySide6.QtWidgets import QSizePolicy  # add to existing import block
 
 from PySide6.QtCore import Qt, Signal
 from PySide6.QtGui import QKeySequence
@@ -180,11 +181,31 @@ class OperatorWindow(QWidget):
         top_splitter.setStretchFactor(0, 1)
         top_splitter.setStretchFactor(1, 2)
 
+        status_row = QHBoxLayout()
+        status_row.setContentsMargins(0, 0, 0, 0)
+        status_row.setSpacing(0)
+
         self._status = QLabel("Ready.")
         self._status.setStyleSheet(
             "background-color: #1e1e1e; color: #fff; padding: 6px;"
         )
-        main_layout.addWidget(self._status)
+        self._status.setSizePolicy(
+            QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Preferred
+        )
+
+        self._renderer_label = QLabel("Projector: — | Preview: —")
+        self._renderer_label.setStyleSheet(
+            "background-color: #1a1a1a; color: #9aa0a6; padding: 6px; "
+            "border-left: 1px solid #333;"
+        )
+        self._renderer_label.setAlignment(
+            Qt.AlignmentFlag.AlignRight | Qt.AlignmentFlag.AlignVCenter
+        )
+        self._renderer_label.setMinimumWidth(360)
+
+        status_row.addWidget(self._status)
+        status_row.addWidget(self._renderer_label)
+        main_layout.addLayout(status_row)
 
         self.set_playing(False)
 
@@ -223,6 +244,14 @@ class OperatorWindow(QWidget):
         except (TypeError, ValueError):
             return None
         return index if 0 <= index < len(draft.slides) else None
+
+    def set_renderer_info(self, projector: str, preview: str) -> None:
+        """Called once at startup by main.py to display which renderer each
+        surface is using. Value is informational only — changing it here does
+        not affect which renderer is active."""
+        self._renderer_label.setText(
+            f"Projector: {projector}   |   Preview: {preview}"
+        )
 
     # =========================================================
     # STATE CHANGE HANDLER

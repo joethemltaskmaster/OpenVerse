@@ -2,7 +2,8 @@ import QtQuick 2.15
 
 Item {
     id: root
-    property var adapter: null
+    property var adapter: slideAdapter
+    focus: true
 
     width: 1920
     height: 1080
@@ -37,10 +38,22 @@ Item {
         opacity: adapter ? adapter.backgroundOverlayOpacity : 0.0
     }
 
+        Keys.onPressed: (event) => {
+        if (event.key === Qt.Key_Left) {
+            root.navigatePrevious()
+            event.accepted = true
+        } else if (event.key === Qt.Key_Right) {
+            root.navigateNext()
+            event.accepted = true
+        } else if (event.key === Qt.Key_Escape) {
+            event.accepted = false   // let Python handle it
+        }
+    }
+
     Text {
         id: titleText
         anchors.horizontalCenter: parent.horizontalCenter
-        y: 60 * root.scaleFactor
+        y: 33 * root.scaleFactor
         visible: adapter && adapter.title !== ""
         text: adapter ? adapter.title : ""
         color: adapter ? adapter.accentColor : "#d8c48a"
@@ -75,7 +88,9 @@ Item {
             source: adapter ? adapter.imagePath : ""
             width: parent.width
             height: parent.height
-            fillMode: Image.PreserveAspectFit
+            fillMode: (adapter && adapter.imageFit === "cover")
+                      ? Image.PreserveAspectCrop
+                      : Image.PreserveAspectFit
             asynchronous: true
         }
 
@@ -127,6 +142,26 @@ Item {
         }
     }
 
+    Rectangle {
+        visible: adapter && adapter.showDiagnostics && !adapter.fits
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.top: parent.top
+        height: 44 * root.scaleFactor
+        color: "#7a2e16"
+        Text {
+            anchors.fill: parent
+            anchors.margins: 6 * root.scaleFactor
+            text: adapter
+                  ? (adapter.warning || "Content exceeds the body area.")
+                  : ""
+            color: "white"
+            font.pixelSize: 14 * root.scaleFactor
+            wrapMode: Text.WordWrap
+            verticalAlignment: Text.AlignVCenter
+        }
+    }
+
     opacity: 1.0
     Connections {
         target: adapter
@@ -152,7 +187,4 @@ Item {
         font.pixelSize: 24 * root.scaleFactor
         font.italic: true
     }
-
-    onWidthChanged:  if (adapter) adapter.recalculateFit(width, height)
-    onHeightChanged: if (adapter) adapter.recalculateFit(width, height)
 }

@@ -7,6 +7,7 @@ import sys
 from dataclasses import replace
 from datetime import datetime, timezone
 from pathlib import Path
+from PySide6.QtGui import QGuiApplication, QWindow
 
 from PySide6.QtCore import QObject, QThread, QTimer, Signal, Slot, Qt
 from PySide6.QtGui import QGuiApplication
@@ -260,24 +261,21 @@ def _assign_projector_screen(
     target = screens[screen_index]
 
     was_visible = projector.isVisible()
-    was_fullscreen = projector.isFullScreen()
+    was_fullscreen = projector.showFullScreen() if callable(projector.showFullScreen) else True
 
-    projector.setAttribute(
-        Qt.WidgetAttribute.WA_NativeWindow,
-        True,
-    )
-
-    projector.winId()
-
-    handle = projector.windowHandle()
-
-    if handle is None:
-        log.error("Could not obtain the projector QWindow handle.")
-        return False
-
-    handle.setScreen(target)
+    # QWidget projectors need WA_NativeWindow + windowHandle().
+    # QWindow projectors (QQuickView) have setScreen() directly.
+    if isinstance(projector, QWindow):
+        projector.setScreen(target)
+    else:
+        projector.setAttribute(Qt.WidgetAttribute.WA_NativeWindow, True)
+        projector.winId()
+        handle = projector.windowHandle()
+        if handle is None:
+            log.error("Could not obtain the projector QWindow handle.")
+            return False
+        handle.setScreen(target)
     projector.setGeometry(target.geometry())
-
     # Preserve the current visibility state when moving an already visible output.
     if was_fullscreen:
         projector.showFullScreen()
@@ -291,6 +289,27 @@ def _assign_projector_screen(
 # ---------------------------------------------------------------------
 # MAIN APPLICATION
 # ---------------------------------------------------------------------
+
+def _make_projector():
+    """Choose the projector renderer via OPENVERSE_RENDERER env var.
+
+    Default: "widget" → AudienceWindow(embedded=False) — production default.
+    Opt-in:  "qml"    → QmlAudienceWindow — Phase 3 QML projector.
+    """
+    import os
+    renderer = os.environ.get("OPENVERSE_RENDERER", "widget").lower().strip()
+    if renderer == "qml":
+        try:
+            from presentation.qml_audience import QmlAudienceWindow
+            log.info("Projector renderer: QML (OPENVERSE_RENDERER=qml)")
+            return QmlAudienceWindow()
+        except ImportError as exc:
+            log.warning(
+                "QML projector unavailable (%s). Falling back to QWidget.",
+                exc,
+            )
+    log.info("Projector renderer: QWidget (default)")
+    return AudienceWindow(embedded=False)
 
 def main() -> None:
 
@@ -309,7 +328,7 @@ def main() -> None:
 
     # 1. Create separate live-monitor and projector surfaces.
     live_monitor = AudienceWindow(embedded=True)
-    projector = AudienceWindow(embedded=False)
+    projector, projector_renderer = _make_projector()
 
     # Only LIVE surfaces receive coordinator updates.
     # Draft Preview is excluded.
@@ -331,6 +350,10 @@ def main() -> None:
 
     operator.set_global_background(global_background_profile)
 
+    if hasattr(projector, "navigate_previous"):
+        projector.navigate_previous.connect(coordinator.previous)
+        projector.navigate_next.connect(coordinator.next)
+
     # 2. Select the default projector display without showing the projector.
     screens = list_screens()
     default_index = pick_default_audience_screen(screens)
@@ -345,6 +368,9 @@ def main() -> None:
             projector.hide()
 
     operator.show()
+
+    preview_renderer = "QML" if operator.preview_widget.__class__.__name__ == "QmlPreviewWindow" else "QWidget"
+    operator.set_renderer_info(projector=projector_renderer, preview=preview_renderer)
 
     # 3. Existing Bible playback controls.
     operator.request_start.connect(coordinator.play)
@@ -813,9 +839,13 @@ def main() -> None:
     operator.request_choose_audience_screen.connect(choose_screen)
 
     def show_projector() -> None:
-
         projector.showFullScreen()
-
+        # QWindow has requestActivate; QWidget has raise_ + activateWindow
+        if hasattr(projector, "requestActivate"):
+            projector.requestActivate()
+        else:
+            projector.raise_()
+            projector.activateWindow()
         operator.set_status("Projector is visible.")
 
     def hide_projector() -> None:

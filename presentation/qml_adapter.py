@@ -6,7 +6,9 @@ QML binds to the properties and reacts to ``changed``.
 No playback, navigation, approval or content-building logic. Reads only:
     content.models.ManualSlide
     content.models.PresentationProfile
-    content.models.SourceBlock   (only .kind for stanza/paragraph spacing)
+
+Fitting is delegated to ``LayoutEngine`` — the same authority
+``SlideRenderer`` uses. Do NOT re-implement the fitting algorithm here.
 """
 from __future__ import annotations
 
@@ -14,117 +16,24 @@ from pathlib import Path
 from typing import Optional
 
 from PySide6.QtCore import Property, QObject, QUrl, Signal, Slot
-from PySide6.QtGui import (
-    QFont, QTextBlockFormat, QTextCharFormat, QTextCursor, QTextDocument,
-)
 
-from content.models import ManualSlide, PresentationProfile, SourceBlock
+from content.models import ManualSlide, PresentationProfile
+from presentation.layout_engine import LayoutEngine
 
 
 REFERENCE_WIDTH = 1920
 REFERENCE_HEIGHT = 1080
+REFERENCE_SIZE = (REFERENCE_WIDTH, REFERENCE_HEIGHT)
 
-# QML expects horizontalAlignment as Qt.AlignmentFlag integer values
 _ALIGN = {
-    "left": 0x0001,   # Qt.AlignLeft
-    "right": 0x0002,  # Qt.AlignRight
-    "center": 0x0004, # Qt.AlignHCenter
+    "left": 0x0001,
+    "right": 0x0002,
+    "center": 0x0004,
 }
 
 
 def _align_int(s: str) -> int:
     return _ALIGN.get((s or "").lower(), 0x0004)
-
-
-def _block_kinds(slide: ManualSlide, paragraphs: list[str]) -> list[str]:
-    kinds: list[str] = []
-    for block in slide.blocks or ():
-        if not isinstance(block, SourceBlock):
-            kinds.append("paragraph")
-        elif block.kind == "stanza":
-            kinds.append("stanza")
-        elif block.kind == "heading":
-            kinds.append("heading")
-        else:
-            kinds.append("paragraph")
-    while len(kinds) < len(paragraphs):
-        kinds.append("paragraph")
-    return kinds
-
-
-def _doc_for_fit(
-    slide: ManualSlide,
-    profile: PresentationProfile,
-    pt_size: int,
-    body_w: int,
-) -> QTextDocument:
-    """Build a QTextDocument at (pt_size, body_w) to measure rendering height.
-
-    Mirrors presentation.slide_renderer._build_doc as reconstructed from
-    the earlier conversation. If slide_renderer.py diverges, align this.
-    """
-    doc = QTextDocument()
-    doc.setDocumentMargin(0)
-    doc.setTextWidth(body_w)
-    font = QFont(profile.font_family, pt_size)
-    font.setWeight(QFont.Weight(profile.weight))
-    doc.setDefaultFont(font)
-
-    paragraphs = (slide.body or "").split("\n\n")
-    kinds = _block_kinds(slide, paragraphs)
-
-    cursor = QTextCursor(doc)
-    cursor.movePosition(QTextCursor.MoveOperation.Start)
-    align = _align_int(profile.alignment)
-    leading_pct = int(round(100 * profile.line_leading))
-    lh_mode = int(QTextBlockFormat.LineHeightTypes.ProportionalHeight.value)
-
-    first = True
-    for idx, para in enumerate(paragraphs):
-        if not para.strip():
-            continue
-        fmt = QTextBlockFormat()
-        fmt.setAlignment(align)
-        fmt.setLineHeight(leading_pct, lh_mode)
-        if not first:
-            kind = kinds[idx] if idx < len(kinds) else "paragraph"
-            fmt.setTopMargin(
-                profile.stanza_spacing if kind == "stanza"
-                else profile.paragraph_spacing
-            )
-        char_fmt = QTextCharFormat()
-        char_fmt.setFont(font)
-        cursor.insertBlock(fmt, char_fmt)
-        cursor.insertText(para)
-        first = False
-    return doc
-
-
-def _fitted_point_size(slide: ManualSlide, profile: PresentationProfile) -> int:
-    if not profile.auto_font_reduction:
-        return max(profile.base_point_size, profile.min_font_point_size)
-    body_w = max(50, int(
-        REFERENCE_WIDTH * profile.body_width_fraction
-        - profile.margin_left - profile.margin_right
-    ))
-    body_h = max(50, int(
-        REFERENCE_HEIGHT * profile.body_height_fraction
-        - profile.margin_top - profile.margin_bottom
-    ))
-    lo = profile.min_font_point_size
-    hi = profile.base_point_size
-    best = lo
-    while lo <= hi:
-        mid = (lo + hi) // 2
-        try:
-            if _doc_for_fit(slide, profile, mid, body_w).size().height() <= body_h:
-                best = mid
-                lo = mid + 1
-            else:
-                hi = mid - 1
-        except Exception:
-            hi = mid - 1
-    return max(best, profile.min_font_point_size)
 
 
 def _to_url(path: Optional[str]) -> str:
@@ -136,6 +45,31 @@ def _to_url(path: Optional[str]) -> str:
     return QUrl.fromLocalFile(str(p)).toString()
 
 
+def _fit_via_layout_engine(slide: ManualSlide, profile: PresentationProfile) -> tuple[int, bool, str]:
+    """Return (fitted_pt, fits, warning) from LayoutEngine.
+
+    Identical fitting path to the QWidget renderer. On any exception,
+    fall back to base_point_size and mark as fitting (so QML renders
+    something rather than blank).
+    """
+    try:
+        result = LayoutEngine(profile).calculate(
+            slide.body or "",
+            REFERENCE_SIZE,
+            tuple(slide.blocks or ()),
+        )
+        pt = result.font.pointSize()
+        if pt <= 0:
+            pt = int(round(result.font.pointSizeF()))
+        if pt <= 0:
+            pt = profile.base_point_size
+        fits = bool(getattr(result, "fits", True))
+        warning = str(getattr(result, "warning", "") or "")
+        return pt, fits, warning
+    except Exception:
+        return max(profile.base_point_size, profile.min_font_point_size), True, ""
+
+
 class QmlSlideAdapter(QObject):
     changed = Signal()
     cleared = Signal()
@@ -145,6 +79,9 @@ class QmlSlideAdapter(QObject):
         self._slide: Optional[ManualSlide] = None
         self._profile: Optional[PresentationProfile] = None
         self._effective_pt: int = 48
+        self._fits: bool = True
+        self._warning: str = ""
+        self._show_diagnostics: bool = True
         self._paragraphs: list[dict] = []
 
     # -- Slots ---------------------------------------------------------
@@ -157,7 +94,9 @@ class QmlSlideAdapter(QObject):
             profile if isinstance(profile, PresentationProfile)
             else PresentationProfile(name="default")
         )
-        self._effective_pt = _fitted_point_size(slide, self._profile)
+        self._effective_pt, self._fits, self._warning = _fit_via_layout_engine(
+            slide, self._profile
+        )
         self._paragraphs = self._build_paragraphs()
         self.changed.emit()
 
@@ -165,17 +104,16 @@ class QmlSlideAdapter(QObject):
     def clear(self) -> None:
         self._slide = None
         self._profile = None
+        self._effective_pt = 48
+        self._fits = True
+        self._warning = ""
         self._paragraphs = []
         self.cleared.emit()
 
-    @Slot(int, int)
-    def recalculateFit(self, _w: int, _h: int) -> None:
-        """Recalculate the fitted point size (reserved for per-size fitting)."""
-        if self._slide is None or self._profile is None:
-            return
-        new_pt = _fitted_point_size(self._slide, self._profile)
-        if new_pt != self._effective_pt:
-            self._effective_pt = new_pt
+    @Slot(bool)
+    def setShowDiagnostics(self, enabled: bool) -> None:
+        if self._show_diagnostics != enabled:
+            self._show_diagnostics = enabled
             self.changed.emit()
 
     # -- Slide properties ---------------------------------------------
@@ -222,7 +160,8 @@ class QmlSlideAdapter(QObject):
 
     @Property(float, notify=changed)
     def effectivePixelSize(self) -> float:
-        # Point size (96-DPI reference) → pixels
+        # Fit is in points (matches QWidget renderer). Convert to pixels
+        # at 96 DPI, then QML applies scaleFactor to the window size.
         return self._effective_pt * 4.0 / 3.0
 
     @Property(int, notify=changed)
@@ -264,6 +203,10 @@ class QmlSlideAdapter(QObject):
     def accentColor(self) -> str:
         return self._profile.accent_color if self._profile else "#d8c48a"
 
+    @Property(str, notify=changed)
+    def imageFit(self) -> str:
+        return self._profile.image_fit if self._profile else "contain"
+
     @Property(float, notify=changed)
     def bodyXFraction(self) -> float:
         return self._profile.body_x_fraction if self._profile else 0.0
@@ -304,12 +247,38 @@ class QmlSlideAdapter(QObject):
     def breakLongWords(self) -> bool:
         return self._profile.break_long_words if self._profile else False
 
+    # -- Diagnostics --------------------------------------------------
+    @Property(bool, notify=changed)
+    def fits(self) -> bool:
+        return self._fits
+
+    @Property(str, notify=changed)
+    def warning(self) -> str:
+        return self._warning
+
+    @Property(bool, notify=changed)
+    def showDiagnostics(self) -> bool:
+        return self._show_diagnostics
+
     # -- Internal ------------------------------------------------------
     def _build_paragraphs(self) -> list[dict]:
+        """Split body into paragraphs with stanza/paragraph spacing above each.
+
+        The kind attribution mirrors the LayoutEngine contract: it receives
+        `slide.blocks` and uses each block's `kind` to decide spacing, so the
+        adapter exposes the same decision to QML.
+        """
         if self._slide is None or self._profile is None:
             return []
         raw = (self._slide.body or "").split("\n\n")
-        kinds = _block_kinds(self._slide, raw)
+        kinds: list[str] = []
+        for block in (self._slide.blocks or ()):
+            k = getattr(block, "kind", "paragraph")
+            kinds.append("stanza" if k == "stanza" else
+                         "heading" if k == "heading" else "paragraph")
+        while len(kinds) < len(raw):
+            kinds.append("paragraph")
+
         out: list[dict] = []
         first = True
         for idx, text in enumerate(raw):

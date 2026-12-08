@@ -5,13 +5,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="bd95f825-b8d0-4ca7-b53f-1c45ec10a2a0" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/content/draft_commands.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/session.py" beforeDir="false" afterPath="$PROJECT_DIR$/content/session.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/content/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/content/models.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/content_library/drafts/draft-65c0277b0ad74949942faf208faa91e9.json" beforeDir="false" afterPath="$PROJECT_DIR$/content_library/drafts/draft-65c0277b0ad74949942faf208faa91e9.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content_library/drafts/draft-d9eb046f689c4873ac5dbec8de52c051.json" beforeDir="false" afterPath="$PROJECT_DIR$/content_library/drafts/draft-d9eb046f689c4873ac5dbec8de52c051.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content_library/global_presentation_profile.json" beforeDir="false" afterPath="$PROJECT_DIR$/content_library/global_presentation_profile.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ui/draft_commands.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/qml/SlideView.qml" beforeDir="false" afterPath="$PROJECT_DIR$/presentation/qml/SlideView.qml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/qml_adapter.py" beforeDir="false" afterPath="$PROJECT_DIR$/presentation/qml_adapter.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/qml_preview_window.py" beforeDir="false" afterPath="$PROJECT_DIR$/presentation/qml_preview_window.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/qml_renderer/prototype.py" beforeDir="false" afterPath="$PROJECT_DIR$/prototypes/qml_renderer/prototype.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ui/operator_window.py" beforeDir="false" afterPath="$PROJECT_DIR$/ui/operator_window.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />

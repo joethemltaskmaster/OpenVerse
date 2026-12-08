@@ -22,9 +22,9 @@ class QmlPreviewWindow(QQuickWidget):
     def __init__(self, parent=None):
         super().__init__(parent)
         self._adapter = QmlSlideAdapter(self)
+        self._adapter.setShowDiagnostics(True)  # preview shows the overflow badge
         self.setResizeMode(QQuickWidget.SizeRootObjectToView)
         self.setMinimumSize(320, 180)
-        # Adapter must be registered BEFORE setSource for QML bindings
         self.rootContext().setContextProperty("slideAdapter", self._adapter)
         self.setSource(QUrl.fromLocalFile(str(_QML_DIR / "SlideView.qml")))
 

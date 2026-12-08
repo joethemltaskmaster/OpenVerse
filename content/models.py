@@ -195,7 +195,7 @@ class PresentationProfile:
     # Body region on the reference canvas, as fractions of width/height.
     # Keeping the defaults at the full canvas preserves old margin behaviour.
     body_x_fraction: float = 0.0
-    body_y_fraction: float = 0.0
+    body_y_fraction: float = 0.03
     body_width_fraction: float = 1.0
     body_height_fraction: float = 1.0
 
