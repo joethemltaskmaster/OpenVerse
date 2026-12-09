@@ -6,7 +6,7 @@ import json
 from typing import Optional
 
 from PySide6.QtCore import QRectF, Qt, QPointF
-from PySide6.QtGui import QColor, QPainter, QPixmap
+from PySide6.QtGui import QColor, QFont, QPainter, QPixmap
 
 from content.models import ManualSlide, PresentationProfile
 from .layout_engine import LayoutEngine, LayoutResult
@@ -35,31 +35,15 @@ class SlideRenderer:
             },
             "size": target_size,
         }
-        digest = hashlib.sha256(json.dumps(payload, sort_keys=True, default=str).encode("utf-8")).hexdigest()
+        digest = hashlib.sha256(
+            json.dumps(payload, sort_keys=True, default=str).encode("utf-8")
+        ).hexdigest()
         return (digest,)
 
     def render_slide(self, slide: ManualSlide, profile: PresentationProfile,
                      target_size: Optional[tuple[int, int]] = None) -> QPixmap:
         pixmap, result = self.render_slide_with_diagnostics(slide, profile, target_size)
         self.last_layout_result = result
-        return pixmap
-
-    def render_background(
-            self,
-            profile: PresentationProfile,
-            target_size: Optional[tuple[int, int]] = None,
-    ) -> QPixmap:
-        """Render just the background layer: colour + wallpaper + overlay.
-
-        No slide content. Used to display the wallpaper independently of any
-        presentation content.
-        """
-        target_size = target_size or REFERENCE_SIZE
-        if len(target_size) != 2 or min(target_size) <= 0:
-            raise ValueError("target_size must contain positive width and height")
-        pixmap = QPixmap(*target_size)
-        pixmap.fill(QColor(profile.background_color))
-        self._paint_background(pixmap, profile)
         return pixmap
 
     def render_slide_with_diagnostics(self, slide: ManualSlide,
@@ -80,10 +64,19 @@ class SlideRenderer:
         if slide.kind in {"image", "pdf_page"} and slide.image_path:
             self._paint_image(pixmap, slide.image_path, profile.image_fit)
         else:
+            title = (slide.title or "").strip()
+            title_h = 0
+            if title:
+                title_pt = max(24, int(profile.base_point_size * 0.55))
+                title_h = int(title_pt * 1.6)
+            body_target = (target_size[0], target_size[1] - title_h)
             result = LayoutEngine(profile).calculate(
-                slide.body, target_size, tuple(slide.blocks or ())
+                slide.body, body_target, tuple(slide.blocks or ())
             )
-            self._paint_layout(pixmap, profile, result)
+            self._paint_layout(
+                pixmap, profile, result,
+                title=title, title_h=title_h,
+            )
         self._cache[key] = (pixmap, result)
         self._cache_order.append(key)
         while len(self._cache_order) > self._cache_limit:
@@ -91,6 +84,19 @@ class SlideRenderer:
             self._cache.pop(oldest, None)
         self.last_layout_result = result
         return pixmap, result
+
+    def render_background(
+        self,
+        profile: PresentationProfile,
+        target_size: Optional[tuple[int, int]] = None,
+    ) -> QPixmap:
+        target_size = target_size or REFERENCE_SIZE
+        if len(target_size) != 2 or min(target_size) <= 0:
+            raise ValueError("target_size must contain positive width and height")
+        pixmap = QPixmap(*target_size)
+        pixmap.fill(QColor(profile.background_color))
+        self._paint_background(pixmap, profile)
+        return pixmap
 
     @staticmethod
     def _paint_background(pixmap: QPixmap, profile: PresentationProfile) -> None:
@@ -147,18 +153,36 @@ class SlideRenderer:
 
     @staticmethod
     def _paint_layout(pixmap: QPixmap, profile: PresentationProfile,
-                      result: LayoutResult) -> None:
+                      result: LayoutResult, title: str = "",
+                      title_h: int = 0) -> None:
         painter = QPainter(pixmap)
         painter.setRenderHint(QPainter.RenderHint.Antialiasing, True)
         painter.setRenderHint(QPainter.RenderHint.TextAntialiasing, True)
+
+        if title and title_h > 0:
+            title_pt = max(24, int(profile.base_point_size * 0.55))
+            title_font = QFont(profile.font_family, title_pt)
+            title_font.setWeight(QFont.Weight(profile.weight))
+            painter.setFont(title_font)
+            painter.setPen(QColor(profile.accent_color))
+            title_rect = QRectF(
+                profile.margin_left,
+                0,
+                pixmap.width() - profile.margin_left - profile.margin_right,
+                title_h,
+            )
+            painter.drawText(
+                title_rect,
+                Qt.AlignmentFlag.AlignHCenter | Qt.AlignmentFlag.AlignVCenter,
+                title,
+            )
+
         painter.setFont(result.font)
         painter.setPen(QColor(profile.foreground_color))
-        # Do not clip to the body rectangle: if fitting is impossible at the
-        # configured minimum, keep drawing all lines and expose diagnostics to
-        # Preview so overflow is visible to the operator instead of truncating.
         for line in result.lines:
-            painter.drawText(QPointF(line.x, line.baseline), line.text)
+            painter.drawText(QPointF(line.x, line.baseline + title_h), line.text)
         painter.end()
+
 
 _shared_renderer: Optional[SlideRenderer] = None
 

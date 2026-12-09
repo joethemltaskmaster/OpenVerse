@@ -313,7 +313,31 @@ class OperatorWindow(QWidget):
     # =========================================================
 
     def _build_display_panel(self, title: str, widget: QWidget) -> QGroupBox:
+        """Build a titled display panel.
+
+        The panel whose title contains "LIVE" gets a red border and red bold
+        title so the operator can immediately distinguish the live audience
+        output from the draft preview. The Preview panel keeps its default
+        styling.
+        """
         panel = QGroupBox(title)
+        if "LIVE" in title.upper():
+            panel.setStyleSheet(
+                "QGroupBox {"
+                "  border: 2px solid #a04444;"
+                "  border-radius: 6px;"
+                "  margin-top: 10px;"
+                "  padding-top: 4px;"
+                "}"
+                "QGroupBox::title {"
+                "  subcontrol-origin: margin;"
+                "  subcontrol-position: top left;"
+                "  left: 10px;"
+                "  padding: 0 6px;"
+                "  color: #ff6b6b;"
+                "  font-weight: bold;"
+                "}"
+            )
         layout = QVBoxLayout(panel)
         layout.setContentsMargins(2, 2, 2, 2)
         layout.addWidget(widget)

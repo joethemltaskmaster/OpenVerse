@@ -167,22 +167,38 @@ class AudienceWindow(QWidget):
             Qt.TransformationMode.SmoothTransformation,
         ))
 
-    def show_slide(
-        self,
-        slide: ManualSlide,
-        profile: PresentationProfile | None = None,
-    ) -> None:
+    def show_slide(self, slide: ManualSlide,
+                   profile: PresentationProfile | None = None) -> None:
         self._current_slide = slide
-        self._current_event = None
         if profile is not None:
             self._current_profile = profile
-        self._set_background(self._current_profile.background_color)
-        self._reference_label.setText(slide.title or "")
-        self._reference_label.setStyleSheet(
-            f"color: {self._current_profile.accent_color};"
-            "background: transparent; border: 0;"
-        )
-        self._render_current_content()
+        prof = self._current_profile
+
+        self.setStyleSheet(f"background-color: {prof.background_color};")
+
+        if slide.kind in ("image", "pdf_page") and slide.image_path:
+            # Image slides: pixmap is just the image; title stays in the label
+            self._reference_label.setText(slide.title or "")
+            self._reference_label.setStyleSheet(
+                f"color: {prof.accent_color}; letter-spacing: 6px;"
+                "background: transparent;"
+            )
+            self._render_image_slide(slide, prof)
+        else:
+            # Text slides: title is drawn into the pixmap; keep label empty
+            self._reference_label.setText("")
+            self._render_text_slide(slide, prof)
+
+    def _render_text_slide(self, slide: ManualSlide,
+                           prof: PresentationProfile) -> None:
+        self._body.setText("")
+        renderer = get_shared_renderer()
+        frame = renderer.render_slide(slide, prof, REFERENCE_SIZE)
+        self._body.setPixmap(frame.scaled(
+            self._body.size(),
+            Qt.AspectRatioMode.KeepAspectRatio,
+            Qt.TransformationMode.SmoothTransformation,
+        ))
         self._fade_in()
 
     def clear(self) -> None:

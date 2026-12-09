@@ -20,6 +20,10 @@ from PySide6.QtCore import Property, QObject, QUrl, Signal, Slot
 from content.models import ManualSlide, PresentationProfile
 from presentation.layout_engine import LayoutEngine
 
+import base64
+from PySide6.QtCore import QBuffer, QByteArray, QIODevice
+from PySide6.QtGui import QPixmap
+
 
 REFERENCE_WIDTH = 1920
 REFERENCE_HEIGHT = 1080
@@ -83,6 +87,7 @@ class QmlSlideAdapter(QObject):
         self._warning: str = ""
         self._show_diagnostics: bool = True
         self._paragraphs: list[dict] = []
+        self._pixmap: Optional[QPixmap] = None
 
     # -- Slots ---------------------------------------------------------
     @Slot(object, object)
@@ -100,8 +105,16 @@ class QmlSlideAdapter(QObject):
         self._paragraphs = self._build_paragraphs()
         self.changed.emit()
 
-    @Slot()
-    def clear(self) -> None:
+    # New method — place after update():
+    def update_from_pixmap(self, pixmap: QPixmap) -> None:
+        """Display a pre-rendered pixmap (from SlideRenderer).
+
+        Used by the pixmap bridge so QML renders the exact same composition
+        as the QWidget Preview and Live Monitor. Clears the text-based
+        properties since the pixmap contains everything (background, wallpaper,
+        title, body).
+        """
+        self._pixmap = pixmap if (pixmap is not None and not pixmap.isNull()) else None
         self._slide = None
         self._profile = None
         self._effective_pt = 48
@@ -109,17 +122,24 @@ class QmlSlideAdapter(QObject):
         self._warning = ""
         self._paragraphs = []
         self.changed.emit()
+
+    @Slot()
+    def clear(self) -> None:
+        self._slide = None
+        self._profile = None
+        self._pixmap = None
+        self._effective_pt = 48
+        self._fits = True
+        self._warning = ""
+        self._paragraphs = []
+        self.changed.emit()
         self.cleared.emit()
 
+    # Replace update_background() — add self._pixmap = None:
     @Slot(object)
     def update_background(self, profile) -> None:
-        """Display the wallpaper/background without slide content.
-
-        The profile is preserved so backgroundColor / backgroundImage / overlay
-        properties continue to resolve, and QML renders the wallpaper behind
-        the (hidden) body region.
-        """
         self._slide = None
+        self._pixmap = None
         self._profile = (
             profile if isinstance(profile, PresentationProfile)
             else PresentationProfile(name="default")
@@ -136,13 +156,25 @@ class QmlSlideAdapter(QObject):
             self._show_diagnostics = enabled
             self.changed.emit()
 
+    # Add new property, near other slide properties:
+    @Property(str, notify=changed)
+    def slideImage(self) -> str:
+        """Base64 data URL of the pre-rendered pixmap (empty if none)."""
+        if self._pixmap is None or self._pixmap.isNull():
+            return ""
+        ba = QByteArray()
+        buf = QBuffer(ba)
+        buf.open(QIODevice.OpenModeFlag.WriteOnly)
+        self._pixmap.save(buf, "PNG")
+        buf.close()
+        b64 = base64.b64encode(bytes(ba)).decode("ascii")
+        return f"data:image/png;base64,{b64}"
+
     # -- Slide properties ---------------------------------------------
     @Property(bool, notify=changed)
     def hasSlide(self) -> bool:
-        return self._slide is not None
-    @Property(bool, notify=changed)
-    def hasBackground(self) -> bool:
-        return bool(self._profile and self._profile.background_image)
+        return self._slide is not None or self._pixmap is not None
+
     @Property(str, notify=changed)
     def title(self) -> str:
         return self._slide.title if self._slide else ""
@@ -182,8 +214,6 @@ class QmlSlideAdapter(QObject):
 
     @Property(float, notify=changed)
     def effectivePixelSize(self) -> float:
-        # Fit is in points (matches QWidget renderer). Convert to pixels
-        # at 96 DPI, then QML applies scaleFactor to the window size.
         return self._effective_pt * 4.0 / 3.0
 
     @Property(int, notify=changed)
@@ -282,13 +312,17 @@ class QmlSlideAdapter(QObject):
     def showDiagnostics(self) -> bool:
         return self._show_diagnostics
 
+    @Property(bool, notify=changed)
+    def hasBackground(self) -> bool:
+        return bool(self._profile and self._profile.background_image)
+
     # -- Internal ------------------------------------------------------
     def _build_paragraphs(self) -> list[dict]:
         """Split body into paragraphs with stanza/paragraph spacing above each.
 
         The kind attribution mirrors the LayoutEngine contract: it receives
-        `slide.blocks` and uses each block's `kind` to decide spacing, so the
-        adapter exposes the same decision to QML.
+        `slide.blocks` and uses each block's `kind` to decide spacing, so
+        the adapter exposes the same decision to QML.
         """
         if self._slide is None or self._profile is None:
             return []
@@ -296,8 +330,11 @@ class QmlSlideAdapter(QObject):
         kinds: list[str] = []
         for block in (self._slide.blocks or ()):
             k = getattr(block, "kind", "paragraph")
-            kinds.append("stanza" if k == "stanza" else
-                         "heading" if k == "heading" else "paragraph")
+            kinds.append(
+                "stanza" if k == "stanza"
+                else "heading" if k == "heading"
+                else "paragraph"
+            )
         while len(kinds) < len(raw):
             kinds.append("paragraph")
 

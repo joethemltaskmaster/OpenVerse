@@ -113,15 +113,20 @@ class QmlAudienceWindow(QQuickView):
             super().keyPressEvent(event)
 
     def show_slide(
-        self,
-        slide: ManualSlide,
-        profile: Optional[PresentationProfile] = None,
+            self,
+            slide: ManualSlide,
+            profile: Optional[PresentationProfile] = None,
     ) -> None:
         self._current_slide = slide
         self._current_event = None
         if profile is not None:
             self._current_profile = profile
-        self._adapter.update(slide, self._current_profile)
+
+        from presentation.slide_renderer import get_shared_renderer, REFERENCE_SIZE
+        pixmap = get_shared_renderer().render_slide(
+            slide, self._current_profile, REFERENCE_SIZE
+        )
+        self._adapter.update_from_pixmap(pixmap)
 
     def show_background(self, profile: PresentationProfile) -> None:
         self._current_slide = None

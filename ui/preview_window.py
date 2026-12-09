@@ -49,9 +49,18 @@ class PreviewWindow(QWidget):
         self._current_slide = slide
         self._current_profile = profile
         self.setStyleSheet(f"background-color: {profile.background_color};")
-        self._reference.setText(
-            f"Slide {slide.slide_number} of {slide.total_slides} — {slide.title}"
-        )
+
+        # Title for text slides is inside the pixmap; show only the counter.
+        # Image/pdf slides keep the title in the reference label.
+        if slide.kind == "text":
+            self._reference.setText(
+                f"Slide {slide.slide_number} of {slide.total_slides}"
+            )
+        else:
+            self._reference.setText(
+                f"Slide {slide.slide_number} of {slide.total_slides}"
+                + (f" — {slide.title}" if slide.title else "")
+            )
         self._reference.setStyleSheet(
             f"background-color: {profile.background_color};"
             f"color: {profile.accent_color}; padding: 6px;")

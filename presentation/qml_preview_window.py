@@ -34,8 +34,11 @@ class QmlPreviewWindow(QQuickWidget):
         self.rootContext().setContextProperty("slideAdapter", self._adapter)
         self.setSource(QUrl.fromLocalFile(str(_QML_DIR / "SlideView.qml")))
 
-    def show_preview(self, slide: ManualSlide, profile: PresentationProfile) -> None:
-        self._adapter.update(slide, profile)
+    def show_preview(self, slide: ManualSlide,
+                     profile: PresentationProfile) -> None:
+        from presentation.slide_renderer import get_shared_renderer, REFERENCE_SIZE
+        pixmap = get_shared_renderer().render_slide(slide, profile, REFERENCE_SIZE)
+        self._adapter.update_from_pixmap(pixmap)
 
     def clear_preview(self) -> None:
         self._adapter.clear()
