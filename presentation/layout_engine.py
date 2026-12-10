@@ -223,6 +223,7 @@ class LayoutEngine:
             y = content_rect.y() + (content_rect.height() - content_height) / 2.0
         y = max(content_rect.y(), y)
 
+        print("ALIGN:", repr(self.profile.alignment), "VALIGN:", repr(self.profile.vertical_alignment))
         laid: list[LayoutLine] = []
         line_y = y
         for item in raw_lines:

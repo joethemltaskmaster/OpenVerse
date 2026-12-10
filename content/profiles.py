@@ -9,10 +9,10 @@ def builtin_profiles() -> dict[str, PresentationProfile]:
         PresentationProfile(name="Default"),
         PresentationProfile(name="Hymn", font_family="Georgia", base_point_size=58,
                             line_leading=1.0, stanza_spacing=24,
-                            vertical_alignment="middle"),
+                            vertical_alignment="top"),
         PresentationProfile(name="Bible", font_family="Georgia", base_point_size=54,
                             line_leading=1.0, paragraph_spacing=18,
-                            vertical_alignment="middle"),
+                            vertical_alignment="top"),
         PresentationProfile(name="Image", background_color="#000000",
                             image_fit="contain"),
     ]

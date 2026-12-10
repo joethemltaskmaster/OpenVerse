@@ -4,7 +4,21 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="bd95f825-b8d0-4ca7-b53f-1c45ec10a2a0" name="Changes" comment="" />
+    <list default="true" id="bd95f825-b8d0-4ca7-b53f-1c45ec10a2a0" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/content/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/content/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/content/profiles.py" beforeDir="false" afterPath="$PROJECT_DIR$/content/profiles.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/content_library/drafts/draft-65c0277b0ad74949942faf208faa91e9.json" beforeDir="false" afterPath="$PROJECT_DIR$/content_library/drafts/draft-65c0277b0ad74949942faf208faa91e9.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/layout_engine.py" beforeDir="false" afterPath="$PROJECT_DIR$/presentation/layout_engine.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/qml/SlideView.qml" beforeDir="false" afterPath="$PROJECT_DIR$/presentation/qml/SlideView.qml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/qml_adapter.py" beforeDir="false" afterPath="$PROJECT_DIR$/presentation/qml_adapter.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/qml_audience.py" beforeDir="false" afterPath="$PROJECT_DIR$/presentation/qml_audience.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/slide_renderer.py" beforeDir="false" afterPath="$PROJECT_DIR$/presentation/slide_renderer.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/transcription.py" beforeDir="false" afterPath="$PROJECT_DIR$/transcription_file.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ui/detection_worker.py" beforeDir="false" afterPath="$PROJECT_DIR$/ui/detection_worker.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ui/operator_window.py" beforeDir="false" afterPath="$PROJECT_DIR$/ui/operator_window.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -41,6 +55,7 @@
 }</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Joseph\Desktop\OpenVerse\tests" />
       <recent name="C:\Users\Joseph\Desktop\OpenVerse\content" />
     </key>
   </component>

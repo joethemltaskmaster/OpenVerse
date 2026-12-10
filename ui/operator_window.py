@@ -262,17 +262,19 @@ class OperatorWindow(QWidget):
     # =========================================================
 
     def _on_draft_state_changed(self, state: DraftState) -> None:
+        from PySide6.QtCore import QTimer
+
         prev_draft = self._last_state.draft if self._last_state else None
         self._last_state = state
         draft = state.draft
 
         draft_changed = (
-            draft is not prev_draft
-            or (
-                draft is not None
-                and prev_draft is not None
-                and draft.revision != prev_draft.revision
-            )
+                draft is not prev_draft
+                or (
+                        draft is not None
+                        and prev_draft is not None
+                        and draft.revision != prev_draft.revision
+                )
         )
 
         if draft is not None:
@@ -286,10 +288,11 @@ class OperatorWindow(QWidget):
             self._pending_preferred_slide_index = None
             self._render_draft_tree(preferred_slide_index=preferred)
 
+        # Button enablement
         self._clear_draft_btn.setEnabled(state.has_slides)
         has_actionable_selection = (
-            not state.selection.is_empty()
-            or bool(self._draft_tree.selectedItems())
+                not state.selection.is_empty()
+                or bool(self._draft_tree.selectedItems())
         )
         self._remove_selected_btn.setEnabled(has_actionable_selection)
         self._approve_draft_btn.setEnabled(state.has_slides)
@@ -304,9 +307,40 @@ class OperatorWindow(QWidget):
             else:
                 self.preview_widget.clear_preview()
         else:
+            # FIX: Defer the preview emission to the next event loop turn.
+            # The tree rebuild above may not have fully populated/expanded
+            # song rows yet. Deferring gives Qt time to settle before we
+            # ask the preview to display a slide.
             idx = self.current_draft_slide_index()
-            if idx is not None:
-                self.request_preview_slide.emit(idx)
+            if idx is None:
+                idx = 0
+            self._defer_preview_emit(idx)
+
+            print(f"[DIAG-STATE] has_slides={state.has_slides}, "
+                  f"content_id={state.draft.content_id if state.draft else None}, "
+                  f"tree_idx={self.current_draft_slide_index()}, "
+                  f"preview_slide={getattr(self.preview_widget, '_current_slide', None) and getattr(self.preview_widget._current_slide, 'slide_id', None)}")
+
+    def _defer_preview_emit(self, idx: int) -> None:
+        """Emit request_preview_slide after the event loop has processed the
+        pending tree rebuild. Ensures the tree's currentItem and the underlying
+        draft are consistent by the time main.handle_preview_slide runs."""
+        from PySide6.QtCore import QTimer
+
+        def _emit():
+            # Verify the draft still has this index before emitting — the
+            # draft may have changed again while we were queued.
+            draft = self._controller.state.draft
+            if draft is None or not (0 <= idx < len(draft.slides)):
+                if draft is not None and draft.slides:
+                    idx_now = 0
+                else:
+                    return
+            else:
+                idx_now = idx
+            self.request_preview_slide.emit(idx_now)
+
+        QTimer.singleShot(0, _emit)
 
     # =========================================================
     # PANEL BUILDERS
@@ -1193,15 +1227,32 @@ class OperatorWindow(QWidget):
             self.request_preview_slide.emit(int(index))
 
     def _load_songbook_into_draft(
-        self, songbook, *, focus_song_id: str | None = None
+            self, songbook, *, focus_song_id: str | None = None
     ) -> None:
+        target_id = f"songbook:{songbook.id}"
+        current_draft = self._controller.state.draft
+
+        # If a draft from a *different* source is currently open, save and
+        # clear it before switching songbooks. Without this, the previous
+        # draft persists and the cross-source guard in
+        # _add_selected_songbook_content refuses every subsequent add —
+        # leaving the Preview stuck on the old songbook's slides.
+        if current_draft is not None and current_draft.content_id != target_id:
+            self.request_save_draft.emit()
+            self._controller.set_draft(None, reset_history=True)
+            # Explicitly reset the preview so any stale rendered frame is
+            # discarded immediately, not after the next state_changed.
+            self.preview_widget.clear_preview()
+
         if (
-            self._loaded_songbook is None
-            or self._loaded_songbook.id != songbook.id
+                self._loaded_songbook is None
+                or self._loaded_songbook.id != songbook.id
         ):
             self._expanded_song_ids.clear()
             self._expanded_section_ids.clear()
+
         self._loaded_songbook = songbook
+        print(f"[DIAG-LOAD] loaded={songbook.id}, old_draft={self._controller.state.draft}")
         self._render_draft_tree(focus_song_id=focus_song_id)
         self.set_status(
             f"Loaded '{songbook.title}'. Expand a song to view its sections. "
@@ -1400,6 +1451,9 @@ class OperatorWindow(QWidget):
         )
 
         self._pending_preferred_slide_index = target_idx
+
+        print(f"[DIAG-ADD] new_draft={draft.content_id}, slides={len(draft.slides)}, "
+              f"existing={self._controller.state.draft}")
 
         self._controller.set_draft(
             draft,

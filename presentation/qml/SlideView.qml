@@ -10,10 +10,14 @@ Item {
     readonly property real scaleFactor: Math.min(width / 1920.0, height / 1080.0)
     readonly property bool showPixmap: adapter !== null && adapter.slideImage !== ""
 
-    // Pixmap bridge — full pre-rendered composition (background + wallpaper
-    // + title + body). Used for every slide that originates from a
-    // ManualSlide, so QML renders exactly what SlideRenderer produced for
-    // the Preview and Live Monitor.
+    // FIX: Permanent background layer to prevent white artifacts
+    Rectangle {
+        anchors.fill: parent
+        color: adapter ? adapter.backgroundColor : "#0b0d10"
+        z: -1
+    }
+
+    // Pixmap bridge
     Image {
         anchors.fill: parent
         visible: root.showPixmap
@@ -24,14 +28,7 @@ Item {
         cache: false
     }
 
-    // Background-only path — visible when no pixmap (wallpaper-only state
-    // or empty)
-    Rectangle {
-        anchors.fill: parent
-        visible: !root.showPixmap
-        color: adapter ? adapter.backgroundColor : "#0b0d10"
-    }
-
+    // Background-only path (wallpaper)
     Image {
         anchors.fill: parent
         visible: !root.showPixmap && adapter && adapter.backgroundImage !== ""
@@ -54,6 +51,8 @@ Item {
         color: "#000000"
         opacity: adapter ? adapter.backgroundOverlayOpacity : 0.0
     }
+
+    // ... (Keep the rest of the file: Placeholder, Overflow warning, Fade-in connections) ...
 
     // Placeholder — only visible when there is no pixmap, no wallpaper,
     // and diagnostics are enabled (preview). Projector suppresses it.

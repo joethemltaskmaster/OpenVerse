@@ -66,6 +66,9 @@ class QmlAudienceWindow(QQuickView):
     def __init__(self, parent=None):
         super().__init__(parent)
 
+        from PySide6.QtGui import QColor
+        self.setColor(QColor("#0b0d10"))
+
         self._adapter = QmlSlideAdapter(self)
         # Projector: no overflow banner (the audience must not see
         # diagnostics). The preview host sets this to True.

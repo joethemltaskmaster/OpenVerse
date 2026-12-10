@@ -191,9 +191,9 @@ class QmlSlideAdapter(QObject):
     def totalSlides(self) -> int:
         return self._slide.total_slides if self._slide else 0
 
-    @Property(str, notify=changed)
-    def kind(self) -> str:
-        return self._slide.kind if self._slide else "text"
+    # @Property(str, notify=changed)
+    # def kind(self) -> str:
+    #    return self._slide.kind if self._slide else "text"
 
     @Property(str, notify=changed)
     def imagePath(self) -> str:
@@ -222,7 +222,7 @@ class QmlSlideAdapter(QObject):
 
     @Property(str, notify=changed)
     def verticalAlignment(self) -> str:
-        return self._profile.vertical_alignment if self._profile else "middle"
+        return self._profile.vertical_alignment if self._profile else "top"
 
     @Property(float, notify=changed)
     def lineLeading(self) -> float:

@@ -170,7 +170,7 @@ class PresentationProfile:
     base_point_size: int = 48
     weight: int = 400
     alignment: str = "center"                 # left, center, right
-    vertical_alignment: str = "middle"       # top, middle, bottom
+    vertical_alignment: str = "top"       # top, middle, bottom
     line_leading: float = 1.0                 # normal leading by default
     paragraph_spacing: int = 12
     stanza_spacing: int = 24

@@ -449,22 +449,23 @@ def main() -> None:
     # -----------------------------------------------------------------
 
     def handle_preview_slide(index: int) -> None:
-
         draft = operator._draft
-
-        if draft is None or not (0 <= index < len(draft.slides)):
+        if draft is None:
             return
+        # If the requested index is stale (e.g. the draft shrank), fall back to 0
+        if not (0 <= index < len(draft.slides)):
+            if not draft.slides:
+                return
+            index = 0
 
         from content.models import ManualSlide
-
         draft_slide = draft.slides[index]
-
         source_meta = next(
             (
                 block.source_meta
                 for block in draft_slide.blocks
                 if isinstance(block.source_meta, dict)
-                and block.source_meta.get("song_title")
+                   and block.source_meta.get("song_title")
             ),
             {},
         )
@@ -481,19 +482,10 @@ def main() -> None:
             source_block_indices=draft_slide.source_block_indices,
             blocks=draft_slide.blocks,
         )
-
-        preview_profile = display_group.profile_for_manual(
-            draft.profile
-        )
-
-        operator.preview_widget.show_preview(
-            preview_slide,
-            preview_profile,
-        )
-
+        preview_profile = display_group.profile_for_manual(draft.profile)
+        operator.preview_widget.show_preview(preview_slide, preview_profile)
         operator.set_status(
-            f"Previewing slide {index + 1} of "
-            f"{len(draft.slides)} — not live."
+            f"Previewing slide {index + 1} of {len(draft.slides)} — not live."
         )
 
     operator.request_preview_slide.connect(handle_preview_slide)
@@ -814,32 +806,32 @@ def main() -> None:
     # SAVE DRAFT
     # -----------------------------------------------------------------
 
-    def save_draft() -> None:
+    # def save_draft() -> None:
 
-        draft = operator._draft
+        # draft = operator._draft
 
-        if draft is None:
-            operator.set_status("There is no draft to save.")
-            return
+        # if draft is None:
+        #     operator.set_status("There is no draft to save.")
+        #     return
 
-        try:
-            library.save_draft(draft)
+        # try:
+        #     library.save_draft(draft)
 
-            operator.set_status(
-                "Draft saved. "
-                + ("Approved." if draft.approved else "Not yet approved.")
-            )
+            # operator.set_status(
+            #     "Draft saved. "
+            #     + ("Approved." if draft.approved else "Not yet approved.")
+            # )
 
-        except Exception as exc:
-            log.exception("Draft save failed")
+        # except Exception as exc:
+        #     log.exception("Draft save failed")
 
-            QMessageBox.warning(
-                operator,
-                "Save failed",
-                str(exc),
-            )
+            # QMessageBox.warning(
+            #     operator,
+            #     "Save failed",
+            #     str(exc),
+            # )
 
-    operator.request_save_draft.connect(save_draft)
+    # operator.request_save_draft.connect(save_draft)
 
     operator.request_content_end.connect(coordinator.end_manual)
 

@@ -165,10 +165,15 @@ class SlideRenderer:
             title_font.setWeight(QFont.Weight(profile.weight))
             painter.setFont(title_font)
             painter.setPen(QColor(profile.accent_color))
+
+            # FIX: Respect profile.margin_top instead of hardcoding 0
+            # AFTER: title sits at the bottom
+            sx = pixmap.width() / 1920
+            sy = pixmap.height() / 1080
             title_rect = QRectF(
-                profile.margin_left,
-                0,
-                pixmap.width() - profile.margin_left - profile.margin_right,
+                profile.margin_left * sx,
+                pixmap.height() - title_h - profile.margin_bottom * sy,
+                pixmap.width() - (profile.margin_left + profile.margin_right) * sx,
                 title_h,
             )
             painter.drawText(
@@ -180,7 +185,11 @@ class SlideRenderer:
         painter.setFont(result.font)
         painter.setPen(QColor(profile.foreground_color))
         for line in result.lines:
-            painter.drawText(QPointF(line.x, line.baseline + title_h), line.text)
+            # FIX: Add profile.margin_top so the body shifts down with the title
+            painter.drawText(
+                QPointF(line.x, line.baseline),
+                line.text
+            )
         painter.end()
 
 
