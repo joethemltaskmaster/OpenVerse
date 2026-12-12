@@ -16,18 +16,20 @@ log = logging.getLogger(__name__)
 
 
 @dataclass
+@dataclass
 class SegmentMetric:
     segment_id: int
     audio_ms: int
     vad_ms: float
-    model_load_ms: float            # cold-start / reload time; 0 when already loaded
+    model_load_ms: float
     transcribe_ms: float
     detect_ms: float
     total_ms: float
-    rtf: float                      # transcribe_ms / audio_ms
+    rtf: float
     segment_count: int
     refs_found: int
-    mode: str = "unknown"           # "file" | "file_vad" | "mic" | "unknown"
+    mode: str = "unknown"        # "file" | "file_vad" | "mic" | "unknown"
+    backend: str = "unknown"     # "cpu" | "cuda" | "remote" | "unknown"
     timestamp: str = field(
         default_factory=lambda: datetime.now(timezone.utc).isoformat()
     )
@@ -39,15 +41,16 @@ class MetricsRecorder:
         self._count = 0
 
     def record(
-        self,
-        audio_ms: int,
-        vad_ms: float,
-        transcribe_ms: float,
-        detect_ms: float,
-        segment_count: int,
-        refs_found: int,
-        model_load_ms: float = 0.0,
-        mode: str = "unknown",
+            self,
+            audio_ms: int,
+            vad_ms: float,
+            transcribe_ms: float,
+            detect_ms: float,
+            segment_count: int,
+            refs_found: int,
+            model_load_ms: float = 0.0,
+            mode: str = "unknown",
+            backend: str = "unknown",
     ) -> SegmentMetric:
         self._count += 1
         total_ms = vad_ms + model_load_ms + transcribe_ms + detect_ms
@@ -85,6 +88,7 @@ class MetricsRecorder:
             return arr[idx]
 
         modes: dict[str, int] = {}
+        backends: dict[str, int] = {}
         for m in data:
             modes[m.mode] = modes.get(m.mode, 0) + 1
 

@@ -41,13 +41,11 @@ class DetectionWorker(QThread):
 
     def __init__(
             self,
-            transcribe_fn,
             detect_text_fn: Callable[[str], list],
             detect_segments_fn: Callable[[list], list],
             audio_source: Optional[str] = None,
             service=None,
             vad_config: Optional[VADConfig] = None,
-            chunk_seconds: int = 8,
             metrics: Optional[MetricsRecorder] = None,
             use_vad_for_files: bool = False,
     ):
@@ -234,6 +232,16 @@ class DetectionWorker(QThread):
 
         if refs:
             self.references_detected.emit(refs)
+
+        print("\n========== COMPLETE WHISPER TRANSCRIPT ==========")
+
+        for i, seg in enumerate(raw_segments, start=1):
+            print(
+                f"[{seg['start']:.2f}s - {seg['end']:.2f}s] "
+                f"{seg.get('text', '').strip()}"
+            )
+
+        print("=================================================\n")
 
     # ------------------------------------------------------------------
     # File mode — VAD-enabled

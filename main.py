@@ -1,13 +1,14 @@
-
 """OpenVerse application entry point — integrated operator/preview/projector workspace."""
 from __future__ import annotations
 
 import logging
+import os
 import sys
 from dataclasses import replace
 from datetime import datetime, timezone
 from pathlib import Path
-from PySide6.QtGui import QGuiApplication, QWindow
+from typing import Optional
+from PySide6.QtGui import QWindow
 
 from PySide6.QtCore import QObject, QThread, QTimer, Signal, Slot, Qt
 from PySide6.QtGui import QGuiApplication
@@ -24,7 +25,6 @@ from ui.operator_window import OperatorWindow
 from ui.audience_window import AudienceWindow
 from ui.detection_worker import DetectionWorker
 from scripture_detector.detector import ScriptureDetector
-from transcription import transcribe_audio
 
 from content.upload_policy import validate_draft_upload, UnsupportedUploadError
 from content import ContentLibrary, ManualPresentationSession, import_content_file
@@ -896,71 +896,125 @@ def main() -> None:
     tick_timer.start()
 
     # -----------------------------------------------------------------
-    # 11. SCRIPTURE DETECTION
+    # 11. SCRIPTURE DETECTION / BACKEND RESOLUTION
     # -----------------------------------------------------------------
 
     detector = ScriptureDetector()
 
-    def transcribe(path: str):
+    # Resolve the transcription backend once. Imports are deliberately lazy:
+    # a missing ASR dependency must not prevent the presentation interface
+    # from starting.
+    try:
+        import ctranslate2
 
-        return transcribe_audio(
-            filename=path,
-            model_name="small",
-            mode="auto",
-            language="en",
+        from transcription import (
+            BackendUnavailable,
+            TranscriptionService,
+            resolve_backend,
+            set_service,
         )
 
-    detection_worker = DetectionWorker(
-        transcribe_fn=transcribe,
-        detect_text_fn=lambda text: detector.detect(text),
-        detect_segments_fn=lambda segments: detector.detect_segments(segments),
-        audio_source=AUDIO_SOURCE,
-    )
+        try:
+            _decision = resolve_backend(
+                os.environ,
+                ctranslate2.get_cuda_device_count,
+            )
+            log.info(
+                "Backend: %s/%s (%s) — %s",
+                _decision.device,
+                _decision.compute_type or "-",
+                _decision.source,
+                _decision.reason,
+            )
+        except BackendUnavailable as exc:
+            log.error("Backend resolution failed: %s", exc)
+            QMessageBox.warning(
+                operator,
+                "Transcription unavailable",
+                f"{exc}\n\nOpenVerse will run without automatic transcription this session.",
+            )
+            _decision = None
+    except Exception as exc:
+        # Optional ASR imports must not prevent the presentation interface
+        # from starting.
+        log.exception("Transcription backend imports failed")
+        QMessageBox.warning(
+            operator,
+            "Transcription unavailable",
+            f"{exc}\n\nOpenVerse will run without automatic transcription this session.",
+        )
+        _decision = None
 
-    def on_refs(refs) -> None:
+    transcription_service: Optional[TranscriptionService] = None
+    if _decision is not None:
+        try:
+            transcription_service = TranscriptionService(
+                _decision,
+                model_name="small",
+            )
+            set_service(transcription_service)
+        except Exception as exc:
+            log.exception("TranscriptionService construction failed")
+            QMessageBox.warning(
+                operator,
+                "Transcription disabled",
+                f"Transcription could not be initialised:\n{exc}",
+            )
+            transcription_service = None
 
-        events = presenter.expand(refs)
-        events = split_long_verses(
-            events,
-            words_per_minute=presenter.words_per_minute,
-            min_gap_seconds=presenter.min_gap_seconds,
-            max_words_per_event=55,
+    detection_worker = None
+
+    if transcription_service is not None:
+        detection_worker = DetectionWorker(
+            detect_text_fn=lambda text: detector.detect(text),
+            detect_segments_fn=lambda segments: detector.detect_segments(segments),
+            audio_source=AUDIO_SOURCE,
+            service=transcription_service,
         )
 
-        if operator.is_auto_run():
-            controller.append(events)
+        def on_refs(refs) -> None:
+            events = presenter.expand(refs)
+            events = split_long_verses(
+                events,
+                words_per_minute=presenter.words_per_minute,
+                min_gap_seconds=presenter.min_gap_seconds,
+                max_words_per_event=55,
+            )
 
-        else:
-            for event in events:
-                operator.enqueue(event)
+            if operator.is_auto_run():
+                controller.append(events)
+            else:
+                for event in events:
+                    operator.enqueue(event)
 
-    detection_worker.references_detected.connect(on_refs)
-
-    detection_worker.error.connect(
-        lambda message: operator.set_status(
-            f"Detection error: {message}"
+        detection_worker.references_detected.connect(on_refs)
+        detection_worker.error.connect(
+            lambda message: operator.set_status(
+                f"Detection error: {message}"
+            )
         )
-    )
+        detection_worker.stopped.connect(
+            lambda: operator.set_status("Detection stopped.")
+        )
 
-    detection_worker.stopped.connect(
-        lambda: operator.set_status("Detection stopped.")
-    )
-
-    detection_worker.start()
+        detection_worker.start()
+    else:
+        operator.set_status(
+            "Automatic transcription disabled (see startup message)."
+        )
 
     # -----------------------------------------------------------------
     # 12. CLEAN SHUTDOWN
     # -----------------------------------------------------------------
 
     def shutdown() -> None:
-
         tick_timer.stop()
 
-        detection_worker.stop()
-        detection_worker.wait(2000)
+        if detection_worker is not None:
+            detection_worker.stop()
+            detection_worker.wait(2000)
 
         for thread, _worker, _handler in list(import_jobs.values()):
-
             if thread.isRunning():
                 thread.quit()
                 thread.wait(2000)
@@ -972,3 +1026,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+

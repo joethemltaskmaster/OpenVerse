@@ -1,0 +1,2 @@
+segment_id,timestamp,mode,audio_ms,vad_ms,model_load_ms,transcribe_ms,detect_ms,total_ms,rtf,segment_count,refs_found
+1,2026-12-10T20:58:20.051635+00:00,file_vad,14938,4.6,10066.5,31515.1,2.1,41588.3,2.11,7,3

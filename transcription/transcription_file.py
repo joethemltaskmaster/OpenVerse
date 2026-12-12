@@ -22,7 +22,7 @@ from dotenv import load_dotenv
 import json
 import os
 
-load_dotenv(".env")
+load_dotenv("../.env")
 
 def _remote_config():
     url = os.environ.get("OPENVERSE_COLAB_URL", "").strip().rstrip("/")
