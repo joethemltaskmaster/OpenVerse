@@ -71,34 +71,42 @@ class SpeechAccumulator:
 
     Feed PCM frames via `feed()`. When a segment completes (based on
     VADConfig.silence_trigger_ms of trailing silence, or max_segment_ms
-    of total length), `on_segment` is called with the PCM bytes.
+    of total length), `on_segment` is called with the PCM bytes and
+    `on_segment_positioned` is called with (start_sample, pcm) where
+    start_sample is the offset of the segment's first sample in the
+    stream fed to this accumulator.
     """
 
     def __init__(
         self,
         config: Optional[VADConfig] = None,
         on_segment: Optional[Callable[[bytes], None]] = None,
+        on_segment_positioned: Optional[
+            Callable[[int, bytes], None]
+        ] = None,
     ):
         self._config = config or VADConfig()
         self._on_segment = on_segment
+        self._on_segment_positioned = on_segment_positioned
 
         self._vad = VoiceActivityDetector(self._config.aggressiveness)
 
         pre_roll_frames = self._config.pre_roll_ms // FRAME_MS
-        self._pre_roll: collections.deque[bytes] = collections.deque(
-            maxlen=pre_roll_frames
+        # Pre-roll holds (start_sample, frame) so we know the segment's
+        # absolute position in the stream when we prepend it.
+        self._pre_roll: collections.deque[tuple[int, bytes]] = (
+            collections.deque(maxlen=pre_roll_frames)
         )
 
         self._active: list[bytes] = []
         self._active_speech_bytes = 0
+        self._active_start_sample: int = 0
         self._silent_tail_frames = 0
         self._speech_started = False
 
-        # Reusable scratch buffers
+        self._processed_samples: int = 0   # samples in fully extracted frames
         self._frame_buffer = b""
 
-    # ------------------------------------------------------------------
-    # Public
     # ------------------------------------------------------------------
     def feed(self, chunk: bytes) -> None:
         """Feed arbitrary-length PCM. Internally buffers to frame size."""
@@ -114,18 +122,23 @@ class SpeechAccumulator:
             self._close_segment()
 
     # ------------------------------------------------------------------
-    # Internals
-    # ------------------------------------------------------------------
     def _process_frame(self, frame: bytes) -> None:
+        frame_start_sample = self._processed_samples
+        self._processed_samples += FRAME_SAMPLES
+
         speech = self._vad.is_speech(frame)
 
         if speech:
             if not self._speech_started:
-                # Prepend pre-roll for context
-                self._active = list(self._pre_roll)
+                if self._pre_roll:
+                    self._active = [f for _, f in self._pre_roll]
+                    self._active_start_sample = self._pre_roll[0][0]
+                else:
+                    self._active = []
+                    self._active_start_sample = frame_start_sample
+                self._pre_roll.clear()
                 self._active_speech_bytes = 0
                 self._speech_started = True
-                self._pre_roll.clear()
             self._active.append(frame)
             self._active_speech_bytes += FRAME_BYTES
             self._silent_tail_frames = 0
@@ -133,12 +146,14 @@ class SpeechAccumulator:
             if self._speech_started:
                 self._active.append(frame)
                 self._silent_tail_frames += 1
-                if self._silent_tail_frames * FRAME_MS >= self._config.silence_trigger_ms:
+                if (
+                    self._silent_tail_frames * FRAME_MS
+                    >= self._config.silence_trigger_ms
+                ):
                     self._close_segment()
             else:
-                self._pre_roll.append(frame)
+                self._pre_roll.append((frame_start_sample, frame))
 
-        # Force-close on overrun
         if self._speech_started:
             total_ms = len(self._active) * FRAME_MS
             if total_ms >= self._config.max_segment_ms:
@@ -146,7 +161,10 @@ class SpeechAccumulator:
 
     def _close_segment(self) -> None:
         audio = b"".join(self._active)
-        speech_ms = self._active_speech_bytes // (SAMPLE_RATE * 2 // 1000)
+        start_sample = self._active_start_sample
+        speech_ms = self._active_speech_bytes // (
+            SAMPLE_RATE * 2 // 1000
+        )
         self._active = []
         self._active_speech_bytes = 0
         self._silent_tail_frames = 0
@@ -159,11 +177,21 @@ class SpeechAccumulator:
             )
             return
 
-        log.debug("Closed speech segment: %dms total, %dms speech",
-                  len(audio) * 1000 // (SAMPLE_RATE * 2), speech_ms)
+        log.debug(
+            "Closed speech segment: start_sample=%d, %dms total, %dms speech",
+            start_sample,
+            len(audio) * 1000 // (SAMPLE_RATE * 2),
+            speech_ms,
+        )
 
         if self._on_segment is not None:
             try:
                 self._on_segment(audio)
             except Exception:
                 log.exception("on_segment callback raised")
+
+        if self._on_segment_positioned is not None:
+            try:
+                self._on_segment_positioned(start_sample, audio)
+            except Exception:
+                log.exception("on_segment_positioned callback raised")

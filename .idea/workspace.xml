@@ -6,8 +6,12 @@
   <component name="ChangeListManager">
     <list default="true" id="bd95f825-b8d0-4ca7-b53f-1c45ec10a2a0" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/audio/metrics.py" beforeDir="false" afterPath="$PROJECT_DIR$/audio/metrics.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/audio/vad.py" beforeDir="false" afterPath="$PROJECT_DIR$/audio/vad.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/renders/bench_baseline.csv" beforeDir="false" afterPath="$PROJECT_DIR$/renders/bench_baseline.csv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_metrics_and_vad_file.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_metrics_and_vad_file.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_transcription_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_transcription_service.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/transcription/service.py" beforeDir="false" afterPath="$PROJECT_DIR$/transcription/service.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ui/detection_worker.py" beforeDir="false" afterPath="$PROJECT_DIR$/ui/detection_worker.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />

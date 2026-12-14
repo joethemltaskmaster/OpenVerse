@@ -1,18 +1,11 @@
 """ui/detection_worker.py — QThread bridge for VAD-gated, incremental
 speech-to-reference detection.
 
-Injected: detect_text_fn, detect_segments_fn, service.
-The service is a TranscriptionService — persistent model, incremental
-segments. The worker does not implement any ASR logic itself.
+Default configuration (post Stage 2):
+    file mode  → OpenVerse WebRTC VAD (use_vad_for_files=True, vad_type="webrtc")
+    mic mode   → OpenVerse WebRTC VAD (SpeechAccumulator)
 
-Modes:
-    file      Whole-file transcription (baseline). RTF uses source duration.
-    file_vad  Decode file → SpeechAccumulator → per-segment transcription.
-              RTF uses source duration; VAD is genuinely exercised.
-    mic       Continuous VAD-gated capture. RTF per speech segment.
-
-Model load timing is captured separately (`model_load_ms`) so the first
-chunk does not inherit 5–15 s of cold-start cost in its RTF.
+Baseline and alternative configs remain reachable via explicit kwargs.
 """
 from __future__ import annotations
 
@@ -24,7 +17,16 @@ import pyaudio
 from PySide6.QtCore import QThread, Signal
 
 from audio.metrics import MetricsRecorder
-from audio.vad import SpeechAccumulator, VADConfig, SAMPLE_RATE, FRAME_SAMPLES, FRAME_BYTES
+from audio.vad import (
+    SpeechAccumulator, VADConfig, SAMPLE_RATE, FRAME_SAMPLES, FRAME_BYTES,
+)
+
+try:
+    import psutil as _psutil
+    _HAS_PSUTIL = True
+except ImportError:
+    _psutil = None  # type: ignore[assignment]
+    _HAS_PSUTIL = False
 
 log = logging.getLogger(__name__)
 
@@ -46,8 +48,12 @@ class DetectionWorker(QThread):
             audio_source: Optional[str] = None,
             service=None,
             vad_config: Optional[VADConfig] = None,
+            chunk_seconds: int = 8,
             metrics: Optional[MetricsRecorder] = None,
-            use_vad_for_files: bool = False,
+            # --- Stage 2: default flipped to WebRTC ---
+            use_vad_for_files: bool = True,
+            whisper_vad_filter: bool = False,
+            vad_type: str = "webrtc",
     ):
         super().__init__()
         self._detect_text = detect_text_fn
@@ -56,15 +62,23 @@ class DetectionWorker(QThread):
         self._service = service
         self._vad_config = vad_config or VADConfig()
         self._stop = False
-        self._metrics = (
-            metrics if metrics is not None
-            else MetricsRecorder()
-        )
+        self._metrics = metrics if metrics is not None else MetricsRecorder()
         self._use_vad_for_files = use_vad_for_files
-        # Model load captured once, attributed to the first metric only.
+        self._whisper_vad_filter = whisper_vad_filter
+        self._vad_type = vad_type.lower().strip()
         self._pending_model_load_ms: float = 0.0
 
-    # ------------------------------------------------------------------
+        if self._use_vad_for_files and self._whisper_vad_filter:
+            log.warning(
+                "Both use_vad_for_files and whisper_vad_filter are True; "
+                "only use_vad_for_files will run."
+            )
+        if self._use_vad_for_files and self._vad_type not in ("webrtc", "silero"):
+            log.warning(
+                "Unknown vad_type=%r; falling back to 'webrtc'.", self._vad_type,
+            )
+            self._vad_type = "webrtc"
+
     def stop(self) -> None:
         self._stop = True
 
@@ -90,14 +104,7 @@ class DetectionWorker(QThread):
             log.info("Metrics summary: %s", self._metrics.summary())
 
     # ------------------------------------------------------------------
-    # Model loading (once per worker run, before transcription)
-    # ------------------------------------------------------------------
     def _load_model_once(self) -> float:
-        """Load the model if not already loaded. Return elapsed ms.
-
-        Called at the start of every mode. If the service already has the
-        model (e.g. worker restarted after a crash), elapsed is ~0.
-        """
         t0 = time.perf_counter()
         self._service.ensure_loaded()
         elapsed_ms = (time.perf_counter() - t0) * 1000
@@ -105,84 +112,81 @@ class DetectionWorker(QThread):
             log.info("Model loaded in %.0f ms", elapsed_ms)
         return elapsed_ms
 
-    # ------------------------------------------------------------------
-    # Audio duration probe (PyAV, metadata only — no full decode)
+    def _sample_resources(self) -> tuple[Optional[float], Optional[float]]:
+        """Return (peak_rss_mb, cpu_percent). (None, None) if psutil absent."""
+        if not _HAS_PSUTIL:
+            return None, None
+        try:
+            proc = _psutil.Process()
+            mem_mb = proc.memory_info().rss / (1024 * 1024)
+            cpu_pct = proc.cpu_percent(interval=None)
+            return mem_mb, cpu_pct
+        except Exception:
+            log.debug("psutil sample failed", exc_info=True)
+            return None, None
+
     # ------------------------------------------------------------------
     def _probe_file_duration(self, path: str) -> float:
-        """Return source audio duration in seconds using container metadata.
-
-        Never decodes audio — uses `container.duration` (microseconds)
-        primarily, falling back to the first audio stream's duration.
-
-        Returns 0.0 on failure; callers fall back to summed segment duration.
-        """
         try:
             import av
         except ImportError:
             log.warning(
-                "PyAV not installed; cannot probe audio duration from metadata. "
-                "RTF will use summed segment duration as a fallback."
+                "PyAV not installed; cannot probe duration from metadata."
             )
             return 0.0
-
         try:
             with av.open(path) as container:
-                # 1. Container-level duration (most reliable for single-stream files)
                 if container.duration is not None and container.duration > 0:
-                    duration_s = float(container.duration) / av.time_base
-                    log.debug(
-                        "Duration from container metadata: %.3fs", duration_s
-                    )
-                    return duration_s
-
-                # 2. Stream-level fallback
+                    return float(container.duration) / av.time_base
                 if container.streams.audio:
                     stream = container.streams.audio[0]
                     if stream.duration is not None and stream.duration > 0:
-                        duration_s = float(stream.duration) * float(stream.time_base)
-                        log.debug(
-                            "Duration from audio stream metadata: %.3fs",
-                            duration_s,
-                        )
-                        return duration_s
-
+                        return float(stream.duration) * float(stream.time_base)
                 log.warning(
-                    "Container has no duration metadata for %s; "
-                    "RTF will use summed segment duration.", path,
+                    "Container has no duration metadata for %s.", path,
                 )
                 return 0.0
         except Exception as exc:
             log.warning(
-                "PyAV duration probe failed for %s (%s: %s); "
-                "RTF will use summed segment duration.",
-                path, type(exc).__name__, exc,
+                "PyAV duration probe failed for %s (%s); using segment sum.",
+                path, exc,
             )
             return 0.0
 
     # ------------------------------------------------------------------
-    # File mode — whole file, no VAD
+    # File mode — baseline / Config A (whole-file, optional Whisper VAD)
     # ------------------------------------------------------------------
     def _run_file(self, path: str) -> None:
-        log.info("Transcribing file %s (whole-file, no VAD)", path)
+        vad_label = "whisper VAD filter" if self._whisper_vad_filter else "no VAD"
+        log.info("Transcribing file %s (%s)", path, vad_label)
 
         file_duration_s = self._probe_file_duration(path)
         model_load_ms = self._load_model_once()
 
-        segments_holder: list[dict] = []
+        first_seg_time: list[float] = []
 
         def _on_segment(seg: dict) -> None:
             if self._stop:
                 return
-            segments_holder.append(seg)
+            if not first_seg_time:
+                first_seg_time.append(time.perf_counter())
 
         transcribe_start = time.perf_counter()
         raw_segments = self._service.transcribe_file(
-            path, language="en", on_segment=_on_segment,
+            path,
+            language="en",
+            on_segment=_on_segment,
+            vad_filter=self._whisper_vad_filter,
         )
         transcribe_ms = (time.perf_counter() - transcribe_start) * 1000
 
         if self._stop:
             return
+
+        time_to_first_ms = (
+            (first_seg_time[0] - transcribe_start) * 1000
+            if first_seg_time else None
+        )
 
         text = "".join(s.get("text", "") for s in raw_segments).strip()
 
@@ -193,30 +197,15 @@ class DetectionWorker(QThread):
         ) or []
         detect_ms = (time.perf_counter() - detect_start) * 1000
 
-        # Denominator: source duration (includes silence).
-        # Fall back to summed segment duration only if probe failed.
         if file_duration_s > 0:
             audio_ms = int(file_duration_s * 1000)
-            segment_sum_s = sum(
-                max(0.0, (s["end"] - s["start"])) for s in raw_segments
-            )
-            if segment_sum_s > file_duration_s * 1.05:
-                log.warning(
-                    "Summed segment duration (%.2fs) exceeds source duration "
-                    "(%.2fs) by %.0f%%. Likely overlapping Whisper segments; "
-                    "source duration is used as RTF denominator. First few "
-                    "segments: %s",
-                    segment_sum_s, file_duration_s,
-                    (segment_sum_s / file_duration_s - 1.0) * 100,
-                    [
-                        (round(s["start"], 2), round(s["end"], 2))
-                        for s in raw_segments[:5]
-                    ],
-                )
         else:
             audio_ms = int(sum(
                 max(0.0, (s["end"] - s["start"])) for s in raw_segments
             ) * 1000)
+
+        mode = "file_whisper_vad" if self._whisper_vad_filter else "file"
+        peak_rss, cpu_pct = self._sample_resources()
 
         self._metrics.record(
             audio_ms=audio_ms,
@@ -226,67 +215,49 @@ class DetectionWorker(QThread):
             segment_count=len(raw_segments),
             refs_found=len(refs),
             model_load_ms=model_load_ms,
-            mode="file",
+            mode=mode,
+            backend=self._service.device,
+            time_to_first_segment_ms=time_to_first_ms,
+            peak_rss_mb=peak_rss,
+            cpu_percent=cpu_pct,
         )
         self.metrics_updated.emit(self._metrics.summary())
 
         if refs:
             self.references_detected.emit(refs)
 
-        print("\n========== COMPLETE WHISPER TRANSCRIPT ==========")
-
-        for i, seg in enumerate(raw_segments, start=1):
-            print(
-                f"[{seg['start']:.2f}s - {seg['end']:.2f}s] "
-                f"{seg.get('text', '').strip()}"
-            )
-
-        print("=================================================\n")
-
     # ------------------------------------------------------------------
-    # File mode — VAD-enabled
+    # File mode — external VAD dispatcher
     # ------------------------------------------------------------------
-    def _decode_file_for_vad(self, path: str) -> tuple[bytes, float]:
-        """Decode to 16 kHz mono int16 PCM for VAD processing.
-
-        Unlike the duration probe, this DOES decode — VAD requires the
-        actual samples. Duration is derived from decoded length so it is
-        guaranteed consistent with the samples fed to VAD.
-        """
-        import numpy as np
-        from faster_whisper.audio import decode_audio
-        audio = decode_audio(path, sampling_rate=SAMPLE_RATE)
-        if audio.ndim > 1:
-            audio = audio.mean(axis=0)
-        duration_s = len(audio) / SAMPLE_RATE
-        int16 = (np.clip(audio, -1.0, 1.0) * 32767).astype(np.int16).tobytes()
-        return int16, duration_s
-
     def _run_file_vad(self, path: str) -> None:
+        if self._vad_type == "silero":
+            self._run_file_silero(path)
+        else:
+            self._run_file_webrtc(path)
+
+    def _run_file_webrtc(self, path: str) -> None:
         if self._service is None:
-            log.error("VAD file mode: no transcription service")
+            log.error("WebRTC VAD mode: no transcription service")
             return
 
         try:
             audio_bytes, file_duration_s = self._decode_file_for_vad(path)
         except Exception as exc:
-            log.exception("Could not decode file for VAD processing")
-            self.error.emit(f"VAD file mode failed: {exc}")
+            log.exception("Could not decode file for WebRTC VAD")
+            self.error.emit(f"WebRTC VAD file mode failed: {exc}")
             return
 
         model_load_ms = self._load_model_once()
+        log.info("WebRTC VAD file processing: %s (%.2fs)", path, file_duration_s)
 
-        log.info("VAD file processing: %s (%.2fs)", path, file_duration_s)
+        positioned: list[tuple[int, bytes]] = []
 
-        # 1. VAD pass
-        segments_pcm: list[bytes] = []
-
-        def _collect(pcm: bytes) -> None:
-            segments_pcm.append(pcm)
+        def _collect(start_sample: int, pcm: bytes) -> None:
+            positioned.append((start_sample, pcm))
 
         accumulator = SpeechAccumulator(
             config=self._vad_config,
-            on_segment=_collect,
+            on_segment_positioned=_collect,
         )
         vad_start = time.perf_counter()
         for i in range(0, len(audio_bytes), FRAME_BYTES):
@@ -296,66 +267,165 @@ class DetectionWorker(QThread):
         accumulator.flush()
         vad_ms = (time.perf_counter() - vad_start) * 1000
 
-        speech_bytes = sum(len(s) for s in segments_pcm)
-        speech_ms = speech_bytes * 1000 // (SAMPLE_RATE * 2)
-        log.info(
-            "VAD: %d segment(s), %.2fs speech / %.2fs total (%.0f%%)",
-            len(segments_pcm),
-            speech_ms / 1000,
-            file_duration_s,
-            (100.0 * speech_ms / (file_duration_s * 1000))
-            if file_duration_s > 0 else 0.0,
+        log.info("WebRTC VAD: %d segment(s)", len(positioned))
+
+        self._transcribe_positioned(
+            positioned,
+            mode="file_vad_webrtc",
+            vad_ms=vad_ms,
+            file_duration_s=file_duration_s,
+            model_load_ms=model_load_ms,
         )
 
-        # 2. Transcribe each VAD segment
-        all_refs: list = []
-        raw_segment_count = 0
-        total_tx_ms = 0.0
-        total_detect_ms = 0.0
+    def _run_file_silero(self, path: str) -> None:
+        if self._service is None:
+            log.error("Silero VAD mode: no transcription service")
+            return
 
-        for pcm in segments_pcm:
-            if self._stop:
-                return
-            tx0 = time.perf_counter()
-            raw_segments = self._service.transcribe_pcm(pcm, language="en")
-            total_tx_ms += (time.perf_counter() - tx0) * 1000
-            raw_segment_count += len(raw_segments)
-            if raw_segments:
-                dt0 = time.perf_counter()
-                refs = self._detect_segments(raw_segments) or []
-                total_detect_ms += (time.perf_counter() - dt0) * 1000
-                all_refs.extend(refs)
+        try:
+            audio_bytes, file_duration_s = self._decode_file_for_vad(path)
+        except Exception as exc:
+            log.exception("Could not decode file for Silero VAD")
+            self.error.emit(f"Silero VAD file mode failed: {exc}")
+            return
+
+        model_load_ms = self._load_model_once()
+        log.info("Silero VAD file processing: %s (%.2fs)", path, file_duration_s)
+
+        import numpy as np
+        arr_i16 = np.frombuffer(audio_bytes, dtype=np.int16)
+        arr_f32 = arr_i16.astype(np.float32) / 32768.0
+
+        from audio.silero_vad import SileroConfig, extract_speech_segments
+        vad_start = time.perf_counter()
+        positioned = extract_speech_segments(arr_f32, SileroConfig())
+        vad_ms = (time.perf_counter() - vad_start) * 1000
 
         if self._stop:
             return
 
-        audio_ms = (
-            int(file_duration_s * 1000)
-            if file_duration_s > 0
-            else speech_ms
+        self._transcribe_positioned(
+            positioned,
+            mode="file_vad_silero",
+            vad_ms=vad_ms,
+            file_duration_s=file_duration_s,
+            model_load_ms=model_load_ms,
         )
 
+    def _transcribe_positioned(
+        self,
+        positioned: list[tuple[int, bytes]],
+        *,
+        mode: str,
+        vad_ms: float,
+        file_duration_s: float,
+        model_load_ms: float,
+    ) -> None:
+        if not positioned:
+            if self._stop:
+                return
+            audio_ms = (
+                int(file_duration_s * 1000) if file_duration_s > 0 else 0
+            )
+            peak_rss, cpu_pct = self._sample_resources()
+            self._metrics.record(
+                audio_ms=audio_ms, vad_ms=vad_ms, transcribe_ms=0.0,
+                detect_ms=0.0, segment_count=0, refs_found=0,
+                model_load_ms=model_load_ms, mode=mode,
+                backend=self._service.device,
+                peak_rss_mb=peak_rss, cpu_percent=cpu_pct,
+            )
+            self.metrics_updated.emit(self._metrics.summary())
+            return
+
+        all_raw: list[dict] = []
+        total_tx_ms = 0.0
+        speech_samples = 0
+        first_seg_time: list[float] = []
+        tx_loop_start = time.perf_counter()
+
+        def _capture_first(_seg: dict) -> None:
+            if not first_seg_time:
+                first_seg_time.append(time.perf_counter())
+
+        for start_sample, pcm in positioned:
+            if self._stop:
+                return
+            offset_s = start_sample / SAMPLE_RATE
+
+            tx0 = time.perf_counter()
+            raw_segments = self._service.transcribe_pcm(
+                pcm, language="en", on_segment=_capture_first,
+            )
+            total_tx_ms += (time.perf_counter() - tx0) * 1000
+            speech_samples += len(pcm) // 2
+
+            for s in raw_segments:
+                all_raw.append({
+                    "start": float(s["start"]) + offset_s,
+                    "end":   float(s["end"]) + offset_s,
+                    "text":  s["text"],
+                })
+
+        if self._stop:
+            return
+
+        time_to_first_ms = (
+            (first_seg_time[0] - tx_loop_start) * 1000
+            if first_seg_time else None
+        )
+
+        dt0 = time.perf_counter()
+        refs = self._detect_segments(all_raw) if all_raw else []
+        detect_ms = (time.perf_counter() - dt0) * 1000
+        refs = refs or []
+
+        audio_ms = (
+            int(file_duration_s * 1000) if file_duration_s > 0 else 0
+        )
+        speech_ms = speech_samples * 1000 // SAMPLE_RATE
+        speech_fraction = (
+            speech_ms / audio_ms if audio_ms > 0 else 0.0
+        )
+        peak_rss, cpu_pct = self._sample_resources()
+
         self._metrics.record(
-            audio_ms=audio_ms,
-            vad_ms=vad_ms,
-            transcribe_ms=total_tx_ms,
-            detect_ms=total_detect_ms,
-            segment_count=raw_segment_count,
-            refs_found=len(all_refs),
-            model_load_ms=model_load_ms,
-            mode="file_vad",
+            audio_ms=audio_ms, vad_ms=vad_ms, transcribe_ms=total_tx_ms,
+            detect_ms=detect_ms, segment_count=len(all_raw),
+            refs_found=len(refs), model_load_ms=model_load_ms,
+            mode=mode, backend=self._service.device,
+            time_to_first_segment_ms=time_to_first_ms,
+            speech_ms=speech_ms, speech_fraction=speech_fraction,
+            peak_rss_mb=peak_rss, cpu_percent=cpu_pct,
         )
         self.metrics_updated.emit(self._metrics.summary())
 
-        if all_refs:
-            self.references_detected.emit(all_refs)
+        log.info(
+            "%s: %d VAD seg(s) → %d ASR seg(s), %.2fs speech / "
+            "%.2fs total (%.0f%%), %d ref(s)",
+            mode, len(positioned), len(all_raw),
+            speech_ms / 1000, file_duration_s,
+            speech_fraction * 100, len(refs),
+        )
+
+        if refs:
+            self.references_detected.emit(refs)
+
+    # ------------------------------------------------------------------
+    def _decode_file_for_vad(self, path: str) -> tuple[bytes, float]:
+        import numpy as np
+        from faster_whisper.audio import decode_audio
+        audio = decode_audio(path, sampling_rate=SAMPLE_RATE)
+        if audio.ndim > 1:
+            audio = audio.mean(axis=0)
+        duration_s = len(audio) / SAMPLE_RATE
+        int16 = (np.clip(audio, -1.0, 1.0) * 32767).astype(np.int16).tobytes()
+        return int16, duration_s
 
     # ------------------------------------------------------------------
     # Mic mode
     # ------------------------------------------------------------------
     def _run_mic(self) -> None:
-        # Load once, before the capture loop starts. Attribute the load
-        # time to the first metric (via _pending_model_load_ms).
         self._pending_model_load_ms = self._load_model_once()
 
         accumulator = SpeechAccumulator(
@@ -365,10 +435,8 @@ class DetectionWorker(QThread):
 
         audio = pyaudio.PyAudio()
         stream = audio.open(
-            format=_FORMAT,
-            channels=_CHANNELS,
-            rate=SAMPLE_RATE,
-            input=True,
+            format=_FORMAT, channels=_CHANNELS,
+            rate=SAMPLE_RATE, input=True,
             frames_per_buffer=_CHUNK_FRAMES,
         )
         log.info(
@@ -395,25 +463,36 @@ class DetectionWorker(QThread):
             return
 
         audio_ms = len(audio) * 1000 // (SAMPLE_RATE * 2)
-
-        # Snapshot & clear the pending load so only the first metric carries it.
         model_load_ms = self._pending_model_load_ms
         self._pending_model_load_ms = 0.0
 
+        first_seg_time: list[float] = []
+
+        def _capture_first(_seg: dict) -> None:
+            if not first_seg_time:
+                first_seg_time.append(time.perf_counter())
+
         tx0 = time.perf_counter()
-        raw_segments = self._service.transcribe_pcm(audio, language="en")
+        raw_segments = self._service.transcribe_pcm(
+            audio, language="en", on_segment=_capture_first,
+        )
         transcribe_ms = (time.perf_counter() - tx0) * 1000
 
+        time_to_first_ms = (
+            (first_seg_time[0] - tx0) * 1000
+            if first_seg_time else None
+        )
+
         if not raw_segments:
+            peak_rss, cpu_pct = self._sample_resources()
             self._metrics.record(
-                audio_ms=audio_ms,
-                vad_ms=0.0,
-                transcribe_ms=transcribe_ms,
-                detect_ms=0.0,
-                segment_count=0,
-                refs_found=0,
-                model_load_ms=model_load_ms,
-                mode="mic",
+                audio_ms=audio_ms, vad_ms=0.0,
+                transcribe_ms=transcribe_ms, detect_ms=0.0,
+                segment_count=0, refs_found=0,
+                model_load_ms=model_load_ms, mode="mic",
+                backend=self._service.device,
+                time_to_first_segment_ms=time_to_first_ms,
+                peak_rss_mb=peak_rss, cpu_percent=cpu_pct,
             )
             self.metrics_updated.emit(self._metrics.summary())
             return
@@ -421,16 +500,16 @@ class DetectionWorker(QThread):
         dt0 = time.perf_counter()
         refs = self._detect_segments(raw_segments) or []
         detect_ms = (time.perf_counter() - dt0) * 1000
+        peak_rss, cpu_pct = self._sample_resources()
 
         self._metrics.record(
-            audio_ms=audio_ms,
-            vad_ms=0.0,
-            transcribe_ms=transcribe_ms,
-            detect_ms=detect_ms,
-            segment_count=len(raw_segments),
-            refs_found=len(refs),
-            model_load_ms=model_load_ms,
-            mode="mic",
+            audio_ms=audio_ms, vad_ms=0.0,
+            transcribe_ms=transcribe_ms, detect_ms=detect_ms,
+            segment_count=len(raw_segments), refs_found=len(refs),
+            model_load_ms=model_load_ms, mode="mic",
+            backend=self._service.device,
+            time_to_first_segment_ms=time_to_first_ms,
+            peak_rss_mb=peak_rss, cpu_percent=cpu_pct,
         )
         self.metrics_updated.emit(self._metrics.summary())
 

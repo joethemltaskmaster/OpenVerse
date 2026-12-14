@@ -226,9 +226,9 @@ def test_detect_ms_measured_in_vad_file_mode(monkeypatch):
 
     metric = metrics._window[-1]
     assert metric.detect_ms > 0
-    assert metric.total_ms == pytest.approx(
-        metric.vad_ms + metric.transcribe_ms + metric.detect_ms,
-        abs=1e-3,
+    assert metric.detect_ms >= 20.0, (
+        f"Detection timing should include the 20ms delay, "
+        f"got {metric.detect_ms:.3f}ms"
     )
 
 

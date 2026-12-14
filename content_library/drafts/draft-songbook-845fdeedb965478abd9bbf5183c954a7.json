@@ -1,0 +1,1404 @@
+{
+  "id": "draft-songbook-845fdeedb965478abd9bbf5183c954a7",
+  "content_id": "songbook:82a66fa2bc6a550fa84938cae3238042",
+  "title": "Selected song content",
+  "slides": [
+    {
+      "slide_id": "song-85ec69b303-section-0-bab3e9",
+      "body": "Abba Father, let me be\nYours and Yours alone.\nMay my will forever be\nEver more Your own.\nNever let my heart grow cold,\nNever let me go.\nAbba Father, let me be\nYours and Yours alone.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Abba Father, let me be\nYours and Yours alone.\nMay my will forever be\nEver more Your own.\nNever let my heart grow cold,\nNever let me go.\nAbba Father, let me be\nYours and Yours alone.",
+          "level": 0,
+          "line_count": 8,
+          "source_index": 0,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "85ec69b303445eb3b3cf17e31a87273b",
+            "song_title": "Abba Father",
+            "song_guid": "ab74f60d-821f-4417-9303-b9db568bb0f4",
+            "song_collection_number": 1,
+            "section_id": "85ec69b303445eb3b3cf17e31a87273b:section:0",
+            "section_position": 0,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 1,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 0,
+              "videopsalm_section": {
+                "ID": 1,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        0
+      ]
+    },
+    {
+      "slide_id": "song-e8b99884ea-section-0-930db3",
+      "body": "Abide with me, fast falls the eventide;\nThe darkness deepens, Lord, with me abide;\nWhen other helpers fail and comforts flee,\nHelp of the helpless, O abide with me.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Abide with me, fast falls the eventide;\nThe darkness deepens, Lord, with me abide;\nWhen other helpers fail and comforts flee,\nHelp of the helpless, O abide with me.",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 1,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "e8b99884ea6c542c9ab4f603358bd70a",
+            "song_title": "Abide with me",
+            "song_guid": "ae6fdc5f-e386-4824-b9b8-a4212f70630b",
+            "song_collection_number": 2,
+            "section_id": "e8b99884ea6c542c9ab4f603358bd70a:section:0",
+            "section_position": 0,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 1,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 0,
+              "videopsalm_section": {
+                "ID": 1,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        1
+      ]
+    },
+    {
+      "slide_id": "song-e8b99884ea-section-1-c80051",
+      "body": "Swift to its close ebbs out life’s little day;\nEarth’s joys grow dim, its glories pass away;\nChange and decay in all around I see;\nO Thou who changest not, abide with me.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Swift to its close ebbs out life’s little day;\nEarth’s joys grow dim, its glories pass away;\nChange and decay in all around I see;\nO Thou who changest not, abide with me.",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 2,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "e8b99884ea6c542c9ab4f603358bd70a",
+            "song_title": "Abide with me",
+            "song_guid": "ae6fdc5f-e386-4824-b9b8-a4212f70630b",
+            "song_collection_number": 2,
+            "section_id": "e8b99884ea6c542c9ab4f603358bd70a:section:1",
+            "section_position": 1,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 2,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 1,
+              "videopsalm_section": {
+                "ID": 2,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        2
+      ]
+    },
+    {
+      "slide_id": "song-e8b99884ea-section-2-53ae58",
+      "body": "I need Thy presence every passing hour;\nWhat but Thy grace can foil the tempter’s power?\nWho like Thyself my guide and stay can be?\nThrough cloud and sunshine, O abide with me.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "I need Thy presence every passing hour;\nWhat but Thy grace can foil the tempter’s power?\nWho like Thyself my guide and stay can be?\nThrough cloud and sunshine, O abide with me.",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 3,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "e8b99884ea6c542c9ab4f603358bd70a",
+            "song_title": "Abide with me",
+            "song_guid": "ae6fdc5f-e386-4824-b9b8-a4212f70630b",
+            "song_collection_number": 2,
+            "section_id": "e8b99884ea6c542c9ab4f603358bd70a:section:2",
+            "section_position": 2,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 3,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 2,
+              "videopsalm_section": {
+                "ID": 3,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        3
+      ]
+    },
+    {
+      "slide_id": "song-e8b99884ea-section-3-1c819c",
+      "body": "I fear no foe, with Thee at hand to bless;\nIlls have no weight, and tears no bitterness.\nWhere is death’s sting? Where, grave, thy victory?\nI triumph still, if Thou abide with me.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "I fear no foe, with Thee at hand to bless;\nIlls have no weight, and tears no bitterness.\nWhere is death’s sting? Where, grave, thy victory?\nI triumph still, if Thou abide with me.",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 4,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "e8b99884ea6c542c9ab4f603358bd70a",
+            "song_title": "Abide with me",
+            "song_guid": "ae6fdc5f-e386-4824-b9b8-a4212f70630b",
+            "song_collection_number": 2,
+            "section_id": "e8b99884ea6c542c9ab4f603358bd70a:section:3",
+            "section_position": 3,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 4,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 3,
+              "videopsalm_section": {
+                "ID": 4,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        4
+      ]
+    },
+    {
+      "slide_id": "song-e8b99884ea-section-4-04b4f5",
+      "body": "Reveal Thyself before my closing eyes;\nShine through the gloom, and point me to the skies,\nHeaven’s morning breaks, and earth’s vain shadows flee;\nIn life, in death, O Lord, abide with me.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Reveal Thyself before my closing eyes;\nShine through the gloom, and point me to the skies,\nHeaven’s morning breaks, and earth’s vain shadows flee;\nIn life, in death, O Lord, abide with me.",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 5,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "e8b99884ea6c542c9ab4f603358bd70a",
+            "song_title": "Abide with me",
+            "song_guid": "ae6fdc5f-e386-4824-b9b8-a4212f70630b",
+            "song_collection_number": 2,
+            "section_id": "e8b99884ea6c542c9ab4f603358bd70a:section:4",
+            "section_position": 4,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 5,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 4,
+              "videopsalm_section": {
+                "ID": 5,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        5
+      ]
+    },
+    {
+      "slide_id": "song-679e3a23fd-section-0-ea6902",
+      "body": "Ah Lord God, Thou hast made the heavens\nAnd the earth by Thy great power.\nAh Lord God, Thou hast made the heavens\nAnd the earth by Thine outstretched arm.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Ah Lord God, Thou hast made the heavens\nAnd the earth by Thy great power.\nAh Lord God, Thou hast made the heavens\nAnd the earth by Thine outstretched arm.",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 6,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "679e3a23fd5f5c19a93ac68a80f9baa4",
+            "song_title": "Ah Lord God",
+            "song_guid": "8bedd2c6-f315-4d08-9a9c-f0758a31714a",
+            "song_collection_number": 3,
+            "section_id": "679e3a23fd5f5c19a93ac68a80f9baa4:section:0",
+            "section_position": 0,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 1,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 0,
+              "videopsalm_section": {
+                "ID": 1,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        6
+      ]
+    },
+    {
+      "slide_id": "song-679e3a23fd-section-1-e0cbc0",
+      "body": "Nothing is too difficult for Thee,\nNothing is too difficult for Thee.\nO great and mighty God,\nGreat in counsel and mighty in deed,\nNothing, nothing, absolutely nothing,\nNothing is too difficult for Thee.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Nothing is too difficult for Thee,\nNothing is too difficult for Thee.\nO great and mighty God,\nGreat in counsel and mighty in deed,\nNothing, nothing, absolutely nothing,\nNothing is too difficult for Thee.",
+          "level": 0,
+          "line_count": 6,
+          "source_index": 7,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "679e3a23fd5f5c19a93ac68a80f9baa4",
+            "song_title": "Ah Lord God",
+            "song_guid": "8bedd2c6-f315-4d08-9a9c-f0758a31714a",
+            "song_collection_number": 3,
+            "section_id": "679e3a23fd5f5c19a93ac68a80f9baa4:section:1",
+            "section_position": 1,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 2,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 1,
+              "videopsalm_section": {
+                "ID": 2,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        7
+      ]
+    },
+    {
+      "slide_id": "song-564fb5f53c-section-0-d420b7",
+      "body": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 8,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+            "song_title": "Alleluia! alleluia!",
+            "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+            "song_collection_number": 5,
+            "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:0",
+            "section_position": 0,
+            "section_label": "Chorus",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 0,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        8
+      ]
+    },
+    {
+      "slide_id": "song-564fb5f53c-section-1-929fa2",
+      "body": "Create in us, O God\nA humble heart that sets us free\nTo proclaim the wondrous majesty\nOf our Father in heaven.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Create in us, O God\nA humble heart that sets us free\nTo proclaim the wondrous majesty\nOf our Father in heaven.",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 9,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+            "song_title": "Alleluia! alleluia!",
+            "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+            "song_collection_number": 5,
+            "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:1",
+            "section_position": 1,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 1,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 1,
+              "videopsalm_section": {
+                "ID": 1,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        9
+      ]
+    },
+    {
+      "slide_id": "song-564fb5f53c-section-2-fad8b7",
+      "body": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 10,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+            "song_title": "Alleluia! alleluia!",
+            "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+            "song_collection_number": 5,
+            "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:2",
+            "section_position": 2,
+            "section_label": "Chorus (repeat 2)",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 2,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        10
+      ]
+    },
+    {
+      "slide_id": "song-564fb5f53c-section-3-6d5687",
+      "body": "We bear the name of Christ,\nJustified, we meet with Him.\nHis words and presence calm our fear,\nRevealing God our Father here.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "We bear the name of Christ,\nJustified, we meet with Him.\nHis words and presence calm our fear,\nRevealing God our Father here.",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 11,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+            "song_title": "Alleluia! alleluia!",
+            "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+            "song_collection_number": 5,
+            "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:3",
+            "section_position": 3,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 2,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 3,
+              "videopsalm_section": {
+                "ID": 2,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        11
+      ]
+    },
+    {
+      "slide_id": "song-564fb5f53c-section-4-c1cbef",
+      "body": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 12,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+            "song_title": "Alleluia! alleluia!",
+            "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+            "song_collection_number": 5,
+            "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:4",
+            "section_position": 4,
+            "section_label": "Chorus (repeat 3)",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 4,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        12
+      ]
+    },
+    {
+      "slide_id": "song-564fb5f53c-section-5-641f4a",
+      "body": "Let kindred voices join,\nHonouring the Lamb of God\nWho teaches us by bread and wine\nThe mystery of His body.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Let kindred voices join,\nHonouring the Lamb of God\nWho teaches us by bread and wine\nThe mystery of His body.",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 13,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+            "song_title": "Alleluia! alleluia!",
+            "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+            "song_collection_number": 5,
+            "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:5",
+            "section_position": 5,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 3,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 5,
+              "videopsalm_section": {
+                "ID": 3,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        13
+      ]
+    },
+    {
+      "slide_id": "song-564fb5f53c-section-6-7fb273",
+      "body": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 14,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+            "song_title": "Alleluia! alleluia!",
+            "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+            "song_collection_number": 5,
+            "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:6",
+            "section_position": 6,
+            "section_label": "Chorus (repeat 4)",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 6,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        14
+      ]
+    },
+    {
+      "slide_id": "song-564fb5f53c-section-7-150e7c",
+      "body": "Pour out Your Spirit on us,\nEmpowering us to live as one,\nTo carry Your redeeming love\nTo a world enslaved by sin.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Pour out Your Spirit on us,\nEmpowering us to live as one,\nTo carry Your redeeming love\nTo a world enslaved by sin.",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 15,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+            "song_title": "Alleluia! alleluia!",
+            "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+            "song_collection_number": 5,
+            "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:7",
+            "section_position": 7,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 4,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 7,
+              "videopsalm_section": {
+                "ID": 4,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        15
+      ]
+    },
+    {
+      "slide_id": "song-564fb5f53c-section-8-5105fc",
+      "body": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 16,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+            "song_title": "Alleluia! alleluia!",
+            "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+            "song_collection_number": 5,
+            "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:8",
+            "section_position": 8,
+            "section_label": "Chorus (repeat 5)",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 8,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        16
+      ]
+    }
+  ],
+  "profile": {
+    "name": "Default",
+    "font_family": "Georgia",
+    "base_point_size": 48,
+    "weight": 400,
+    "alignment": "center",
+    "vertical_alignment": "middle",
+    "line_leading": 1.0,
+    "paragraph_spacing": 12,
+    "stanza_spacing": 24,
+    "margin_top": 64,
+    "margin_bottom": 64,
+    "margin_left": 100,
+    "margin_right": 100,
+    "background_color": "#0b0d10",
+    "background_image": null,
+    "background_fit": "cover",
+    "background_overlay_opacity": 20,
+    "foreground_color": "#f4f1ea",
+    "accent_color": "#d8c48a",
+    "image_fit": "contain",
+    "word_wrap": true,
+    "auto_font_reduction": true,
+    "min_font_point_size": 22,
+    "break_long_words": false,
+    "body_x_fraction": 0.0,
+    "body_y_fraction": 0.03,
+    "body_width_fraction": 1.0,
+    "body_height_fraction": 1.0
+  },
+  "source_blocks": [
+    {
+      "kind": "stanza",
+      "text": "Abba Father, let me be\nYours and Yours alone.\nMay my will forever be\nEver more Your own.\nNever let my heart grow cold,\nNever let me go.\nAbba Father, let me be\nYours and Yours alone.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "85ec69b303445eb3b3cf17e31a87273b",
+        "song_title": "Abba Father",
+        "song_guid": "ab74f60d-821f-4417-9303-b9db568bb0f4",
+        "song_collection_number": 1,
+        "section_id": "85ec69b303445eb3b3cf17e31a87273b:section:0",
+        "section_position": 0,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 1,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 0,
+          "videopsalm_section": {
+            "ID": 1,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Abide with me, fast falls the eventide;\nThe darkness deepens, Lord, with me abide;\nWhen other helpers fail and comforts flee,\nHelp of the helpless, O abide with me.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "e8b99884ea6c542c9ab4f603358bd70a",
+        "song_title": "Abide with me",
+        "song_guid": "ae6fdc5f-e386-4824-b9b8-a4212f70630b",
+        "song_collection_number": 2,
+        "section_id": "e8b99884ea6c542c9ab4f603358bd70a:section:0",
+        "section_position": 0,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 1,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 0,
+          "videopsalm_section": {
+            "ID": 1,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Swift to its close ebbs out life’s little day;\nEarth’s joys grow dim, its glories pass away;\nChange and decay in all around I see;\nO Thou who changest not, abide with me.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "e8b99884ea6c542c9ab4f603358bd70a",
+        "song_title": "Abide with me",
+        "song_guid": "ae6fdc5f-e386-4824-b9b8-a4212f70630b",
+        "song_collection_number": 2,
+        "section_id": "e8b99884ea6c542c9ab4f603358bd70a:section:1",
+        "section_position": 1,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 2,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 1,
+          "videopsalm_section": {
+            "ID": 2,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I need Thy presence every passing hour;\nWhat but Thy grace can foil the tempter’s power?\nWho like Thyself my guide and stay can be?\nThrough cloud and sunshine, O abide with me.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "e8b99884ea6c542c9ab4f603358bd70a",
+        "song_title": "Abide with me",
+        "song_guid": "ae6fdc5f-e386-4824-b9b8-a4212f70630b",
+        "song_collection_number": 2,
+        "section_id": "e8b99884ea6c542c9ab4f603358bd70a:section:2",
+        "section_position": 2,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 3,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 2,
+          "videopsalm_section": {
+            "ID": 3,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I fear no foe, with Thee at hand to bless;\nIlls have no weight, and tears no bitterness.\nWhere is death’s sting? Where, grave, thy victory?\nI triumph still, if Thou abide with me.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "e8b99884ea6c542c9ab4f603358bd70a",
+        "song_title": "Abide with me",
+        "song_guid": "ae6fdc5f-e386-4824-b9b8-a4212f70630b",
+        "song_collection_number": 2,
+        "section_id": "e8b99884ea6c542c9ab4f603358bd70a:section:3",
+        "section_position": 3,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 4,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 3,
+          "videopsalm_section": {
+            "ID": 4,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Reveal Thyself before my closing eyes;\nShine through the gloom, and point me to the skies,\nHeaven’s morning breaks, and earth’s vain shadows flee;\nIn life, in death, O Lord, abide with me.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "e8b99884ea6c542c9ab4f603358bd70a",
+        "song_title": "Abide with me",
+        "song_guid": "ae6fdc5f-e386-4824-b9b8-a4212f70630b",
+        "song_collection_number": 2,
+        "section_id": "e8b99884ea6c542c9ab4f603358bd70a:section:4",
+        "section_position": 4,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 5,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 4,
+          "videopsalm_section": {
+            "ID": 5,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Ah Lord God, Thou hast made the heavens\nAnd the earth by Thy great power.\nAh Lord God, Thou hast made the heavens\nAnd the earth by Thine outstretched arm.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "679e3a23fd5f5c19a93ac68a80f9baa4",
+        "song_title": "Ah Lord God",
+        "song_guid": "8bedd2c6-f315-4d08-9a9c-f0758a31714a",
+        "song_collection_number": 3,
+        "section_id": "679e3a23fd5f5c19a93ac68a80f9baa4:section:0",
+        "section_position": 0,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 1,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 0,
+          "videopsalm_section": {
+            "ID": 1,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Nothing is too difficult for Thee,\nNothing is too difficult for Thee.\nO great and mighty God,\nGreat in counsel and mighty in deed,\nNothing, nothing, absolutely nothing,\nNothing is too difficult for Thee.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 7,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "679e3a23fd5f5c19a93ac68a80f9baa4",
+        "song_title": "Ah Lord God",
+        "song_guid": "8bedd2c6-f315-4d08-9a9c-f0758a31714a",
+        "song_collection_number": 3,
+        "section_id": "679e3a23fd5f5c19a93ac68a80f9baa4:section:1",
+        "section_position": 1,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 2,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 1,
+          "videopsalm_section": {
+            "ID": 2,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 8,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+        "song_title": "Alleluia! alleluia!",
+        "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+        "song_collection_number": 5,
+        "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:0",
+        "section_position": 0,
+        "section_label": "Chorus",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 0,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Create in us, O God\nA humble heart that sets us free\nTo proclaim the wondrous majesty\nOf our Father in heaven.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 9,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+        "song_title": "Alleluia! alleluia!",
+        "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+        "song_collection_number": 5,
+        "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:1",
+        "section_position": 1,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 1,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 1,
+          "videopsalm_section": {
+            "ID": 1,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 10,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+        "song_title": "Alleluia! alleluia!",
+        "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+        "song_collection_number": 5,
+        "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:2",
+        "section_position": 2,
+        "section_label": "Chorus (repeat 2)",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 2,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We bear the name of Christ,\nJustified, we meet with Him.\nHis words and presence calm our fear,\nRevealing God our Father here.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 11,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+        "song_title": "Alleluia! alleluia!",
+        "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+        "song_collection_number": 5,
+        "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:3",
+        "section_position": 3,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 2,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 3,
+          "videopsalm_section": {
+            "ID": 2,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 12,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+        "song_title": "Alleluia! alleluia!",
+        "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+        "song_collection_number": 5,
+        "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:4",
+        "section_position": 4,
+        "section_label": "Chorus (repeat 3)",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 4,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Let kindred voices join,\nHonouring the Lamb of God\nWho teaches us by bread and wine\nThe mystery of His body.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 13,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+        "song_title": "Alleluia! alleluia!",
+        "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+        "song_collection_number": 5,
+        "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:5",
+        "section_position": 5,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 3,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 5,
+          "videopsalm_section": {
+            "ID": 3,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 14,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+        "song_title": "Alleluia! alleluia!",
+        "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+        "song_collection_number": 5,
+        "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:6",
+        "section_position": 6,
+        "section_label": "Chorus (repeat 4)",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 6,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Pour out Your Spirit on us,\nEmpowering us to live as one,\nTo carry Your redeeming love\nTo a world enslaved by sin.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 15,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+        "song_title": "Alleluia! alleluia!",
+        "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+        "song_collection_number": 5,
+        "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:7",
+        "section_position": 7,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 4,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 7,
+          "videopsalm_section": {
+            "ID": 4,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 16,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+        "song_title": "Alleluia! alleluia!",
+        "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+        "song_collection_number": 5,
+        "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:8",
+        "section_position": 8,
+        "section_label": "Chorus (repeat 5)",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 8,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    }
+  ],
+  "revision": 3,
+  "approved_revision": 3,
+  "approved_at": "2026-12-08T16:54:54.773539+00:00",
+  "modified_at": "2026-12-08T16:50:37.405956+00:00",
+  "extraction_mode": "text"
+}

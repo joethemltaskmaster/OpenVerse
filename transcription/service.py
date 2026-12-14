@@ -1,8 +1,7 @@
 """Persistent faster-whisper transcription service.
 
-Constructed with a BackendDecision — the service executes that decision.
-It does not read environment variables or probe hardware. Backend
-resolution is the responsibility of ``backend_resolver.resolve_backend``.
+Executes the backend decision made by ``backend_resolver``. Does not read
+environment variables or probe hardware.
 """
 from __future__ import annotations
 
@@ -36,7 +35,6 @@ class TranscriptionService:
         self._model = None
         self._load_ms: float = 0.0
 
-    # ------------------------------------------------------------------
     @property
     def decision(self) -> BackendDecision:
         return self._decision
@@ -53,9 +51,7 @@ class TranscriptionService:
     def load_ms(self) -> float:
         return self._load_ms
 
-    # ------------------------------------------------------------------
     def ensure_loaded(self) -> None:
-        """Load the local model once. Remote requires no local load."""
         if self._decision.device == "remote":
             return
         if self._model is not None:
@@ -73,7 +69,7 @@ class TranscriptionService:
                 device=self._decision.device,
                 compute_type=self._decision.compute_type or "int8",
             )
-        except Exception as exc:
+        except Exception:
             log.exception(
                 "WhisperModel load failed (device=%s, compute=%s)",
                 self._decision.device, self._decision.compute_type,
@@ -91,12 +87,14 @@ class TranscriptionService:
         filename: str,
         language: Optional[str] = "en",
         on_segment: Optional[Callable[[SegmentDict], None]] = None,
+        vad_filter: bool = False,
     ) -> List[SegmentDict]:
         if self._decision.device == "remote":
             return self._transcribe_remote(filename, language, on_segment)
-
         self.ensure_loaded()
-        return self._transcribe_local(filename, language, on_segment)
+        return self._transcribe_local(
+            filename, language, on_segment, vad_filter=vad_filter,
+        )
 
     def transcribe_pcm(
         self,
@@ -106,7 +104,6 @@ class TranscriptionService:
         on_segment: Optional[Callable[[SegmentDict], None]] = None,
     ) -> List[SegmentDict]:
         if self._decision.device == "remote":
-            # Remote path expects a file; write to temp WAV.
             fd, path = tempfile.mkstemp(suffix=".wav")
             os.close(fd)
             try:
@@ -132,7 +129,10 @@ class TranscriptionService:
                 wf.setframerate(sample_rate)
                 wf.writeframes(pcm)
             segments, _info = self._model.transcribe(
-                path, language=language or None, vad_filter=False,
+                path,
+                language=language or None,
+                vad_filter=False,
+                condition_on_previous_text=False,
             )
             out: List[SegmentDict] = []
             for s in segments:
@@ -156,9 +156,13 @@ class TranscriptionService:
         filename: str,
         language: Optional[str],
         on_segment: Optional[Callable[[SegmentDict], None]],
+        vad_filter: bool = False,
     ) -> List[SegmentDict]:
         segments, _info = self._model.transcribe(
-            filename, language=language or None, vad_filter=False,
+            filename,
+            language=language or None,
+            vad_filter=vad_filter,
+            condition_on_previous_text=False,
         )
         out: List[SegmentDict] = []
         for s in segments:
@@ -221,9 +225,7 @@ class TranscriptionService:
                             except Exception:
                                 log.exception("on_segment callback raised")
                     elif kind == "error":
-                        raise RuntimeError(
-                            f"server error: {msg['message']}"
-                        )
+                        raise RuntimeError(f"server error: {msg['message']}")
                     elif kind == "done":
                         done = True
         if not done:
@@ -233,8 +235,6 @@ class TranscriptionService:
         return segs
 
 
-# ----------------------------------------------------------------------
-# Singleton — set once by main.py after resolve_backend()
 # ----------------------------------------------------------------------
 _shared_service: Optional[TranscriptionService] = None
 
@@ -257,11 +257,6 @@ def transcribe_audio(
     language: str = "en",
     on_segment: Optional[Callable[[SegmentDict], None]] = None,
 ) -> List[SegmentDict]:
-    """Compatibility wrapper. Delegates to the configured service.
-
-    Does NOT initiate a new backend resolution; the decision was made at
-    startup and the service executes it.
-    """
     return get_service().transcribe_file(
         filename, language=language, on_segment=on_segment,
     )

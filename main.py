@@ -9,6 +9,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Optional
 from PySide6.QtGui import QWindow
+from dotenv import dotenv_values, load_dotenv
 
 from PySide6.QtCore import QObject, QThread, QTimer, Signal, Slot, Qt
 from PySide6.QtGui import QGuiApplication
@@ -31,6 +32,40 @@ from content import ContentLibrary, ManualPresentationSession, import_content_fi
 from content.songbook_models import Songbook
 
 log = logging.getLogger(__name__)
+
+# ---------------------------------------------------------------------
+# ENVIRONMENT CONFIGURATION
+# ---------------------------------------------------------------------
+
+PROJECT_ROOT = Path(__file__).resolve().parent
+ENV_FILE = PROJECT_ROOT / ".env"
+
+if ENV_FILE.is_file():
+    # Read values from the project's actual .env file.
+    _dotenv_values = dotenv_values(ENV_FILE)
+
+    # Load .env values without overriding non-empty system variables.
+    load_dotenv(dotenv_path=ENV_FILE, override=False)
+
+    # Handle environment variables that exist but are empty.
+    # An empty system variable can otherwise prevent load_dotenv
+    # from populating the corresponding .env value.
+    for _key in (
+        "OPENVERSE_DEVICE",
+        "OPENVERSE_COLAB_URL",
+        "OPENVERSE_COLAB_TOKEN",
+    ):
+        if not os.environ.get(_key, "").strip():
+            _value = _dotenv_values.get(_key)
+
+            if _value and _value.strip():
+                os.environ[_key] = _value.strip()
+
+else:
+    log.warning(
+        "OpenVerse environment file not found: %s",
+        ENV_FILE,
+    )
 
 AUDIO_SOURCE: str | None = r"C:\Users\Joseph\Desktop\OpenVerse\sermon.mp3"
 

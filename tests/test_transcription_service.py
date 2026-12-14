@@ -1,10 +1,20 @@
 """Transcription service tests — uses a fake model to verify lifecycle."""
 import os
-import pytest
+# import pytest
 
 os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
 
 from transcription.service import TranscriptionService
+from transcription.backend_resolver import BackendDecision
+
+def _cpu_decision():
+    return BackendDecision(
+        device="cpu",
+        compute_type="int8",
+        remote_url=None,
+        source="test",
+        reason="Unit test local CPU",
+    )
 
 
 class _FakeSegment:
@@ -33,7 +43,10 @@ def test_model_loaded_once(monkeypatch):
     import faster_whisper
     monkeypatch.setattr(faster_whisper, "WhisperModel", fake_whisper_model)
 
-    svc = TranscriptionService(model_name="tiny")
+    svc = TranscriptionService(
+        _cpu_decision(),
+        model_name="tiny",
+    )
     svc.ensure_loaded()
     svc.ensure_loaded()
     svc.ensure_loaded()
@@ -47,7 +60,10 @@ def test_incremental_segments(monkeypatch, tmp_path):
         lambda name, device, compute_type: _FakeModel(name, device, compute_type),
     )
 
-    svc = TranscriptionService(model_name="tiny")
+    svc = TranscriptionService(
+        _cpu_decision(),
+        model_name="tiny",
+    )
     seen = []
     result = svc.transcribe_file(
         str(tmp_path / "dummy.wav"),

@@ -1,0 +1,3324 @@
+{
+  "id": "draft-songbook-25b63808127a4c20a98702d5ab6c3987",
+  "content_id": "songbook:82a66fa2bc6a550fa84938cae3238042",
+  "title": "Selected song content",
+  "slides": [
+    {
+      "slide_id": "song-cb2a23ab4a-section-0-b64335",
+      "body": "Alleluia, alleluia,\nAlleluia, alleluia.\nAlleluia, alleluia,\nAlleluia, alleluia.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Alleluia, alleluia,\nAlleluia, alleluia.\nAlleluia, alleluia,\nAlleluia, alleluia.",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 0,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "cb2a23ab4a115dd6908dce4512182844",
+            "song_title": "Alleluia",
+            "song_guid": "fa0abc04-c280-4c1d-982a-baf6a3575bcc",
+            "song_collection_number": 4,
+            "section_id": "cb2a23ab4a115dd6908dce4512182844:section:0",
+            "section_position": 0,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 1,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 0,
+              "videopsalm_section": {
+                "ID": 1,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        0
+      ]
+    },
+    {
+      "slide_id": "song-cb2a23ab4a-section-1-46f41f",
+      "body": "He’s my Saviour…",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "He’s my Saviour…",
+          "level": 0,
+          "line_count": 1,
+          "source_index": 1,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "cb2a23ab4a115dd6908dce4512182844",
+            "song_title": "Alleluia",
+            "song_guid": "fa0abc04-c280-4c1d-982a-baf6a3575bcc",
+            "song_collection_number": 4,
+            "section_id": "cb2a23ab4a115dd6908dce4512182844:section:1",
+            "section_position": 1,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 2,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 1,
+              "videopsalm_section": {
+                "ID": 2,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        1
+      ]
+    },
+    {
+      "slide_id": "song-cb2a23ab4a-section-2-79e0dd",
+      "body": "He is worthy…",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "He is worthy…",
+          "level": 0,
+          "line_count": 1,
+          "source_index": 2,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "cb2a23ab4a115dd6908dce4512182844",
+            "song_title": "Alleluia",
+            "song_guid": "fa0abc04-c280-4c1d-982a-baf6a3575bcc",
+            "song_collection_number": 4,
+            "section_id": "cb2a23ab4a115dd6908dce4512182844:section:2",
+            "section_position": 2,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 3,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 2,
+              "videopsalm_section": {
+                "ID": 3,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        2
+      ]
+    },
+    {
+      "slide_id": "song-cb2a23ab4a-section-3-ac3216",
+      "body": "I will praise Him…",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "I will praise Him…",
+          "level": 0,
+          "line_count": 1,
+          "source_index": 3,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "cb2a23ab4a115dd6908dce4512182844",
+            "song_title": "Alleluia",
+            "song_guid": "fa0abc04-c280-4c1d-982a-baf6a3575bcc",
+            "song_collection_number": 4,
+            "section_id": "cb2a23ab4a115dd6908dce4512182844:section:3",
+            "section_position": 3,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 4,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 3,
+              "videopsalm_section": {
+                "ID": 4,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        3
+      ]
+    },
+    {
+      "slide_id": "song-564fb5f53c-section-0-e21143",
+      "body": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 4,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+            "song_title": "Alleluia! alleluia!",
+            "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+            "song_collection_number": 5,
+            "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:0",
+            "section_position": 0,
+            "section_label": "Chorus",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 0,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        4
+      ]
+    },
+    {
+      "slide_id": "song-564fb5f53c-section-1-6722e6",
+      "body": "Create in us, O God\nA humble heart that sets us free\nTo proclaim the wondrous majesty\nOf our Father in heaven.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Create in us, O God\nA humble heart that sets us free\nTo proclaim the wondrous majesty\nOf our Father in heaven.",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 5,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+            "song_title": "Alleluia! alleluia!",
+            "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+            "song_collection_number": 5,
+            "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:1",
+            "section_position": 1,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 1,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 1,
+              "videopsalm_section": {
+                "ID": 1,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        5
+      ]
+    },
+    {
+      "slide_id": "song-564fb5f53c-section-2-8081c8",
+      "body": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 6,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+            "song_title": "Alleluia! alleluia!",
+            "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+            "song_collection_number": 5,
+            "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:2",
+            "section_position": 2,
+            "section_label": "Chorus (repeat 2)",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 2,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        6
+      ]
+    },
+    {
+      "slide_id": "song-564fb5f53c-section-3-35794d",
+      "body": "We bear the name of Christ,\nJustified, we meet with Him.\nHis words and presence calm our fear,\nRevealing God our Father here.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "We bear the name of Christ,\nJustified, we meet with Him.\nHis words and presence calm our fear,\nRevealing God our Father here.",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 7,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+            "song_title": "Alleluia! alleluia!",
+            "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+            "song_collection_number": 5,
+            "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:3",
+            "section_position": 3,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 2,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 3,
+              "videopsalm_section": {
+                "ID": 2,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        7
+      ]
+    },
+    {
+      "slide_id": "song-564fb5f53c-section-4-1d35d1",
+      "body": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 8,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+            "song_title": "Alleluia! alleluia!",
+            "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+            "song_collection_number": 5,
+            "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:4",
+            "section_position": 4,
+            "section_label": "Chorus (repeat 3)",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 4,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        8
+      ]
+    },
+    {
+      "slide_id": "song-564fb5f53c-section-5-95920b",
+      "body": "Let kindred voices join,\nHonouring the Lamb of God\nWho teaches us by bread and wine\nThe mystery of His body.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Let kindred voices join,\nHonouring the Lamb of God\nWho teaches us by bread and wine\nThe mystery of His body.",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 9,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+            "song_title": "Alleluia! alleluia!",
+            "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+            "song_collection_number": 5,
+            "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:5",
+            "section_position": 5,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 3,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 5,
+              "videopsalm_section": {
+                "ID": 3,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        9
+      ]
+    },
+    {
+      "slide_id": "song-564fb5f53c-section-6-c8a8c5",
+      "body": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 10,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+            "song_title": "Alleluia! alleluia!",
+            "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+            "song_collection_number": 5,
+            "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:6",
+            "section_position": 6,
+            "section_label": "Chorus (repeat 4)",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 6,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        10
+      ]
+    },
+    {
+      "slide_id": "song-564fb5f53c-section-7-fc37e0",
+      "body": "Pour out Your Spirit on us,\nEmpowering us to live as one,\nTo carry Your redeeming love\nTo a world enslaved by sin.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Pour out Your Spirit on us,\nEmpowering us to live as one,\nTo carry Your redeeming love\nTo a world enslaved by sin.",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 11,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+            "song_title": "Alleluia! alleluia!",
+            "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+            "song_collection_number": 5,
+            "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:7",
+            "section_position": 7,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 4,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 7,
+              "videopsalm_section": {
+                "ID": 4,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        11
+      ]
+    },
+    {
+      "slide_id": "song-564fb5f53c-section-8-b9d485",
+      "body": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 12,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+            "song_title": "Alleluia! alleluia!",
+            "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+            "song_collection_number": 5,
+            "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:8",
+            "section_position": 8,
+            "section_label": "Chorus (repeat 5)",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 8,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        12
+      ]
+    },
+    {
+      "slide_id": "song-b07517cebf-section-0-9cda39",
+      "body": "Alleluia, alleluia,\nGive thanks to the risen Lord,\nAlleluia, alleluia, give praise to His name.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Alleluia, alleluia,\nGive thanks to the risen Lord,\nAlleluia, alleluia, give praise to His name.",
+          "level": 0,
+          "line_count": 3,
+          "source_index": 13,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "b07517cebf4d5869a583a70351ae5be3",
+            "song_title": "Alleluia, alleluia",
+            "song_guid": "d6859d48-cde5-45e2-871f-601a7f82b505",
+            "song_collection_number": 6,
+            "section_id": "b07517cebf4d5869a583a70351ae5be3:section:0",
+            "section_position": 0,
+            "section_label": "Chorus",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 0,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        13
+      ]
+    },
+    {
+      "slide_id": "song-b07517cebf-section-1-92a9f5",
+      "body": "Jesus is Lord of all the earth,\nHe is the King of creation.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Jesus is Lord of all the earth,\nHe is the King of creation.",
+          "level": 0,
+          "line_count": 2,
+          "source_index": 14,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "b07517cebf4d5869a583a70351ae5be3",
+            "song_title": "Alleluia, alleluia",
+            "song_guid": "d6859d48-cde5-45e2-871f-601a7f82b505",
+            "song_collection_number": 6,
+            "section_id": "b07517cebf4d5869a583a70351ae5be3:section:1",
+            "section_position": 1,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 1,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 1,
+              "videopsalm_section": {
+                "ID": 1,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        14
+      ]
+    },
+    {
+      "slide_id": "song-b07517cebf-section-2-f0b4f8",
+      "body": "Alleluia, alleluia,\nGive thanks to the risen Lord,\nAlleluia, alleluia, give praise to His name.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Alleluia, alleluia,\nGive thanks to the risen Lord,\nAlleluia, alleluia, give praise to His name.",
+          "level": 0,
+          "line_count": 3,
+          "source_index": 15,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "b07517cebf4d5869a583a70351ae5be3",
+            "song_title": "Alleluia, alleluia",
+            "song_guid": "d6859d48-cde5-45e2-871f-601a7f82b505",
+            "song_collection_number": 6,
+            "section_id": "b07517cebf4d5869a583a70351ae5be3:section:2",
+            "section_position": 2,
+            "section_label": "Chorus (repeat 2)",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 2,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        15
+      ]
+    },
+    {
+      "slide_id": "song-b07517cebf-section-3-433083",
+      "body": "Spread the good news o’er all the earth,\nJesus has died and has risen.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Spread the good news o’er all the earth,\nJesus has died and has risen.",
+          "level": 0,
+          "line_count": 2,
+          "source_index": 16,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "b07517cebf4d5869a583a70351ae5be3",
+            "song_title": "Alleluia, alleluia",
+            "song_guid": "d6859d48-cde5-45e2-871f-601a7f82b505",
+            "song_collection_number": 6,
+            "section_id": "b07517cebf4d5869a583a70351ae5be3:section:3",
+            "section_position": 3,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 2,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 3,
+              "videopsalm_section": {
+                "ID": 2,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        16
+      ]
+    },
+    {
+      "slide_id": "song-b07517cebf-section-4-926d72",
+      "body": "Alleluia, alleluia,\nGive thanks to the risen Lord,\nAlleluia, alleluia, give praise to His name.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Alleluia, alleluia,\nGive thanks to the risen Lord,\nAlleluia, alleluia, give praise to His name.",
+          "level": 0,
+          "line_count": 3,
+          "source_index": 17,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "b07517cebf4d5869a583a70351ae5be3",
+            "song_title": "Alleluia, alleluia",
+            "song_guid": "d6859d48-cde5-45e2-871f-601a7f82b505",
+            "song_collection_number": 6,
+            "section_id": "b07517cebf4d5869a583a70351ae5be3:section:4",
+            "section_position": 4,
+            "section_label": "Chorus (repeat 3)",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 4,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        17
+      ]
+    },
+    {
+      "slide_id": "song-b07517cebf-section-5-a97f0f",
+      "body": "We have been crucified with Christ,\nNow we shall live forever.\nGod has proclaimed the just reward,\nLife for all men, alleluia!",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "We have been crucified with Christ,\nNow we shall live forever.\nGod has proclaimed the just reward,\nLife for all men, alleluia!",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 18,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "b07517cebf4d5869a583a70351ae5be3",
+            "song_title": "Alleluia, alleluia",
+            "song_guid": "d6859d48-cde5-45e2-871f-601a7f82b505",
+            "song_collection_number": 6,
+            "section_id": "b07517cebf4d5869a583a70351ae5be3:section:5",
+            "section_position": 5,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 3,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 5,
+              "videopsalm_section": {
+                "ID": 3,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        18
+      ]
+    },
+    {
+      "slide_id": "song-b07517cebf-section-6-1fc653",
+      "body": "Alleluia, alleluia,\nGive thanks to the risen Lord,\nAlleluia, alleluia, give praise to His name.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Alleluia, alleluia,\nGive thanks to the risen Lord,\nAlleluia, alleluia, give praise to His name.",
+          "level": 0,
+          "line_count": 3,
+          "source_index": 19,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "b07517cebf4d5869a583a70351ae5be3",
+            "song_title": "Alleluia, alleluia",
+            "song_guid": "d6859d48-cde5-45e2-871f-601a7f82b505",
+            "song_collection_number": 6,
+            "section_id": "b07517cebf4d5869a583a70351ae5be3:section:6",
+            "section_position": 6,
+            "section_label": "Chorus (repeat 4)",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 6,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        19
+      ]
+    },
+    {
+      "slide_id": "song-b07517cebf-section-7-5f555b",
+      "body": "Come let us praise the living God,\nJoyfully sing to our Saviour.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Come let us praise the living God,\nJoyfully sing to our Saviour.",
+          "level": 0,
+          "line_count": 2,
+          "source_index": 20,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "b07517cebf4d5869a583a70351ae5be3",
+            "song_title": "Alleluia, alleluia",
+            "song_guid": "d6859d48-cde5-45e2-871f-601a7f82b505",
+            "song_collection_number": 6,
+            "section_id": "b07517cebf4d5869a583a70351ae5be3:section:7",
+            "section_position": 7,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 4,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 7,
+              "videopsalm_section": {
+                "ID": 4,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        20
+      ]
+    },
+    {
+      "slide_id": "song-b07517cebf-section-8-001d4b",
+      "body": "Alleluia, alleluia,\nGive thanks to the risen Lord,\nAlleluia, alleluia, give praise to His name.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Alleluia, alleluia,\nGive thanks to the risen Lord,\nAlleluia, alleluia, give praise to His name.",
+          "level": 0,
+          "line_count": 3,
+          "source_index": 21,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "b07517cebf4d5869a583a70351ae5be3",
+            "song_title": "Alleluia, alleluia",
+            "song_guid": "d6859d48-cde5-45e2-871f-601a7f82b505",
+            "song_collection_number": 6,
+            "section_id": "b07517cebf4d5869a583a70351ae5be3:section:8",
+            "section_position": 8,
+            "section_label": "Chorus (repeat 5)",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 8,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        21
+      ]
+    },
+    {
+      "slide_id": "song-9961948773-section-0-5a98b1",
+      "body": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+          "level": 0,
+          "line_count": 2,
+          "source_index": 22,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "9961948773cd56c6b82f09042c462359",
+            "song_title": "Broken for me",
+            "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+            "song_collection_number": 53,
+            "section_id": "9961948773cd56c6b82f09042c462359:section:0",
+            "section_position": 0,
+            "section_label": "Chorus",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 0,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        22
+      ]
+    },
+    {
+      "slide_id": "song-9961948773-section-1-b7fdeb",
+      "body": "He offered His body, He poured out His soul;\nJesus was broken, that we might be whole:",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "He offered His body, He poured out His soul;\nJesus was broken, that we might be whole:",
+          "level": 0,
+          "line_count": 2,
+          "source_index": 23,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "9961948773cd56c6b82f09042c462359",
+            "song_title": "Broken for me",
+            "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+            "song_collection_number": 53,
+            "section_id": "9961948773cd56c6b82f09042c462359:section:1",
+            "section_position": 1,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 1,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 1,
+              "videopsalm_section": {
+                "ID": 1,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        23
+      ]
+    },
+    {
+      "slide_id": "song-9961948773-section-2-7eaa14",
+      "body": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+          "level": 0,
+          "line_count": 2,
+          "source_index": 24,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "9961948773cd56c6b82f09042c462359",
+            "song_title": "Broken for me",
+            "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+            "song_collection_number": 53,
+            "section_id": "9961948773cd56c6b82f09042c462359:section:2",
+            "section_position": 2,
+            "section_label": "Chorus (repeat 2)",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 2,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        24
+      ]
+    },
+    {
+      "slide_id": "song-9961948773-section-3-1f1ef1",
+      "body": "Come to My table and with Me dine;\nEat of My bread and drink of My wine.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Come to My table and with Me dine;\nEat of My bread and drink of My wine.",
+          "level": 0,
+          "line_count": 2,
+          "source_index": 25,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "9961948773cd56c6b82f09042c462359",
+            "song_title": "Broken for me",
+            "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+            "song_collection_number": 53,
+            "section_id": "9961948773cd56c6b82f09042c462359:section:3",
+            "section_position": 3,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 2,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 3,
+              "videopsalm_section": {
+                "ID": 2,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        25
+      ]
+    },
+    {
+      "slide_id": "song-9961948773-section-4-470d84",
+      "body": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+          "level": 0,
+          "line_count": 2,
+          "source_index": 26,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "9961948773cd56c6b82f09042c462359",
+            "song_title": "Broken for me",
+            "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+            "song_collection_number": 53,
+            "section_id": "9961948773cd56c6b82f09042c462359:section:4",
+            "section_position": 4,
+            "section_label": "Chorus (repeat 3)",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 4,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        26
+      ]
+    },
+    {
+      "slide_id": "song-9961948773-section-5-8d1f40",
+      "body": "This is My body given for you;\nEat it remembering I died for you.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "This is My body given for you;\nEat it remembering I died for you.",
+          "level": 0,
+          "line_count": 2,
+          "source_index": 27,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "9961948773cd56c6b82f09042c462359",
+            "song_title": "Broken for me",
+            "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+            "song_collection_number": 53,
+            "section_id": "9961948773cd56c6b82f09042c462359:section:5",
+            "section_position": 5,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 3,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 5,
+              "videopsalm_section": {
+                "ID": 3,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        27
+      ]
+    },
+    {
+      "slide_id": "song-9961948773-section-6-1a77a8",
+      "body": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+          "level": 0,
+          "line_count": 2,
+          "source_index": 28,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "9961948773cd56c6b82f09042c462359",
+            "song_title": "Broken for me",
+            "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+            "song_collection_number": 53,
+            "section_id": "9961948773cd56c6b82f09042c462359:section:6",
+            "section_position": 6,
+            "section_label": "Chorus (repeat 4)",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 6,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        28
+      ]
+    },
+    {
+      "slide_id": "song-9961948773-section-7-65ea3e",
+      "body": "This is My blood I shed for you;\nFor your forgiveness, making you new.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "This is My blood I shed for you;\nFor your forgiveness, making you new.",
+          "level": 0,
+          "line_count": 2,
+          "source_index": 29,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "9961948773cd56c6b82f09042c462359",
+            "song_title": "Broken for me",
+            "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+            "song_collection_number": 53,
+            "section_id": "9961948773cd56c6b82f09042c462359:section:7",
+            "section_position": 7,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 4,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 7,
+              "videopsalm_section": {
+                "ID": 4,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        29
+      ]
+    },
+    {
+      "slide_id": "song-9961948773-section-8-5c83a7",
+      "body": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+          "level": 0,
+          "line_count": 2,
+          "source_index": 30,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "9961948773cd56c6b82f09042c462359",
+            "song_title": "Broken for me",
+            "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+            "song_collection_number": 53,
+            "section_id": "9961948773cd56c6b82f09042c462359:section:8",
+            "section_position": 8,
+            "section_label": "Chorus (repeat 5)",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 8,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        30
+      ]
+    },
+    {
+      "slide_id": "song-c4be64df2a-section-0-7260db",
+      "body": "Christ triumphant, ever reigning,\nSaviour, Master, King,\nLord of heaven, our lives sustaining,\nHear us as we sing:",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Christ triumphant, ever reigning,\nSaviour, Master, King,\nLord of heaven, our lives sustaining,\nHear us as we sing:",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 31,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "c4be64df2a555898ab4ce06cda33cdbd",
+            "song_title": "Christ triumphant",
+            "song_guid": "d3fcaca5-f240-4aa8-ba1c-6d5d8aaa6108",
+            "song_collection_number": 62,
+            "section_id": "c4be64df2a555898ab4ce06cda33cdbd:section:0",
+            "section_position": 0,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 1,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 0,
+              "videopsalm_section": {
+                "ID": 1,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        31
+      ]
+    },
+    {
+      "slide_id": "song-c4be64df2a-section-1-1b2fe2",
+      "body": "Yours the glory and the crown,\nThe high renown, the eternal name.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Yours the glory and the crown,\nThe high renown, the eternal name.",
+          "level": 0,
+          "line_count": 2,
+          "source_index": 32,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "c4be64df2a555898ab4ce06cda33cdbd",
+            "song_title": "Christ triumphant",
+            "song_guid": "d3fcaca5-f240-4aa8-ba1c-6d5d8aaa6108",
+            "song_collection_number": 62,
+            "section_id": "c4be64df2a555898ab4ce06cda33cdbd:section:1",
+            "section_position": 1,
+            "section_label": "Chorus",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 1,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        32
+      ]
+    },
+    {
+      "slide_id": "song-c4be64df2a-section-2-65e478",
+      "body": "Word incarnate, truth revealing,\nSon of Man on earth!\nPower and majesty concealing\nBy your humble birth:",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Word incarnate, truth revealing,\nSon of Man on earth!\nPower and majesty concealing\nBy your humble birth:",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 33,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "c4be64df2a555898ab4ce06cda33cdbd",
+            "song_title": "Christ triumphant",
+            "song_guid": "d3fcaca5-f240-4aa8-ba1c-6d5d8aaa6108",
+            "song_collection_number": 62,
+            "section_id": "c4be64df2a555898ab4ce06cda33cdbd:section:2",
+            "section_position": 2,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 2,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 2,
+              "videopsalm_section": {
+                "ID": 2,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        33
+      ]
+    },
+    {
+      "slide_id": "song-c4be64df2a-section-3-5aed95",
+      "body": "Yours the glory and the crown,\nThe high renown, the eternal name.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Yours the glory and the crown,\nThe high renown, the eternal name.",
+          "level": 0,
+          "line_count": 2,
+          "source_index": 34,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "c4be64df2a555898ab4ce06cda33cdbd",
+            "song_title": "Christ triumphant",
+            "song_guid": "d3fcaca5-f240-4aa8-ba1c-6d5d8aaa6108",
+            "song_collection_number": 62,
+            "section_id": "c4be64df2a555898ab4ce06cda33cdbd:section:3",
+            "section_position": 3,
+            "section_label": "Chorus (repeat 2)",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 3,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        34
+      ]
+    },
+    {
+      "slide_id": "song-c4be64df2a-section-4-1ced80",
+      "body": "Suffering Servant, scorned, ill-treated,\nVictim crucified!\nDeath is through the cross defeated,\nSinners justified:",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Suffering Servant, scorned, ill-treated,\nVictim crucified!\nDeath is through the cross defeated,\nSinners justified:",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 35,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "c4be64df2a555898ab4ce06cda33cdbd",
+            "song_title": "Christ triumphant",
+            "song_guid": "d3fcaca5-f240-4aa8-ba1c-6d5d8aaa6108",
+            "song_collection_number": 62,
+            "section_id": "c4be64df2a555898ab4ce06cda33cdbd:section:4",
+            "section_position": 4,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 3,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 4,
+              "videopsalm_section": {
+                "ID": 3,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        35
+      ]
+    },
+    {
+      "slide_id": "song-c4be64df2a-section-5-d3f794",
+      "body": "Yours the glory and the crown,\nThe high renown, the eternal name.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Yours the glory and the crown,\nThe high renown, the eternal name.",
+          "level": 0,
+          "line_count": 2,
+          "source_index": 36,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "c4be64df2a555898ab4ce06cda33cdbd",
+            "song_title": "Christ triumphant",
+            "song_guid": "d3fcaca5-f240-4aa8-ba1c-6d5d8aaa6108",
+            "song_collection_number": 62,
+            "section_id": "c4be64df2a555898ab4ce06cda33cdbd:section:5",
+            "section_position": 5,
+            "section_label": "Chorus (repeat 3)",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 5,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        36
+      ]
+    },
+    {
+      "slide_id": "song-c4be64df2a-section-6-c1eeff",
+      "body": "Priestly King, enthroned forever\nHigh in heaven above!\nSin and death and hell shall never\nStifle hymns of love:",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Priestly King, enthroned forever\nHigh in heaven above!\nSin and death and hell shall never\nStifle hymns of love:",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 37,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "c4be64df2a555898ab4ce06cda33cdbd",
+            "song_title": "Christ triumphant",
+            "song_guid": "d3fcaca5-f240-4aa8-ba1c-6d5d8aaa6108",
+            "song_collection_number": 62,
+            "section_id": "c4be64df2a555898ab4ce06cda33cdbd:section:6",
+            "section_position": 6,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 4,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 6,
+              "videopsalm_section": {
+                "ID": 4,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        37
+      ]
+    },
+    {
+      "slide_id": "song-c4be64df2a-section-7-10b011",
+      "body": "Yours the glory and the crown,\nThe high renown, the eternal name.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Yours the glory and the crown,\nThe high renown, the eternal name.",
+          "level": 0,
+          "line_count": 2,
+          "source_index": 38,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "c4be64df2a555898ab4ce06cda33cdbd",
+            "song_title": "Christ triumphant",
+            "song_guid": "d3fcaca5-f240-4aa8-ba1c-6d5d8aaa6108",
+            "song_collection_number": 62,
+            "section_id": "c4be64df2a555898ab4ce06cda33cdbd:section:7",
+            "section_position": 7,
+            "section_label": "Chorus (repeat 4)",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 7,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        38
+      ]
+    },
+    {
+      "slide_id": "song-c4be64df2a-section-8-3ba4c8",
+      "body": "So, our hearts and voices raising\nThrough the ages long,\nCeaselessly upon You gazing,\nThis shall be our song:",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "So, our hearts and voices raising\nThrough the ages long,\nCeaselessly upon You gazing,\nThis shall be our song:",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 39,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "c4be64df2a555898ab4ce06cda33cdbd",
+            "song_title": "Christ triumphant",
+            "song_guid": "d3fcaca5-f240-4aa8-ba1c-6d5d8aaa6108",
+            "song_collection_number": 62,
+            "section_id": "c4be64df2a555898ab4ce06cda33cdbd:section:8",
+            "section_position": 8,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 5,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 8,
+              "videopsalm_section": {
+                "ID": 5,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        39
+      ]
+    },
+    {
+      "slide_id": "song-c4be64df2a-section-9-da0e0c",
+      "body": "Yours the glory and the crown,\nThe high renown, the eternal name.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Yours the glory and the crown,\nThe high renown, the eternal name.",
+          "level": 0,
+          "line_count": 2,
+          "source_index": 40,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "c4be64df2a555898ab4ce06cda33cdbd",
+            "song_title": "Christ triumphant",
+            "song_guid": "d3fcaca5-f240-4aa8-ba1c-6d5d8aaa6108",
+            "song_collection_number": 62,
+            "section_id": "c4be64df2a555898ab4ce06cda33cdbd:section:9",
+            "section_position": 9,
+            "section_label": "Chorus (repeat 5)",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 9,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        40
+      ]
+    }
+  ],
+  "profile": {
+    "name": "Default",
+    "font_family": "Georgia",
+    "base_point_size": 48,
+    "weight": 400,
+    "alignment": "center",
+    "vertical_alignment": "middle",
+    "line_leading": 1.0,
+    "paragraph_spacing": 12,
+    "stanza_spacing": 24,
+    "margin_top": 64,
+    "margin_bottom": 64,
+    "margin_left": 100,
+    "margin_right": 100,
+    "background_color": "#0b0d10",
+    "background_image": null,
+    "background_fit": "cover",
+    "background_overlay_opacity": 20,
+    "foreground_color": "#f4f1ea",
+    "accent_color": "#d8c48a",
+    "image_fit": "contain",
+    "word_wrap": true,
+    "auto_font_reduction": true,
+    "min_font_point_size": 22,
+    "break_long_words": false,
+    "body_x_fraction": 0.0,
+    "body_y_fraction": 0.03,
+    "body_width_fraction": 1.0,
+    "body_height_fraction": 1.0
+  },
+  "source_blocks": [
+    {
+      "kind": "stanza",
+      "text": "Alleluia, alleluia,\nAlleluia, alleluia.\nAlleluia, alleluia,\nAlleluia, alleluia.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "cb2a23ab4a115dd6908dce4512182844",
+        "song_title": "Alleluia",
+        "song_guid": "fa0abc04-c280-4c1d-982a-baf6a3575bcc",
+        "song_collection_number": 4,
+        "section_id": "cb2a23ab4a115dd6908dce4512182844:section:0",
+        "section_position": 0,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 1,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 0,
+          "videopsalm_section": {
+            "ID": 1,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He’s my Saviour…",
+      "level": 0,
+      "line_count": 1,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "cb2a23ab4a115dd6908dce4512182844",
+        "song_title": "Alleluia",
+        "song_guid": "fa0abc04-c280-4c1d-982a-baf6a3575bcc",
+        "song_collection_number": 4,
+        "section_id": "cb2a23ab4a115dd6908dce4512182844:section:1",
+        "section_position": 1,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 2,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 1,
+          "videopsalm_section": {
+            "ID": 2,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He is worthy…",
+      "level": 0,
+      "line_count": 1,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "cb2a23ab4a115dd6908dce4512182844",
+        "song_title": "Alleluia",
+        "song_guid": "fa0abc04-c280-4c1d-982a-baf6a3575bcc",
+        "song_collection_number": 4,
+        "section_id": "cb2a23ab4a115dd6908dce4512182844:section:2",
+        "section_position": 2,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 3,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 2,
+          "videopsalm_section": {
+            "ID": 3,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I will praise Him…",
+      "level": 0,
+      "line_count": 1,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "cb2a23ab4a115dd6908dce4512182844",
+        "song_title": "Alleluia",
+        "song_guid": "fa0abc04-c280-4c1d-982a-baf6a3575bcc",
+        "song_collection_number": 4,
+        "section_id": "cb2a23ab4a115dd6908dce4512182844:section:3",
+        "section_position": 3,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 4,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 3,
+          "videopsalm_section": {
+            "ID": 4,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+        "song_title": "Alleluia! alleluia!",
+        "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+        "song_collection_number": 5,
+        "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:0",
+        "section_position": 0,
+        "section_label": "Chorus",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 0,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Create in us, O God\nA humble heart that sets us free\nTo proclaim the wondrous majesty\nOf our Father in heaven.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+        "song_title": "Alleluia! alleluia!",
+        "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+        "song_collection_number": 5,
+        "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:1",
+        "section_position": 1,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 1,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 1,
+          "videopsalm_section": {
+            "ID": 1,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+        "song_title": "Alleluia! alleluia!",
+        "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+        "song_collection_number": 5,
+        "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:2",
+        "section_position": 2,
+        "section_label": "Chorus (repeat 2)",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 2,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We bear the name of Christ,\nJustified, we meet with Him.\nHis words and presence calm our fear,\nRevealing God our Father here.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 7,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+        "song_title": "Alleluia! alleluia!",
+        "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+        "song_collection_number": 5,
+        "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:3",
+        "section_position": 3,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 2,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 3,
+          "videopsalm_section": {
+            "ID": 2,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 8,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+        "song_title": "Alleluia! alleluia!",
+        "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+        "song_collection_number": 5,
+        "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:4",
+        "section_position": 4,
+        "section_label": "Chorus (repeat 3)",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 4,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Let kindred voices join,\nHonouring the Lamb of God\nWho teaches us by bread and wine\nThe mystery of His body.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 9,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+        "song_title": "Alleluia! alleluia!",
+        "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+        "song_collection_number": 5,
+        "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:5",
+        "section_position": 5,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 3,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 5,
+          "videopsalm_section": {
+            "ID": 3,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 10,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+        "song_title": "Alleluia! alleluia!",
+        "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+        "song_collection_number": 5,
+        "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:6",
+        "section_position": 6,
+        "section_label": "Chorus (repeat 4)",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 6,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Pour out Your Spirit on us,\nEmpowering us to live as one,\nTo carry Your redeeming love\nTo a world enslaved by sin.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 11,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+        "song_title": "Alleluia! alleluia!",
+        "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+        "song_collection_number": 5,
+        "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:7",
+        "section_position": 7,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 4,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 7,
+          "videopsalm_section": {
+            "ID": 4,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Alleluia! alleluia!\nOpening our hearts to Him,\nSinging alleluia! alleluia!\nJesus is our King!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 12,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "564fb5f53c545ed5b4cb8fe60b57bbdc",
+        "song_title": "Alleluia! alleluia!",
+        "song_guid": "67a6575c-d025-4aaa-9185-03bac1e17cfd",
+        "song_collection_number": 5,
+        "section_id": "564fb5f53c545ed5b4cb8fe60b57bbdc:section:8",
+        "section_position": 8,
+        "section_label": "Chorus (repeat 5)",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 8,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Alleluia, alleluia,\nGive thanks to the risen Lord,\nAlleluia, alleluia, give praise to His name.",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 13,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "b07517cebf4d5869a583a70351ae5be3",
+        "song_title": "Alleluia, alleluia",
+        "song_guid": "d6859d48-cde5-45e2-871f-601a7f82b505",
+        "song_collection_number": 6,
+        "section_id": "b07517cebf4d5869a583a70351ae5be3:section:0",
+        "section_position": 0,
+        "section_label": "Chorus",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 0,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Jesus is Lord of all the earth,\nHe is the King of creation.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 14,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "b07517cebf4d5869a583a70351ae5be3",
+        "song_title": "Alleluia, alleluia",
+        "song_guid": "d6859d48-cde5-45e2-871f-601a7f82b505",
+        "song_collection_number": 6,
+        "section_id": "b07517cebf4d5869a583a70351ae5be3:section:1",
+        "section_position": 1,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 1,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 1,
+          "videopsalm_section": {
+            "ID": 1,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Alleluia, alleluia,\nGive thanks to the risen Lord,\nAlleluia, alleluia, give praise to His name.",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 15,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "b07517cebf4d5869a583a70351ae5be3",
+        "song_title": "Alleluia, alleluia",
+        "song_guid": "d6859d48-cde5-45e2-871f-601a7f82b505",
+        "song_collection_number": 6,
+        "section_id": "b07517cebf4d5869a583a70351ae5be3:section:2",
+        "section_position": 2,
+        "section_label": "Chorus (repeat 2)",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 2,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Spread the good news o’er all the earth,\nJesus has died and has risen.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 16,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "b07517cebf4d5869a583a70351ae5be3",
+        "song_title": "Alleluia, alleluia",
+        "song_guid": "d6859d48-cde5-45e2-871f-601a7f82b505",
+        "song_collection_number": 6,
+        "section_id": "b07517cebf4d5869a583a70351ae5be3:section:3",
+        "section_position": 3,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 2,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 3,
+          "videopsalm_section": {
+            "ID": 2,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Alleluia, alleluia,\nGive thanks to the risen Lord,\nAlleluia, alleluia, give praise to His name.",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 17,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "b07517cebf4d5869a583a70351ae5be3",
+        "song_title": "Alleluia, alleluia",
+        "song_guid": "d6859d48-cde5-45e2-871f-601a7f82b505",
+        "song_collection_number": 6,
+        "section_id": "b07517cebf4d5869a583a70351ae5be3:section:4",
+        "section_position": 4,
+        "section_label": "Chorus (repeat 3)",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 4,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We have been crucified with Christ,\nNow we shall live forever.\nGod has proclaimed the just reward,\nLife for all men, alleluia!",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 18,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "b07517cebf4d5869a583a70351ae5be3",
+        "song_title": "Alleluia, alleluia",
+        "song_guid": "d6859d48-cde5-45e2-871f-601a7f82b505",
+        "song_collection_number": 6,
+        "section_id": "b07517cebf4d5869a583a70351ae5be3:section:5",
+        "section_position": 5,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 3,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 5,
+          "videopsalm_section": {
+            "ID": 3,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Alleluia, alleluia,\nGive thanks to the risen Lord,\nAlleluia, alleluia, give praise to His name.",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 19,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "b07517cebf4d5869a583a70351ae5be3",
+        "song_title": "Alleluia, alleluia",
+        "song_guid": "d6859d48-cde5-45e2-871f-601a7f82b505",
+        "song_collection_number": 6,
+        "section_id": "b07517cebf4d5869a583a70351ae5be3:section:6",
+        "section_position": 6,
+        "section_label": "Chorus (repeat 4)",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 6,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Come let us praise the living God,\nJoyfully sing to our Saviour.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 20,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "b07517cebf4d5869a583a70351ae5be3",
+        "song_title": "Alleluia, alleluia",
+        "song_guid": "d6859d48-cde5-45e2-871f-601a7f82b505",
+        "song_collection_number": 6,
+        "section_id": "b07517cebf4d5869a583a70351ae5be3:section:7",
+        "section_position": 7,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 4,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 7,
+          "videopsalm_section": {
+            "ID": 4,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Alleluia, alleluia,\nGive thanks to the risen Lord,\nAlleluia, alleluia, give praise to His name.",
+      "level": 0,
+      "line_count": 3,
+      "source_index": 21,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "b07517cebf4d5869a583a70351ae5be3",
+        "song_title": "Alleluia, alleluia",
+        "song_guid": "d6859d48-cde5-45e2-871f-601a7f82b505",
+        "song_collection_number": 6,
+        "section_id": "b07517cebf4d5869a583a70351ae5be3:section:8",
+        "section_position": 8,
+        "section_label": "Chorus (repeat 5)",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 8,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 22,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "9961948773cd56c6b82f09042c462359",
+        "song_title": "Broken for me",
+        "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+        "song_collection_number": 53,
+        "section_id": "9961948773cd56c6b82f09042c462359:section:0",
+        "section_position": 0,
+        "section_label": "Chorus",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 0,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He offered His body, He poured out His soul;\nJesus was broken, that we might be whole:",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 23,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "9961948773cd56c6b82f09042c462359",
+        "song_title": "Broken for me",
+        "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+        "song_collection_number": 53,
+        "section_id": "9961948773cd56c6b82f09042c462359:section:1",
+        "section_position": 1,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 1,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 1,
+          "videopsalm_section": {
+            "ID": 1,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 24,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "9961948773cd56c6b82f09042c462359",
+        "song_title": "Broken for me",
+        "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+        "song_collection_number": 53,
+        "section_id": "9961948773cd56c6b82f09042c462359:section:2",
+        "section_position": 2,
+        "section_label": "Chorus (repeat 2)",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 2,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Come to My table and with Me dine;\nEat of My bread and drink of My wine.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 25,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "9961948773cd56c6b82f09042c462359",
+        "song_title": "Broken for me",
+        "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+        "song_collection_number": 53,
+        "section_id": "9961948773cd56c6b82f09042c462359:section:3",
+        "section_position": 3,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 2,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 3,
+          "videopsalm_section": {
+            "ID": 2,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 26,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "9961948773cd56c6b82f09042c462359",
+        "song_title": "Broken for me",
+        "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+        "song_collection_number": 53,
+        "section_id": "9961948773cd56c6b82f09042c462359:section:4",
+        "section_position": 4,
+        "section_label": "Chorus (repeat 3)",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 4,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "This is My body given for you;\nEat it remembering I died for you.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 27,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "9961948773cd56c6b82f09042c462359",
+        "song_title": "Broken for me",
+        "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+        "song_collection_number": 53,
+        "section_id": "9961948773cd56c6b82f09042c462359:section:5",
+        "section_position": 5,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 3,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 5,
+          "videopsalm_section": {
+            "ID": 3,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 28,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "9961948773cd56c6b82f09042c462359",
+        "song_title": "Broken for me",
+        "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+        "song_collection_number": 53,
+        "section_id": "9961948773cd56c6b82f09042c462359:section:6",
+        "section_position": 6,
+        "section_label": "Chorus (repeat 4)",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 6,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "This is My blood I shed for you;\nFor your forgiveness, making you new.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 29,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "9961948773cd56c6b82f09042c462359",
+        "song_title": "Broken for me",
+        "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+        "song_collection_number": 53,
+        "section_id": "9961948773cd56c6b82f09042c462359:section:7",
+        "section_position": 7,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 4,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 7,
+          "videopsalm_section": {
+            "ID": 4,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 30,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "9961948773cd56c6b82f09042c462359",
+        "song_title": "Broken for me",
+        "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+        "song_collection_number": 53,
+        "section_id": "9961948773cd56c6b82f09042c462359:section:8",
+        "section_position": 8,
+        "section_label": "Chorus (repeat 5)",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 8,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Christ triumphant, ever reigning,\nSaviour, Master, King,\nLord of heaven, our lives sustaining,\nHear us as we sing:",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 31,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "c4be64df2a555898ab4ce06cda33cdbd",
+        "song_title": "Christ triumphant",
+        "song_guid": "d3fcaca5-f240-4aa8-ba1c-6d5d8aaa6108",
+        "song_collection_number": 62,
+        "section_id": "c4be64df2a555898ab4ce06cda33cdbd:section:0",
+        "section_position": 0,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 1,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 0,
+          "videopsalm_section": {
+            "ID": 1,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Yours the glory and the crown,\nThe high renown, the eternal name.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 32,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "c4be64df2a555898ab4ce06cda33cdbd",
+        "song_title": "Christ triumphant",
+        "song_guid": "d3fcaca5-f240-4aa8-ba1c-6d5d8aaa6108",
+        "song_collection_number": 62,
+        "section_id": "c4be64df2a555898ab4ce06cda33cdbd:section:1",
+        "section_position": 1,
+        "section_label": "Chorus",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 1,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Word incarnate, truth revealing,\nSon of Man on earth!\nPower and majesty concealing\nBy your humble birth:",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 33,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "c4be64df2a555898ab4ce06cda33cdbd",
+        "song_title": "Christ triumphant",
+        "song_guid": "d3fcaca5-f240-4aa8-ba1c-6d5d8aaa6108",
+        "song_collection_number": 62,
+        "section_id": "c4be64df2a555898ab4ce06cda33cdbd:section:2",
+        "section_position": 2,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 2,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 2,
+          "videopsalm_section": {
+            "ID": 2,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Yours the glory and the crown,\nThe high renown, the eternal name.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 34,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "c4be64df2a555898ab4ce06cda33cdbd",
+        "song_title": "Christ triumphant",
+        "song_guid": "d3fcaca5-f240-4aa8-ba1c-6d5d8aaa6108",
+        "song_collection_number": 62,
+        "section_id": "c4be64df2a555898ab4ce06cda33cdbd:section:3",
+        "section_position": 3,
+        "section_label": "Chorus (repeat 2)",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 3,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Suffering Servant, scorned, ill-treated,\nVictim crucified!\nDeath is through the cross defeated,\nSinners justified:",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 35,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "c4be64df2a555898ab4ce06cda33cdbd",
+        "song_title": "Christ triumphant",
+        "song_guid": "d3fcaca5-f240-4aa8-ba1c-6d5d8aaa6108",
+        "song_collection_number": 62,
+        "section_id": "c4be64df2a555898ab4ce06cda33cdbd:section:4",
+        "section_position": 4,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 3,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 4,
+          "videopsalm_section": {
+            "ID": 3,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Yours the glory and the crown,\nThe high renown, the eternal name.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 36,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "c4be64df2a555898ab4ce06cda33cdbd",
+        "song_title": "Christ triumphant",
+        "song_guid": "d3fcaca5-f240-4aa8-ba1c-6d5d8aaa6108",
+        "song_collection_number": 62,
+        "section_id": "c4be64df2a555898ab4ce06cda33cdbd:section:5",
+        "section_position": 5,
+        "section_label": "Chorus (repeat 3)",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 5,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Priestly King, enthroned forever\nHigh in heaven above!\nSin and death and hell shall never\nStifle hymns of love:",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 37,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "c4be64df2a555898ab4ce06cda33cdbd",
+        "song_title": "Christ triumphant",
+        "song_guid": "d3fcaca5-f240-4aa8-ba1c-6d5d8aaa6108",
+        "song_collection_number": 62,
+        "section_id": "c4be64df2a555898ab4ce06cda33cdbd:section:6",
+        "section_position": 6,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 4,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 6,
+          "videopsalm_section": {
+            "ID": 4,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Yours the glory and the crown,\nThe high renown, the eternal name.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 38,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "c4be64df2a555898ab4ce06cda33cdbd",
+        "song_title": "Christ triumphant",
+        "song_guid": "d3fcaca5-f240-4aa8-ba1c-6d5d8aaa6108",
+        "song_collection_number": 62,
+        "section_id": "c4be64df2a555898ab4ce06cda33cdbd:section:7",
+        "section_position": 7,
+        "section_label": "Chorus (repeat 4)",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 7,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "So, our hearts and voices raising\nThrough the ages long,\nCeaselessly upon You gazing,\nThis shall be our song:",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 39,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "c4be64df2a555898ab4ce06cda33cdbd",
+        "song_title": "Christ triumphant",
+        "song_guid": "d3fcaca5-f240-4aa8-ba1c-6d5d8aaa6108",
+        "song_collection_number": 62,
+        "section_id": "c4be64df2a555898ab4ce06cda33cdbd:section:8",
+        "section_position": 8,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 5,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 8,
+          "videopsalm_section": {
+            "ID": 5,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Yours the glory and the crown,\nThe high renown, the eternal name.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 40,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "c4be64df2a555898ab4ce06cda33cdbd",
+        "song_title": "Christ triumphant",
+        "song_guid": "d3fcaca5-f240-4aa8-ba1c-6d5d8aaa6108",
+        "song_collection_number": 62,
+        "section_id": "c4be64df2a555898ab4ce06cda33cdbd:section:9",
+        "section_position": 9,
+        "section_label": "Chorus (repeat 5)",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 9,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    }
+  ],
+  "revision": 4,
+  "approved_revision": 4,
+  "approved_at": "2026-12-08T17:00:12.562066+00:00",
+  "modified_at": "2026-12-08T16:59:38.845925+00:00",
+  "extraction_mode": "text"
+}

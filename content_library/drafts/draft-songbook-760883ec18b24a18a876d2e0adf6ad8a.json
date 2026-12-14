@@ -1,0 +1,124 @@
+{
+  "id": "draft-songbook-760883ec18b24a18a876d2e0adf6ad8a",
+  "content_id": "songbook:82a66fa2bc6a550fa84938cae3238042",
+  "title": "Selected song content",
+  "slides": [
+    {
+      "slide_id": "song-85ec69b303-section-0-6060e4",
+      "body": "Abba Father, let me be\nYours and Yours alone.\nMay my will forever be\nEver more Your own.\nNever let my heart grow cold,\nNever let me go.\nAbba Father, let me be\nYours and Yours alone.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Abba Father, let me be\nYours and Yours alone.\nMay my will forever be\nEver more Your own.\nNever let my heart grow cold,\nNever let me go.\nAbba Father, let me be\nYours and Yours alone.",
+          "level": 0,
+          "line_count": 8,
+          "source_index": 0,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "85ec69b303445eb3b3cf17e31a87273b",
+            "song_title": "Abba Father",
+            "song_guid": "ab74f60d-821f-4417-9303-b9db568bb0f4",
+            "song_collection_number": 1,
+            "section_id": "85ec69b303445eb3b3cf17e31a87273b:section:0",
+            "section_position": 0,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 1,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 0,
+              "videopsalm_section": {
+                "ID": 1,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        0
+      ]
+    }
+  ],
+  "profile": {
+    "name": "Default",
+    "font_family": "Georgia",
+    "base_point_size": 48,
+    "weight": 400,
+    "alignment": "center",
+    "vertical_alignment": "top",
+    "line_leading": 1.0,
+    "paragraph_spacing": 12,
+    "stanza_spacing": 24,
+    "margin_top": 64,
+    "margin_bottom": 64,
+    "margin_left": 100,
+    "margin_right": 100,
+    "background_color": "#0b0d10",
+    "background_image": null,
+    "background_fit": "cover",
+    "background_overlay_opacity": 20,
+    "foreground_color": "#f4f1ea",
+    "accent_color": "#d8c48a",
+    "image_fit": "contain",
+    "word_wrap": true,
+    "auto_font_reduction": true,
+    "min_font_point_size": 22,
+    "break_long_words": false,
+    "body_x_fraction": 0.0,
+    "body_y_fraction": 0.03,
+    "body_width_fraction": 1.0,
+    "body_height_fraction": 1.0
+  },
+  "source_blocks": [
+    {
+      "kind": "stanza",
+      "text": "Abba Father, let me be\nYours and Yours alone.\nMay my will forever be\nEver more Your own.\nNever let my heart grow cold,\nNever let me go.\nAbba Father, let me be\nYours and Yours alone.",
+      "level": 0,
+      "line_count": 8,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "85ec69b303445eb3b3cf17e31a87273b",
+        "song_title": "Abba Father",
+        "song_guid": "ab74f60d-821f-4417-9303-b9db568bb0f4",
+        "song_collection_number": 1,
+        "section_id": "85ec69b303445eb3b3cf17e31a87273b:section:0",
+        "section_position": 0,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 1,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 0,
+          "videopsalm_section": {
+            "ID": 1,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    }
+  ],
+  "revision": 0,
+  "approved_revision": 0,
+  "approved_at": "2026-12-09T11:56:21.761294+00:00",
+  "modified_at": "2026-12-09T11:56:00.603990+00:00",
+  "extraction_mode": "text"
+}

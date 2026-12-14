@@ -1,0 +1,2444 @@
+{
+  "id": "draft-songbook-b2e86ae51fcc4c26bd54565ab09a0d67",
+  "content_id": "songbook:82a66fa2bc6a550fa84938cae3238042",
+  "title": "Selected song content",
+  "slides": [
+    {
+      "slide_id": "song-9961948773-section-0-b93b5b",
+      "body": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+          "level": 0,
+          "line_count": 2,
+          "source_index": 0,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "9961948773cd56c6b82f09042c462359",
+            "song_title": "Broken for me",
+            "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+            "song_collection_number": 53,
+            "section_id": "9961948773cd56c6b82f09042c462359:section:0",
+            "section_position": 0,
+            "section_label": "Chorus",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 0,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        0
+      ]
+    },
+    {
+      "slide_id": "song-9961948773-section-1-0098cb",
+      "body": "He offered His body, He poured out His soul;\nJesus was broken, that we might be whole:",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "He offered His body, He poured out His soul;\nJesus was broken, that we might be whole:",
+          "level": 0,
+          "line_count": 2,
+          "source_index": 1,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "9961948773cd56c6b82f09042c462359",
+            "song_title": "Broken for me",
+            "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+            "song_collection_number": 53,
+            "section_id": "9961948773cd56c6b82f09042c462359:section:1",
+            "section_position": 1,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 1,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 1,
+              "videopsalm_section": {
+                "ID": 1,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        1
+      ]
+    },
+    {
+      "slide_id": "song-9961948773-section-2-eebe46",
+      "body": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+          "level": 0,
+          "line_count": 2,
+          "source_index": 2,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "9961948773cd56c6b82f09042c462359",
+            "song_title": "Broken for me",
+            "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+            "song_collection_number": 53,
+            "section_id": "9961948773cd56c6b82f09042c462359:section:2",
+            "section_position": 2,
+            "section_label": "Chorus (repeat 2)",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 2,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        2
+      ]
+    },
+    {
+      "slide_id": "song-9961948773-section-3-b03108",
+      "body": "Come to My table and with Me dine;\nEat of My bread and drink of My wine.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Come to My table and with Me dine;\nEat of My bread and drink of My wine.",
+          "level": 0,
+          "line_count": 2,
+          "source_index": 3,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "9961948773cd56c6b82f09042c462359",
+            "song_title": "Broken for me",
+            "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+            "song_collection_number": 53,
+            "section_id": "9961948773cd56c6b82f09042c462359:section:3",
+            "section_position": 3,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 2,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 3,
+              "videopsalm_section": {
+                "ID": 2,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        3
+      ]
+    },
+    {
+      "slide_id": "song-9961948773-section-4-a0e8d0",
+      "body": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+          "level": 0,
+          "line_count": 2,
+          "source_index": 4,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "9961948773cd56c6b82f09042c462359",
+            "song_title": "Broken for me",
+            "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+            "song_collection_number": 53,
+            "section_id": "9961948773cd56c6b82f09042c462359:section:4",
+            "section_position": 4,
+            "section_label": "Chorus (repeat 3)",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 4,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        4
+      ]
+    },
+    {
+      "slide_id": "song-9961948773-section-5-b69568",
+      "body": "This is My body given for you;\nEat it remembering I died for you.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "This is My body given for you;\nEat it remembering I died for you.",
+          "level": 0,
+          "line_count": 2,
+          "source_index": 5,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "9961948773cd56c6b82f09042c462359",
+            "song_title": "Broken for me",
+            "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+            "song_collection_number": 53,
+            "section_id": "9961948773cd56c6b82f09042c462359:section:5",
+            "section_position": 5,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 3,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 5,
+              "videopsalm_section": {
+                "ID": 3,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        5
+      ]
+    },
+    {
+      "slide_id": "song-9961948773-section-6-c5ba9f",
+      "body": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+          "level": 0,
+          "line_count": 2,
+          "source_index": 6,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "9961948773cd56c6b82f09042c462359",
+            "song_title": "Broken for me",
+            "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+            "song_collection_number": 53,
+            "section_id": "9961948773cd56c6b82f09042c462359:section:6",
+            "section_position": 6,
+            "section_label": "Chorus (repeat 4)",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 6,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        6
+      ]
+    },
+    {
+      "slide_id": "song-9961948773-section-7-763e0b",
+      "body": "This is My blood I shed for you;\nFor your forgiveness, making you new.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "This is My blood I shed for you;\nFor your forgiveness, making you new.",
+          "level": 0,
+          "line_count": 2,
+          "source_index": 7,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "9961948773cd56c6b82f09042c462359",
+            "song_title": "Broken for me",
+            "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+            "song_collection_number": 53,
+            "section_id": "9961948773cd56c6b82f09042c462359:section:7",
+            "section_position": 7,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 4,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 7,
+              "videopsalm_section": {
+                "ID": 4,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        7
+      ]
+    },
+    {
+      "slide_id": "song-9961948773-section-8-a9d0f3",
+      "body": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+          "level": 0,
+          "line_count": 2,
+          "source_index": 8,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "9961948773cd56c6b82f09042c462359",
+            "song_title": "Broken for me",
+            "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+            "song_collection_number": 53,
+            "section_id": "9961948773cd56c6b82f09042c462359:section:8",
+            "section_position": 8,
+            "section_label": "Chorus (repeat 5)",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 8,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        8
+      ]
+    },
+    {
+      "slide_id": "song-84c6d85596-section-0-f23a1e",
+      "body": "Brother, sister, let me serve you,\nLet me be as Christ to you;\nPray that I may have the grace\nTo let you be my servant, too.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Brother, sister, let me serve you,\nLet me be as Christ to you;\nPray that I may have the grace\nTo let you be my servant, too.",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 9,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "84c6d85596225bc79a0eadc7ad783f6c",
+            "song_title": "Brother, sister, let me serve you",
+            "song_guid": "5c65e7f5-6134-442c-82ce-9c51080d63ef",
+            "song_collection_number": 54,
+            "section_id": "84c6d85596225bc79a0eadc7ad783f6c:section:0",
+            "section_position": 0,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 1,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 0,
+              "videopsalm_section": {
+                "ID": 1,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        9
+      ]
+    },
+    {
+      "slide_id": "song-84c6d85596-section-1-3600cf",
+      "body": "We are pilgrims on a journey,\nWe’re together on this road;\nWe are here to help each other\nWalk the mile and bear the load.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "We are pilgrims on a journey,\nWe’re together on this road;\nWe are here to help each other\nWalk the mile and bear the load.",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 10,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "84c6d85596225bc79a0eadc7ad783f6c",
+            "song_title": "Brother, sister, let me serve you",
+            "song_guid": "5c65e7f5-6134-442c-82ce-9c51080d63ef",
+            "song_collection_number": 54,
+            "section_id": "84c6d85596225bc79a0eadc7ad783f6c:section:1",
+            "section_position": 1,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 2,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 1,
+              "videopsalm_section": {
+                "ID": 2,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        10
+      ]
+    },
+    {
+      "slide_id": "song-84c6d85596-section-2-ea6235",
+      "body": "I will hold the Christ-light for you\nIn the night-time of your fear;\nI will hold my hand out to you,\nSpeak the peace you long to hear.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "I will hold the Christ-light for you\nIn the night-time of your fear;\nI will hold my hand out to you,\nSpeak the peace you long to hear.",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 11,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "84c6d85596225bc79a0eadc7ad783f6c",
+            "song_title": "Brother, sister, let me serve you",
+            "song_guid": "5c65e7f5-6134-442c-82ce-9c51080d63ef",
+            "song_collection_number": 54,
+            "section_id": "84c6d85596225bc79a0eadc7ad783f6c:section:2",
+            "section_position": 2,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 3,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 2,
+              "videopsalm_section": {
+                "ID": 3,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        11
+      ]
+    },
+    {
+      "slide_id": "song-84c6d85596-section-3-c88d6d",
+      "body": "I will weep when you are weeping,\nWhen you laugh I’ll laugh with you;\nI will share your joy and sorrow\nTill we’ve seen this journey through.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "I will weep when you are weeping,\nWhen you laugh I’ll laugh with you;\nI will share your joy and sorrow\nTill we’ve seen this journey through.",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 12,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "84c6d85596225bc79a0eadc7ad783f6c",
+            "song_title": "Brother, sister, let me serve you",
+            "song_guid": "5c65e7f5-6134-442c-82ce-9c51080d63ef",
+            "song_collection_number": 54,
+            "section_id": "84c6d85596225bc79a0eadc7ad783f6c:section:3",
+            "section_position": 3,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 4,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 3,
+              "videopsalm_section": {
+                "ID": 4,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        12
+      ]
+    },
+    {
+      "slide_id": "song-84c6d85596-section-4-7599ce",
+      "body": "When we sing to God in heaven\nWe shall ﬁnd such harmony,\nBorn of all we’ve known together\nOf Christ’s love and agony.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "When we sing to God in heaven\nWe shall ﬁnd such harmony,\nBorn of all we’ve known together\nOf Christ’s love and agony.",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 13,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "84c6d85596225bc79a0eadc7ad783f6c",
+            "song_title": "Brother, sister, let me serve you",
+            "song_guid": "5c65e7f5-6134-442c-82ce-9c51080d63ef",
+            "song_collection_number": 54,
+            "section_id": "84c6d85596225bc79a0eadc7ad783f6c:section:4",
+            "section_position": 4,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 5,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 4,
+              "videopsalm_section": {
+                "ID": 5,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        13
+      ]
+    },
+    {
+      "slide_id": "song-84c6d85596-section-5-024f3c",
+      "body": "Brother, sister, let me serve you,\nLet me be as Christ to you;\nPray that I may have the grace\nTo let you be my servant, too.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Brother, sister, let me serve you,\nLet me be as Christ to you;\nPray that I may have the grace\nTo let you be my servant, too.",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 14,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "84c6d85596225bc79a0eadc7ad783f6c",
+            "song_title": "Brother, sister, let me serve you",
+            "song_guid": "5c65e7f5-6134-442c-82ce-9c51080d63ef",
+            "song_collection_number": 54,
+            "section_id": "84c6d85596225bc79a0eadc7ad783f6c:section:5",
+            "section_position": 5,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 6,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 5,
+              "videopsalm_section": {
+                "ID": 6,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        14
+      ]
+    },
+    {
+      "slide_id": "song-7ea9353a20-section-0-5f3433",
+      "body": "By Your side I would stay;\nIn Your arms I would lay.\nJesus, lover of my soul,\nNothing from You I withhold.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "By Your side I would stay;\nIn Your arms I would lay.\nJesus, lover of my soul,\nNothing from You I withhold.",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 15,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "7ea9353a20075369846880653397718f",
+            "song_title": "By Your side",
+            "song_guid": "4288152c-93ea-42ce-a261-13bf45593124",
+            "song_collection_number": 55,
+            "section_id": "7ea9353a20075369846880653397718f:section:0",
+            "section_position": 0,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 1,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 0,
+              "videopsalm_section": {
+                "ID": 1,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        15
+      ]
+    },
+    {
+      "slide_id": "song-7ea9353a20-section-1-16120f",
+      "body": "Lord, I love You, and adore You;\nWhat more can I say?\nYou cause my love to grow stronger\nWith every passing day.\n(Repeat)",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Lord, I love You, and adore You;\nWhat more can I say?\nYou cause my love to grow stronger\nWith every passing day.\n(Repeat)",
+          "level": 0,
+          "line_count": 5,
+          "source_index": 16,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "7ea9353a20075369846880653397718f",
+            "song_title": "By Your side",
+            "song_guid": "4288152c-93ea-42ce-a261-13bf45593124",
+            "song_collection_number": 55,
+            "section_id": "7ea9353a20075369846880653397718f:section:1",
+            "section_position": 1,
+            "section_label": "Chorus",
+            "section_type": "chorus",
+            "source_section_id": 0,
+            "source_section_tag": 1,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 1,
+              "videopsalm_section": {
+                "ID": 0,
+                "Tag": 1
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        16
+      ]
+    },
+    {
+      "slide_id": "song-4057c16e03-section-0-6ddb2c",
+      "body": "Breathe on me, Breath of God,\nFill me with life anew;\nThat I may love what Thou dost love\nAnd do what Thou wouldst do.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Breathe on me, Breath of God,\nFill me with life anew;\nThat I may love what Thou dost love\nAnd do what Thou wouldst do.",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 17,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "4057c16e0317564ca6c91bf771faf362",
+            "song_title": "Breathe on me, Breath of God",
+            "song_guid": "47facb39-5903-4f13-ab3f-2bc7af716c4a",
+            "song_collection_number": 51,
+            "section_id": "4057c16e0317564ca6c91bf771faf362:section:0",
+            "section_position": 0,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 1,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 0,
+              "videopsalm_section": {
+                "ID": 1,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        17
+      ]
+    },
+    {
+      "slide_id": "song-4057c16e03-section-1-1964dc",
+      "body": "Breathe on me, Breath of God,\nUntil my heart is pure;\nUntil my will is one with Thine\nTo do and to endure.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Breathe on me, Breath of God,\nUntil my heart is pure;\nUntil my will is one with Thine\nTo do and to endure.",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 18,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "4057c16e0317564ca6c91bf771faf362",
+            "song_title": "Breathe on me, Breath of God",
+            "song_guid": "47facb39-5903-4f13-ab3f-2bc7af716c4a",
+            "song_collection_number": 51,
+            "section_id": "4057c16e0317564ca6c91bf771faf362:section:1",
+            "section_position": 1,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 2,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 1,
+              "videopsalm_section": {
+                "ID": 2,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        18
+      ]
+    },
+    {
+      "slide_id": "song-4057c16e03-section-2-f8647e",
+      "body": "Breathe on me, Breath of God,\nTill I am wholly Thine;\nUntil this earthly part of me\nGlows with Thy fire divine.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Breathe on me, Breath of God,\nTill I am wholly Thine;\nUntil this earthly part of me\nGlows with Thy fire divine.",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 19,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "4057c16e0317564ca6c91bf771faf362",
+            "song_title": "Breathe on me, Breath of God",
+            "song_guid": "47facb39-5903-4f13-ab3f-2bc7af716c4a",
+            "song_collection_number": 51,
+            "section_id": "4057c16e0317564ca6c91bf771faf362:section:2",
+            "section_position": 2,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 3,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 2,
+              "videopsalm_section": {
+                "ID": 3,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        19
+      ]
+    },
+    {
+      "slide_id": "song-4057c16e03-section-3-97cb99",
+      "body": "Breathe on me, Breath of God,\nSo shall I never die,\nBut live with Thee the perfect life\nOf Thine eternity.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Breathe on me, Breath of God,\nSo shall I never die,\nBut live with Thee the perfect life\nOf Thine eternity.",
+          "level": 0,
+          "line_count": 4,
+          "source_index": 20,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "4057c16e0317564ca6c91bf771faf362",
+            "song_title": "Breathe on me, Breath of God",
+            "song_guid": "47facb39-5903-4f13-ab3f-2bc7af716c4a",
+            "song_collection_number": 51,
+            "section_id": "4057c16e0317564ca6c91bf771faf362:section:3",
+            "section_position": 3,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 4,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 3,
+              "videopsalm_section": {
+                "ID": 4,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        20
+      ]
+    },
+    {
+      "slide_id": "song-c3bf4093cd-section-0-8c0acd",
+      "body": "Bring a psalm to the Lord,\nFrom the Spirit and from His word.\nLift your voice and rejoice,\nFor our God is a mighty King,\nSo come and clap your hands,\nRaise a shout, as we stand before the Lord,\nFor the Lord is He who has the power to free,\nWho by His mighty arm gives strength and victory.\nSo as we hail the King\nThen let His praises ring,\nAnd bring a psalm of joy before the Lord.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Bring a psalm to the Lord,\nFrom the Spirit and from His word.\nLift your voice and rejoice,\nFor our God is a mighty King,\nSo come and clap your hands,\nRaise a shout, as we stand before the Lord,\nFor the Lord is He who has the power to free,\nWho by His mighty arm gives strength and victory.\nSo as we hail the King\nThen let His praises ring,\nAnd bring a psalm of joy before the Lord.",
+          "level": 0,
+          "line_count": 11,
+          "source_index": 21,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "c3bf4093cd935cbca6497efaa2ebcd82",
+            "song_title": "Bring a psalm",
+            "song_guid": "e07b6c67-f8c8-4875-b2e9-171828ee43e3",
+            "song_collection_number": 52,
+            "section_id": "c3bf4093cd935cbca6497efaa2ebcd82:section:0",
+            "section_position": 0,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 1,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 0,
+              "videopsalm_section": {
+                "ID": 1,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        21
+      ]
+    },
+    {
+      "slide_id": "song-6c327fe6a0-section-0-d5f35b",
+      "body": "Cause me to come to Thy river, O Lord,\nCause me to come to Thy river, O Lord,\nCause me to come to Thy river, O Lord,\nCause me to come,\nCause me to drink,\nCause me to live.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Cause me to come to Thy river, O Lord,\nCause me to come to Thy river, O Lord,\nCause me to come to Thy river, O Lord,\nCause me to come,\nCause me to drink,\nCause me to live.",
+          "level": 0,
+          "line_count": 6,
+          "source_index": 22,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "6c327fe6a092518486f60fddff3e2e0c",
+            "song_title": "Cause me to come",
+            "song_guid": "a4648579-78e4-4b20-86b2-600bc30465c4",
+            "song_collection_number": 56,
+            "section_id": "6c327fe6a092518486f60fddff3e2e0c:section:0",
+            "section_position": 0,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 1,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 0,
+              "videopsalm_section": {
+                "ID": 1,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        22
+      ]
+    },
+    {
+      "slide_id": "song-6c327fe6a0-section-1-046499",
+      "body": "Cause me to drink from Thy river, O Lord,\nCause me to drink from Thy river, O Lord,\nCause me to drink from Thy river, O Lord,\nCause me to come,\nCause me to drink,\nCause me to live.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Cause me to drink from Thy river, O Lord,\nCause me to drink from Thy river, O Lord,\nCause me to drink from Thy river, O Lord,\nCause me to come,\nCause me to drink,\nCause me to live.",
+          "level": 0,
+          "line_count": 6,
+          "source_index": 23,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "6c327fe6a092518486f60fddff3e2e0c",
+            "song_title": "Cause me to come",
+            "song_guid": "a4648579-78e4-4b20-86b2-600bc30465c4",
+            "song_collection_number": 56,
+            "section_id": "6c327fe6a092518486f60fddff3e2e0c:section:1",
+            "section_position": 1,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 2,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 1,
+              "videopsalm_section": {
+                "ID": 2,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        23
+      ]
+    },
+    {
+      "slide_id": "song-6c327fe6a0-section-2-a51546",
+      "body": "Cause me to live by Thy river, O Lord,\nCause me to live by Thy river, O Lord,\nCause me to live by Thy river, O Lord,\nCause me to come,\nCause me to drink,\nCause me to live.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Cause me to live by Thy river, O Lord,\nCause me to live by Thy river, O Lord,\nCause me to live by Thy river, O Lord,\nCause me to come,\nCause me to drink,\nCause me to live.",
+          "level": 0,
+          "line_count": 6,
+          "source_index": 24,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "6c327fe6a092518486f60fddff3e2e0c",
+            "song_title": "Cause me to come",
+            "song_guid": "a4648579-78e4-4b20-86b2-600bc30465c4",
+            "song_collection_number": 56,
+            "section_id": "6c327fe6a092518486f60fddff3e2e0c:section:2",
+            "section_position": 2,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 3,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 2,
+              "videopsalm_section": {
+                "ID": 3,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        24
+      ]
+    },
+    {
+      "slide_id": "song-0c1f085814-section-0-91e38f",
+      "body": "God of grace and God of glory,\nOn Thy people pour Thy power;\nCrown Thine ancient church’s story;\nBring her bud to glorious flower.\nGrant us wisdom,\nGrant us courage,\nFor the facing of this hour.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "God of grace and God of glory,\nOn Thy people pour Thy power;\nCrown Thine ancient church’s story;\nBring her bud to glorious flower.\nGrant us wisdom,\nGrant us courage,\nFor the facing of this hour.",
+          "level": 0,
+          "line_count": 7,
+          "source_index": 25,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "0c1f085814e259acb4842dde7f03a39c",
+            "song_title": "God of grace and God of glory",
+            "song_guid": "fc27403f-3f85-4ed6-9b3b-7bca57a48956",
+            "song_collection_number": 139,
+            "section_id": "0c1f085814e259acb4842dde7f03a39c:section:0",
+            "section_position": 0,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 1,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 0,
+              "videopsalm_section": {
+                "ID": 1,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        25
+      ]
+    },
+    {
+      "slide_id": "song-0c1f085814-section-1-ec89f7",
+      "body": "Lo! the hosts of evil round us\nScorn Thy Christ, assail His ways!\nFears and doubts too long have bound us;\nFree our hearts to work and praise.\nGrant us wisdom,\nGrant us courage,\nFor the living of these days.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Lo! the hosts of evil round us\nScorn Thy Christ, assail His ways!\nFears and doubts too long have bound us;\nFree our hearts to work and praise.\nGrant us wisdom,\nGrant us courage,\nFor the living of these days.",
+          "level": 0,
+          "line_count": 7,
+          "source_index": 26,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "0c1f085814e259acb4842dde7f03a39c",
+            "song_title": "God of grace and God of glory",
+            "song_guid": "fc27403f-3f85-4ed6-9b3b-7bca57a48956",
+            "song_collection_number": 139,
+            "section_id": "0c1f085814e259acb4842dde7f03a39c:section:1",
+            "section_position": 1,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 2,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 1,
+              "videopsalm_section": {
+                "ID": 2,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        26
+      ]
+    },
+    {
+      "slide_id": "song-0c1f085814-section-2-48d892",
+      "body": "Heal Thy children’s warring madness;\nBend our pride to Thy control;\nShame our wanton, selfish gladness,\nRich in things and poor in soul.\nGrant us wisdom,\nGrant us courage,\nLest we miss Thy kingdom’s goal.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Heal Thy children’s warring madness;\nBend our pride to Thy control;\nShame our wanton, selfish gladness,\nRich in things and poor in soul.\nGrant us wisdom,\nGrant us courage,\nLest we miss Thy kingdom’s goal.",
+          "level": 0,
+          "line_count": 7,
+          "source_index": 27,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "0c1f085814e259acb4842dde7f03a39c",
+            "song_title": "God of grace and God of glory",
+            "song_guid": "fc27403f-3f85-4ed6-9b3b-7bca57a48956",
+            "song_collection_number": 139,
+            "section_id": "0c1f085814e259acb4842dde7f03a39c:section:2",
+            "section_position": 2,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 3,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 2,
+              "videopsalm_section": {
+                "ID": 3,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        27
+      ]
+    },
+    {
+      "slide_id": "song-0c1f085814-section-3-6db905",
+      "body": "Set our feet on lofty places;\nGird our lives that they may be\nArmoured with all Christlike graces\nIn the fight to set men free.\nGrant us wisdom,\nGrant us courage,\nThat we fail not man nor Thee.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Set our feet on lofty places;\nGird our lives that they may be\nArmoured with all Christlike graces\nIn the fight to set men free.\nGrant us wisdom,\nGrant us courage,\nThat we fail not man nor Thee.",
+          "level": 0,
+          "line_count": 7,
+          "source_index": 28,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "0c1f085814e259acb4842dde7f03a39c",
+            "song_title": "God of grace and God of glory",
+            "song_guid": "fc27403f-3f85-4ed6-9b3b-7bca57a48956",
+            "song_collection_number": 139,
+            "section_id": "0c1f085814e259acb4842dde7f03a39c:section:3",
+            "section_position": 3,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 4,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 3,
+              "videopsalm_section": {
+                "ID": 4,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        28
+      ]
+    },
+    {
+      "slide_id": "song-0c1f085814-section-4-80f1b4",
+      "body": "Save us from weak resignation\nTo the evils we deplore;\nLet the search for Thy salvation\nBe our glory ever more.\nGrant us wisdom,\nGrant us courage,\nServing Thee whom we adore.",
+      "blocks": [
+        {
+          "kind": "stanza",
+          "text": "Save us from weak resignation\nTo the evils we deplore;\nLet the search for Thy salvation\nBe our glory ever more.\nGrant us wisdom,\nGrant us courage,\nServing Thee whom we adore.",
+          "level": 0,
+          "line_count": 7,
+          "source_index": 29,
+          "page_number": null,
+          "image_path": null,
+          "source_meta": {
+            "source_format": "videopsalm_vpc",
+            "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+            "songbook_title": "Songs of Fellowship 1",
+            "songbook_abbreviation": "SOF1",
+            "song_id": "0c1f085814e259acb4842dde7f03a39c",
+            "song_title": "God of grace and God of glory",
+            "song_guid": "fc27403f-3f85-4ed6-9b3b-7bca57a48956",
+            "song_collection_number": 139,
+            "section_id": "0c1f085814e259acb4842dde7f03a39c:section:4",
+            "section_position": 4,
+            "section_label": "Tagged section 0",
+            "section_type": "tagged",
+            "source_section_id": 5,
+            "source_section_tag": 0,
+            "section_source_metadata": {
+              "source_format": "videopsalm_vpc",
+              "source_section_index": 4,
+              "videopsalm_section": {
+                "ID": 5,
+                "Tag": 0
+              }
+            },
+            "chords": null
+          }
+        }
+      ],
+      "kind": "text",
+      "image_path": null,
+      "page_number": null,
+      "source_block_indices": [
+        29
+      ]
+    }
+  ],
+  "profile": {
+    "name": "Default",
+    "font_family": "Georgia",
+    "base_point_size": 48,
+    "weight": 400,
+    "alignment": "center",
+    "vertical_alignment": "middle",
+    "line_leading": 1.0,
+    "paragraph_spacing": 12,
+    "stanza_spacing": 24,
+    "margin_top": 64,
+    "margin_bottom": 64,
+    "margin_left": 100,
+    "margin_right": 100,
+    "background_color": "#0b0d10",
+    "background_image": null,
+    "background_fit": "cover",
+    "background_overlay_opacity": 20,
+    "foreground_color": "#f4f1ea",
+    "accent_color": "#d8c48a",
+    "image_fit": "contain",
+    "word_wrap": true,
+    "auto_font_reduction": true,
+    "min_font_point_size": 22,
+    "break_long_words": false,
+    "body_x_fraction": 0.0,
+    "body_y_fraction": 0.03,
+    "body_width_fraction": 1.0,
+    "body_height_fraction": 1.0
+  },
+  "source_blocks": [
+    {
+      "kind": "stanza",
+      "text": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 0,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "9961948773cd56c6b82f09042c462359",
+        "song_title": "Broken for me",
+        "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+        "song_collection_number": 53,
+        "section_id": "9961948773cd56c6b82f09042c462359:section:0",
+        "section_position": 0,
+        "section_label": "Chorus",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 0,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "He offered His body, He poured out His soul;\nJesus was broken, that we might be whole:",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 1,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "9961948773cd56c6b82f09042c462359",
+        "song_title": "Broken for me",
+        "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+        "song_collection_number": 53,
+        "section_id": "9961948773cd56c6b82f09042c462359:section:1",
+        "section_position": 1,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 1,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 1,
+          "videopsalm_section": {
+            "ID": 1,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 2,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "9961948773cd56c6b82f09042c462359",
+        "song_title": "Broken for me",
+        "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+        "song_collection_number": 53,
+        "section_id": "9961948773cd56c6b82f09042c462359:section:2",
+        "section_position": 2,
+        "section_label": "Chorus (repeat 2)",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 2,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Come to My table and with Me dine;\nEat of My bread and drink of My wine.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 3,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "9961948773cd56c6b82f09042c462359",
+        "song_title": "Broken for me",
+        "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+        "song_collection_number": 53,
+        "section_id": "9961948773cd56c6b82f09042c462359:section:3",
+        "section_position": 3,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 2,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 3,
+          "videopsalm_section": {
+            "ID": 2,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 4,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "9961948773cd56c6b82f09042c462359",
+        "song_title": "Broken for me",
+        "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+        "song_collection_number": 53,
+        "section_id": "9961948773cd56c6b82f09042c462359:section:4",
+        "section_position": 4,
+        "section_label": "Chorus (repeat 3)",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 4,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "This is My body given for you;\nEat it remembering I died for you.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 5,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "9961948773cd56c6b82f09042c462359",
+        "song_title": "Broken for me",
+        "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+        "song_collection_number": 53,
+        "section_id": "9961948773cd56c6b82f09042c462359:section:5",
+        "section_position": 5,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 3,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 5,
+          "videopsalm_section": {
+            "ID": 3,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 6,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "9961948773cd56c6b82f09042c462359",
+        "song_title": "Broken for me",
+        "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+        "song_collection_number": 53,
+        "section_id": "9961948773cd56c6b82f09042c462359:section:6",
+        "section_position": 6,
+        "section_label": "Chorus (repeat 4)",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 6,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "This is My blood I shed for you;\nFor your forgiveness, making you new.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 7,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "9961948773cd56c6b82f09042c462359",
+        "song_title": "Broken for me",
+        "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+        "song_collection_number": 53,
+        "section_id": "9961948773cd56c6b82f09042c462359:section:7",
+        "section_position": 7,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 4,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 7,
+          "videopsalm_section": {
+            "ID": 4,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Broken for me, broken for you,\nThe body of Jesus, broken for you.",
+      "level": 0,
+      "line_count": 2,
+      "source_index": 8,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "9961948773cd56c6b82f09042c462359",
+        "song_title": "Broken for me",
+        "song_guid": "208f7797-da3a-4efe-9baa-fad93cd68e16",
+        "song_collection_number": 53,
+        "section_id": "9961948773cd56c6b82f09042c462359:section:8",
+        "section_position": 8,
+        "section_label": "Chorus (repeat 5)",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 8,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Brother, sister, let me serve you,\nLet me be as Christ to you;\nPray that I may have the grace\nTo let you be my servant, too.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 9,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "84c6d85596225bc79a0eadc7ad783f6c",
+        "song_title": "Brother, sister, let me serve you",
+        "song_guid": "5c65e7f5-6134-442c-82ce-9c51080d63ef",
+        "song_collection_number": 54,
+        "section_id": "84c6d85596225bc79a0eadc7ad783f6c:section:0",
+        "section_position": 0,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 1,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 0,
+          "videopsalm_section": {
+            "ID": 1,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "We are pilgrims on a journey,\nWe’re together on this road;\nWe are here to help each other\nWalk the mile and bear the load.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 10,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "84c6d85596225bc79a0eadc7ad783f6c",
+        "song_title": "Brother, sister, let me serve you",
+        "song_guid": "5c65e7f5-6134-442c-82ce-9c51080d63ef",
+        "song_collection_number": 54,
+        "section_id": "84c6d85596225bc79a0eadc7ad783f6c:section:1",
+        "section_position": 1,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 2,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 1,
+          "videopsalm_section": {
+            "ID": 2,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I will hold the Christ-light for you\nIn the night-time of your fear;\nI will hold my hand out to you,\nSpeak the peace you long to hear.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 11,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "84c6d85596225bc79a0eadc7ad783f6c",
+        "song_title": "Brother, sister, let me serve you",
+        "song_guid": "5c65e7f5-6134-442c-82ce-9c51080d63ef",
+        "song_collection_number": 54,
+        "section_id": "84c6d85596225bc79a0eadc7ad783f6c:section:2",
+        "section_position": 2,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 3,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 2,
+          "videopsalm_section": {
+            "ID": 3,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "I will weep when you are weeping,\nWhen you laugh I’ll laugh with you;\nI will share your joy and sorrow\nTill we’ve seen this journey through.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 12,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "84c6d85596225bc79a0eadc7ad783f6c",
+        "song_title": "Brother, sister, let me serve you",
+        "song_guid": "5c65e7f5-6134-442c-82ce-9c51080d63ef",
+        "song_collection_number": 54,
+        "section_id": "84c6d85596225bc79a0eadc7ad783f6c:section:3",
+        "section_position": 3,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 4,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 3,
+          "videopsalm_section": {
+            "ID": 4,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "When we sing to God in heaven\nWe shall ﬁnd such harmony,\nBorn of all we’ve known together\nOf Christ’s love and agony.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 13,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "84c6d85596225bc79a0eadc7ad783f6c",
+        "song_title": "Brother, sister, let me serve you",
+        "song_guid": "5c65e7f5-6134-442c-82ce-9c51080d63ef",
+        "song_collection_number": 54,
+        "section_id": "84c6d85596225bc79a0eadc7ad783f6c:section:4",
+        "section_position": 4,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 5,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 4,
+          "videopsalm_section": {
+            "ID": 5,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Brother, sister, let me serve you,\nLet me be as Christ to you;\nPray that I may have the grace\nTo let you be my servant, too.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 14,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "84c6d85596225bc79a0eadc7ad783f6c",
+        "song_title": "Brother, sister, let me serve you",
+        "song_guid": "5c65e7f5-6134-442c-82ce-9c51080d63ef",
+        "song_collection_number": 54,
+        "section_id": "84c6d85596225bc79a0eadc7ad783f6c:section:5",
+        "section_position": 5,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 6,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 5,
+          "videopsalm_section": {
+            "ID": 6,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "By Your side I would stay;\nIn Your arms I would lay.\nJesus, lover of my soul,\nNothing from You I withhold.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 15,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "7ea9353a20075369846880653397718f",
+        "song_title": "By Your side",
+        "song_guid": "4288152c-93ea-42ce-a261-13bf45593124",
+        "song_collection_number": 55,
+        "section_id": "7ea9353a20075369846880653397718f:section:0",
+        "section_position": 0,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 1,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 0,
+          "videopsalm_section": {
+            "ID": 1,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Lord, I love You, and adore You;\nWhat more can I say?\nYou cause my love to grow stronger\nWith every passing day.\n(Repeat)",
+      "level": 0,
+      "line_count": 5,
+      "source_index": 16,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "7ea9353a20075369846880653397718f",
+        "song_title": "By Your side",
+        "song_guid": "4288152c-93ea-42ce-a261-13bf45593124",
+        "song_collection_number": 55,
+        "section_id": "7ea9353a20075369846880653397718f:section:1",
+        "section_position": 1,
+        "section_label": "Chorus",
+        "section_type": "chorus",
+        "source_section_id": 0,
+        "source_section_tag": 1,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 1,
+          "videopsalm_section": {
+            "ID": 0,
+            "Tag": 1
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Breathe on me, Breath of God,\nFill me with life anew;\nThat I may love what Thou dost love\nAnd do what Thou wouldst do.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 17,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "4057c16e0317564ca6c91bf771faf362",
+        "song_title": "Breathe on me, Breath of God",
+        "song_guid": "47facb39-5903-4f13-ab3f-2bc7af716c4a",
+        "song_collection_number": 51,
+        "section_id": "4057c16e0317564ca6c91bf771faf362:section:0",
+        "section_position": 0,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 1,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 0,
+          "videopsalm_section": {
+            "ID": 1,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Breathe on me, Breath of God,\nUntil my heart is pure;\nUntil my will is one with Thine\nTo do and to endure.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 18,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "4057c16e0317564ca6c91bf771faf362",
+        "song_title": "Breathe on me, Breath of God",
+        "song_guid": "47facb39-5903-4f13-ab3f-2bc7af716c4a",
+        "song_collection_number": 51,
+        "section_id": "4057c16e0317564ca6c91bf771faf362:section:1",
+        "section_position": 1,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 2,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 1,
+          "videopsalm_section": {
+            "ID": 2,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Breathe on me, Breath of God,\nTill I am wholly Thine;\nUntil this earthly part of me\nGlows with Thy fire divine.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 19,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "4057c16e0317564ca6c91bf771faf362",
+        "song_title": "Breathe on me, Breath of God",
+        "song_guid": "47facb39-5903-4f13-ab3f-2bc7af716c4a",
+        "song_collection_number": 51,
+        "section_id": "4057c16e0317564ca6c91bf771faf362:section:2",
+        "section_position": 2,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 3,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 2,
+          "videopsalm_section": {
+            "ID": 3,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Breathe on me, Breath of God,\nSo shall I never die,\nBut live with Thee the perfect life\nOf Thine eternity.",
+      "level": 0,
+      "line_count": 4,
+      "source_index": 20,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "4057c16e0317564ca6c91bf771faf362",
+        "song_title": "Breathe on me, Breath of God",
+        "song_guid": "47facb39-5903-4f13-ab3f-2bc7af716c4a",
+        "song_collection_number": 51,
+        "section_id": "4057c16e0317564ca6c91bf771faf362:section:3",
+        "section_position": 3,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 4,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 3,
+          "videopsalm_section": {
+            "ID": 4,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Bring a psalm to the Lord,\nFrom the Spirit and from His word.\nLift your voice and rejoice,\nFor our God is a mighty King,\nSo come and clap your hands,\nRaise a shout, as we stand before the Lord,\nFor the Lord is He who has the power to free,\nWho by His mighty arm gives strength and victory.\nSo as we hail the King\nThen let His praises ring,\nAnd bring a psalm of joy before the Lord.",
+      "level": 0,
+      "line_count": 11,
+      "source_index": 21,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "c3bf4093cd935cbca6497efaa2ebcd82",
+        "song_title": "Bring a psalm",
+        "song_guid": "e07b6c67-f8c8-4875-b2e9-171828ee43e3",
+        "song_collection_number": 52,
+        "section_id": "c3bf4093cd935cbca6497efaa2ebcd82:section:0",
+        "section_position": 0,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 1,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 0,
+          "videopsalm_section": {
+            "ID": 1,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Cause me to come to Thy river, O Lord,\nCause me to come to Thy river, O Lord,\nCause me to come to Thy river, O Lord,\nCause me to come,\nCause me to drink,\nCause me to live.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 22,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "6c327fe6a092518486f60fddff3e2e0c",
+        "song_title": "Cause me to come",
+        "song_guid": "a4648579-78e4-4b20-86b2-600bc30465c4",
+        "song_collection_number": 56,
+        "section_id": "6c327fe6a092518486f60fddff3e2e0c:section:0",
+        "section_position": 0,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 1,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 0,
+          "videopsalm_section": {
+            "ID": 1,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Cause me to drink from Thy river, O Lord,\nCause me to drink from Thy river, O Lord,\nCause me to drink from Thy river, O Lord,\nCause me to come,\nCause me to drink,\nCause me to live.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 23,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "6c327fe6a092518486f60fddff3e2e0c",
+        "song_title": "Cause me to come",
+        "song_guid": "a4648579-78e4-4b20-86b2-600bc30465c4",
+        "song_collection_number": 56,
+        "section_id": "6c327fe6a092518486f60fddff3e2e0c:section:1",
+        "section_position": 1,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 2,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 1,
+          "videopsalm_section": {
+            "ID": 2,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Cause me to live by Thy river, O Lord,\nCause me to live by Thy river, O Lord,\nCause me to live by Thy river, O Lord,\nCause me to come,\nCause me to drink,\nCause me to live.",
+      "level": 0,
+      "line_count": 6,
+      "source_index": 24,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "6c327fe6a092518486f60fddff3e2e0c",
+        "song_title": "Cause me to come",
+        "song_guid": "a4648579-78e4-4b20-86b2-600bc30465c4",
+        "song_collection_number": 56,
+        "section_id": "6c327fe6a092518486f60fddff3e2e0c:section:2",
+        "section_position": 2,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 3,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 2,
+          "videopsalm_section": {
+            "ID": 3,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "God of grace and God of glory,\nOn Thy people pour Thy power;\nCrown Thine ancient church’s story;\nBring her bud to glorious flower.\nGrant us wisdom,\nGrant us courage,\nFor the facing of this hour.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 25,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "0c1f085814e259acb4842dde7f03a39c",
+        "song_title": "God of grace and God of glory",
+        "song_guid": "fc27403f-3f85-4ed6-9b3b-7bca57a48956",
+        "song_collection_number": 139,
+        "section_id": "0c1f085814e259acb4842dde7f03a39c:section:0",
+        "section_position": 0,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 1,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 0,
+          "videopsalm_section": {
+            "ID": 1,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Lo! the hosts of evil round us\nScorn Thy Christ, assail His ways!\nFears and doubts too long have bound us;\nFree our hearts to work and praise.\nGrant us wisdom,\nGrant us courage,\nFor the living of these days.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 26,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "0c1f085814e259acb4842dde7f03a39c",
+        "song_title": "God of grace and God of glory",
+        "song_guid": "fc27403f-3f85-4ed6-9b3b-7bca57a48956",
+        "song_collection_number": 139,
+        "section_id": "0c1f085814e259acb4842dde7f03a39c:section:1",
+        "section_position": 1,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 2,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 1,
+          "videopsalm_section": {
+            "ID": 2,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Heal Thy children’s warring madness;\nBend our pride to Thy control;\nShame our wanton, selfish gladness,\nRich in things and poor in soul.\nGrant us wisdom,\nGrant us courage,\nLest we miss Thy kingdom’s goal.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 27,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "0c1f085814e259acb4842dde7f03a39c",
+        "song_title": "God of grace and God of glory",
+        "song_guid": "fc27403f-3f85-4ed6-9b3b-7bca57a48956",
+        "song_collection_number": 139,
+        "section_id": "0c1f085814e259acb4842dde7f03a39c:section:2",
+        "section_position": 2,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 3,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 2,
+          "videopsalm_section": {
+            "ID": 3,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Set our feet on lofty places;\nGird our lives that they may be\nArmoured with all Christlike graces\nIn the fight to set men free.\nGrant us wisdom,\nGrant us courage,\nThat we fail not man nor Thee.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 28,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "0c1f085814e259acb4842dde7f03a39c",
+        "song_title": "God of grace and God of glory",
+        "song_guid": "fc27403f-3f85-4ed6-9b3b-7bca57a48956",
+        "song_collection_number": 139,
+        "section_id": "0c1f085814e259acb4842dde7f03a39c:section:3",
+        "section_position": 3,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 4,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 3,
+          "videopsalm_section": {
+            "ID": 4,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    },
+    {
+      "kind": "stanza",
+      "text": "Save us from weak resignation\nTo the evils we deplore;\nLet the search for Thy salvation\nBe our glory ever more.\nGrant us wisdom,\nGrant us courage,\nServing Thee whom we adore.",
+      "level": 0,
+      "line_count": 7,
+      "source_index": 29,
+      "page_number": null,
+      "image_path": null,
+      "source_meta": {
+        "source_format": "videopsalm_vpc",
+        "songbook_id": "82a66fa2bc6a550fa84938cae3238042",
+        "songbook_title": "Songs of Fellowship 1",
+        "songbook_abbreviation": "SOF1",
+        "song_id": "0c1f085814e259acb4842dde7f03a39c",
+        "song_title": "God of grace and God of glory",
+        "song_guid": "fc27403f-3f85-4ed6-9b3b-7bca57a48956",
+        "song_collection_number": 139,
+        "section_id": "0c1f085814e259acb4842dde7f03a39c:section:4",
+        "section_position": 4,
+        "section_label": "Tagged section 0",
+        "section_type": "tagged",
+        "source_section_id": 5,
+        "source_section_tag": 0,
+        "section_source_metadata": {
+          "source_format": "videopsalm_vpc",
+          "source_section_index": 4,
+          "videopsalm_section": {
+            "ID": 5,
+            "Tag": 0
+          }
+        },
+        "chords": null
+      }
+    }
+  ],
+  "revision": 6,
+  "approved_revision": 6,
+  "approved_at": "2026-12-08T18:10:14.585234+00:00",
+  "modified_at": "2026-12-08T18:10:08.710154+00:00",
+  "extraction_mode": "text"
+}
