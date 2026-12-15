@@ -49,9 +49,17 @@ class _FakeModel:
     def __init__(self):
         self.transcribe_calls = []
 
-    def transcribe(self, path, language, vad_filter):
+    def transcribe(
+            self,
+            path,
+            language=None,
+            vad_filter=False,
+            condition_on_previous_text=True,
+            **kwargs,
+    ):
         self.transcribe_calls.append({
-            "path": path, "vad_filter": vad_filter,
+            "path": path,
+            "vad_filter": vad_filter,
         })
         return iter([]), {}
 
