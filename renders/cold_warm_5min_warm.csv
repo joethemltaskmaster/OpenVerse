@@ -1,0 +1,2 @@
+segment_id,timestamp,mode,backend,audio_ms,vad_ms,model_load_ms,transcribe_ms,detect_ms,total_ms,rtf,segment_count,refs_found,time_to_first_segment_ms,speech_ms,speech_fraction,peak_rss_mb,cpu_percent
+1,2026-12-16T01:15:53.872152+00:00,file_vad_webrtc,cpu,303299,116.1,0.0,307700.8,34.5,307851.4,1.015,65,12,14775.6,303000,0.999,433.2,0.0
