@@ -16,7 +16,7 @@ import argparse
 import os
 import sys
 
-from audio.metrics import MetricsRecorder
+from audio.metrics import MetricsRecorder,ChunkProfiler
 from scripture_detector.detector import ScriptureDetector
 from transcription.backend_resolver import resolve_backend
 from transcription.service import TranscriptionService
@@ -32,8 +32,7 @@ _CONFIGS = {
 
 
 def _run_once(service, detector, config_kwargs, audio_path,
-              capture_refs: list):
-    """One Measurement: fresh MetricsRecorder + DetectionWorker, same service."""
+              capture_refs, chunk_profiler=None):
     metrics = MetricsRecorder()
     worker = DetectionWorker(
         detect_text_fn=lambda text: detector.detect(text),
@@ -41,6 +40,7 @@ def _run_once(service, detector, config_kwargs, audio_path,
         audio_source=audio_path,
         service=service,
         metrics=metrics,
+        chunk_profiler=chunk_profiler,
         **config_kwargs,
     )
     worker.references_detected.connect(capture_refs.extend)
@@ -147,6 +147,7 @@ def _print_combined_report(cold_m, warm_m, cold_refs, warm_refs):
 
 
 def main() -> None:
+    global Path
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", required=True, choices=list(_CONFIGS))
     ap.add_argument("--audio", required=True)
@@ -158,6 +159,12 @@ def main() -> None:
                          "(default: derive from --csv with '_warm' suffix)")
     ap.add_argument("--cold-only", action="store_true",
                     help="Skip the warm run (backward-compatible single-run)")
+    ap.add_argument("--csv-chunks", default=None,
+                    help="Write per-chunk COLD profiles to this CSV "
+                         "(separate from --csv)")
+    ap.add_argument("--csv-chunks-warm", default=None,
+                    help="Write per-chunk WARM profiles. Auto-derived from "
+                         "--csv-chunks (appends '_warm') if not given.")
     args = ap.parse_args()
 
     import ctranslate2
@@ -188,6 +195,23 @@ def main() -> None:
         print("\n--cold-only: skipping warm run.")
         return
 
+    cold_profiler = (
+        ChunkProfiler(run_label="cold")
+        if (args.csv_chunks or args.csv_chunks_warm) else None
+    )
+    cold_refs: list = []
+    cold_metric, cold_summary = _run_once(
+        service, detector, _CONFIGS[args.config], args.audio,
+        cold_refs, chunk_profiler=cold_profiler,
+    )
+    # ... existing print_report + cold CSV write ...
+    if args.csv_chunks and cold_profiler:
+        cold_profiler.flush_csv(args.csv_chunks)
+        print(f"Cold chunks CSV: {args.csv_chunks}")
+        print("  Chunk summary:")
+        for k, v in cold_profiler.summary().items():
+            print(f"    {k}: {v}")
+
     # ---------- WARM ----------
     print(f"\n### WARM run (config={args.config}, audio={args.audio}, "
           f"same service instance, model already loaded)")
@@ -208,6 +232,24 @@ def main() -> None:
         tmp._window.append(warm_metric)
         tmp.flush_csv(warm_csv_path)
         print(f"Warm CSV: {warm_csv_path}")
+
+    warm_profiler = (
+        ChunkProfiler(run_label="warm")
+        if (args.csv_chunks or args.csv_chunks_warm) else None
+    )
+    warm_refs: list = []
+    warm_metric, warm_summary = _run_once(
+        service, detector, _CONFIGS[args.config], args.audio,
+        warm_refs, chunk_profiler=warm_profiler,
+    )
+    # ... existing print_report + warm CSV write ...
+    warm_chunks_path = args.csv_chunks_warm
+    if not warm_chunks_path and args.csv_chunks:
+        p = Path(args.csv_chunks)
+        warm_chunks_path = str(p.with_name(p.stem + "_warm" + p.suffix))
+    if warm_chunks_path and warm_profiler:
+        warm_profiler.flush_csv(warm_chunks_path)
+        print(f"Warm chunks CSV: {warm_chunks_path}")
 
     # ---------- COMBINED ----------
     _print_combined_report(cold_metric, warm_metric, cold_refs, warm_refs)

@@ -16,7 +16,7 @@ from typing import Callable, Optional
 import pyaudio
 from PySide6.QtCore import QThread, Signal
 
-from audio.metrics import MetricsRecorder
+from audio.metrics import MetricsRecorder,ChunkProfile
 from audio.vad import (
     SpeechAccumulator, VADConfig, SAMPLE_RATE, FRAME_SAMPLES, FRAME_BYTES,
 )
@@ -27,6 +27,29 @@ try:
 except ImportError:
     _psutil = None  # type: ignore[assignment]
     _HAS_PSUTIL = False
+
+_proc_self = None
+
+
+def _get_proc_self():
+    global _proc_self
+    if _proc_self is None and _HAS_PSUTIL:
+        try:
+            _proc_self = _psutil.Process()
+        except Exception:
+            pass
+    return _proc_self
+
+
+def _sample_rss_mb() -> Optional[float]:
+    """Return current process RSS in MB, or None if psutil unavailable."""
+    proc = _get_proc_self()
+    if proc is None:
+        return None
+    try:
+        return proc.memory_info().rss / (1024 * 1024)
+    except Exception:
+        return None
 
 log = logging.getLogger(__name__)
 
@@ -50,15 +73,16 @@ class DetectionWorker(QThread):
             vad_config: Optional[VADConfig] = None,
             chunk_seconds: int = 8,
             metrics: Optional[MetricsRecorder] = None,
-            # --- Stage 2: default flipped to WebRTC ---
             use_vad_for_files: bool = True,
             whisper_vad_filter: bool = False,
             vad_type: str = "webrtc",
+            chunk_profiler=None,  # ← NEW: ChunkProfiler | None
     ):
         super().__init__()
         self._detect_text = detect_text_fn
         self._detect_segments = detect_segments_fn
         self._source = audio_source
+        self._chunk_profiler = chunk_profiler
         self._service = service
         self._vad_config = vad_config or VADConfig()
         self._stop = False
@@ -313,13 +337,13 @@ class DetectionWorker(QThread):
         )
 
     def _transcribe_positioned(
-        self,
-        positioned: list[tuple[int, bytes]],
-        *,
-        mode: str,
-        vad_ms: float,
-        file_duration_s: float,
-        model_load_ms: float,
+            self,
+            positioned: list[tuple[int, bytes]],
+            *,
+            mode: str,
+            vad_ms: float,
+            file_duration_s: float,
+            model_load_ms: float,
     ) -> None:
         if not positioned:
             if self._stop:
@@ -327,13 +351,14 @@ class DetectionWorker(QThread):
             audio_ms = (
                 int(file_duration_s * 1000) if file_duration_s > 0 else 0
             )
-            peak_rss, cpu_pct = self._sample_resources()
+            peak_rss = _sample_rss_mb()
             self._metrics.record(
                 audio_ms=audio_ms, vad_ms=vad_ms, transcribe_ms=0.0,
                 detect_ms=0.0, segment_count=0, refs_found=0,
                 model_load_ms=model_load_ms, mode=mode,
                 backend=self._service.device,
-                peak_rss_mb=peak_rss, cpu_percent=cpu_pct,
+                peak_rss_mb=peak_rss,
+                # cpu_percent intentionally omitted — deprecated (see docstring)
             )
             self.metrics_updated.emit(self._metrics.summary())
             return
@@ -341,38 +366,115 @@ class DetectionWorker(QThread):
         all_raw: list[dict] = []
         total_tx_ms = 0.0
         speech_samples = 0
-        first_seg_time: list[float] = []
+        first_seg_time_run: list[float] = []  # run-level capture (existing)
         tx_loop_start = time.perf_counter()
 
-        def _capture_first(_seg: dict) -> None:
-            if not first_seg_time:
-                first_seg_time.append(time.perf_counter())
+        # Per-chunk accumulated tuples (existing, preserved for compatibility)
+        per_seg_tx: list[float] = []
+        per_seg_audio: list[int] = []
 
-        for start_sample, pcm in positioned:
+        for chunk_index, (start_sample, pcm) in enumerate(positioned):
             if self._stop:
                 return
-            offset_s = start_sample / SAMPLE_RATE
 
+            # ---- START per-chunk timing (NEW) ---------------------------
+            chunk_wall_t0 = time.perf_counter()
+            chunk_cpu_t0 = time.process_time()
+            rss_before = _sample_rss_mb()
+            # -------------------------------------------------------------
+
+            offset_s = start_sample / SAMPLE_RATE
+            seg_audio_ms = len(pcm) * 1000 // (SAMPLE_RATE * 2)
+            end_sample = start_sample + len(pcm) // 2
+
+            # ---- Per-chunk first-segment capture (NEW) ------------------
+            chunk_first_times: list[float] = []
+
+            def _on_seg(seg: dict) -> None:
+                if not chunk_first_times:
+                    chunk_first_times.append(time.perf_counter())
+                if not first_seg_time_run:
+                    first_seg_time_run.append(time.perf_counter())
+
+            # -------------------------------------------------------------
+
+            # ---- Transcribe (unchanged) --------------------------------
             tx0 = time.perf_counter()
             raw_segments = self._service.transcribe_pcm(
-                pcm, language="en", on_segment=_capture_first,
+                pcm, language="en", on_segment=_on_seg,
             )
-            total_tx_ms += (time.perf_counter() - tx0) * 1000
+            seg_tx_ms = (time.perf_counter() - tx0) * 1000
+            # -------------------------------------------------------------
+
+            # ---- END per-chunk timing (NEW) -----------------------------
+            chunk_wall_t1 = time.perf_counter()
+            chunk_cpu_t1 = time.process_time()
+            rss_after = _sample_rss_mb()
+            # -------------------------------------------------------------
+
+            # ---- Accumulate (existing) ---------------------------------
+            total_tx_ms += seg_tx_ms
+            per_seg_tx.append(seg_tx_ms)
+            per_seg_audio.append(seg_audio_ms)
             speech_samples += len(pcm) // 2
 
             for s in raw_segments:
                 all_raw.append({
                     "start": float(s["start"]) + offset_s,
-                    "end":   float(s["end"]) + offset_s,
-                    "text":  s["text"],
+                    "end": float(s["end"]) + offset_s,
+                    "text": s["text"],
                 })
+            # -------------------------------------------------------------
+
+            # ---- Build and record ChunkProfile (NEW) -------------------
+            if self._chunk_profiler is not None:
+                chunk_wall_ms = (chunk_wall_t1 - chunk_wall_t0) * 1000
+                chunk_cpu_ms = (chunk_cpu_t1 - chunk_cpu_t0) * 1000
+                cpu_pct_eff = (
+                    (chunk_cpu_ms / chunk_wall_ms * 100)
+                    if chunk_wall_ms > 0 else None
+                )
+                chunk_first_ms = (
+                    (chunk_first_times[0] - tx0) * 1000
+                    if chunk_first_times else None
+                )
+                text_chars = sum(len(s.get("text", "")) for s in raw_segments)
+
+                self._chunk_profiler.record(ChunkProfile(
+                    run_label=getattr(self._chunk_profiler, "run_label", ""),
+                    chunk_index=chunk_index,
+                    start_sample=start_sample,
+                    end_sample=end_sample,
+                    start_s=start_sample / SAMPLE_RATE,
+                    end_s=end_sample / SAMPLE_RATE,
+                    chunk_audio_ms=seg_audio_ms,
+                    wall_ms=chunk_wall_ms,
+                    transcribe_ms=seg_tx_ms,
+                    time_to_first_segment_ms=chunk_first_ms,
+                    postprocess_ms=chunk_wall_ms - seg_tx_ms,
+                    segment_count=len(raw_segments),
+                    text_chars=text_chars,
+                    cpu_time_delta_ms=chunk_cpu_ms,
+                    cpu_percent_effective=cpu_pct_eff,
+                    rss_mb_before=rss_before,
+                    rss_mb_after=rss_after,
+                    rss_mb_delta=(
+                        (rss_after - rss_before)
+                        if rss_after is not None and rss_before is not None
+                        else None
+                    ),
+                    backend=self._service.device,
+                    mode=mode,
+                ))
+            # -------------------------------------------------------------
 
         if self._stop:
             return
 
+        # ---- Run-level metrics (mostly unchanged) ----------------------
         time_to_first_ms = (
-            (first_seg_time[0] - tx_loop_start) * 1000
-            if first_seg_time else None
+            (first_seg_time_run[0] - tx_loop_start) * 1000
+            if first_seg_time_run else None
         )
 
         dt0 = time.perf_counter()
@@ -384,10 +486,8 @@ class DetectionWorker(QThread):
             int(file_duration_s * 1000) if file_duration_s > 0 else 0
         )
         speech_ms = speech_samples * 1000 // SAMPLE_RATE
-        speech_fraction = (
-            speech_ms / audio_ms if audio_ms > 0 else 0.0
-        )
-        peak_rss, cpu_pct = self._sample_resources()
+        speech_fraction = speech_ms / audio_ms if audio_ms > 0 else 0.0
+        peak_rss = _sample_rss_mb()
 
         self._metrics.record(
             audio_ms=audio_ms, vad_ms=vad_ms, transcribe_ms=total_tx_ms,
@@ -396,7 +496,10 @@ class DetectionWorker(QThread):
             mode=mode, backend=self._service.device,
             time_to_first_segment_ms=time_to_first_ms,
             speech_ms=speech_ms, speech_fraction=speech_fraction,
-            peak_rss_mb=peak_rss, cpu_percent=cpu_pct,
+            peak_rss_mb=peak_rss,
+            # cpu_percent intentionally omitted — deprecated
+            transcribe_ms_per_segment=tuple(per_seg_tx),
+            speech_ms_per_segment=tuple(per_seg_audio),
         )
         self.metrics_updated.emit(self._metrics.summary())
 
